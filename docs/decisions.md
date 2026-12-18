@@ -20,6 +20,7 @@ Nhật ký quyết định. Trạng thái: **Chốt** (user đã đồng ý) ho�
 | D-014 | 2026-12-19 | Icon illustration ẩn chính: Phase 1 vẽ 2 lá mẫu (0 Kẻ Khờ, XVIII Mặt Trăng) và dùng biểu tượng dự phòng cho các lá còn lại. 20 lá còn lại được vẽ cùng lúc nhập dữ liệu ẩn chính ở Phase 2.2. Lá phụ đã có đủ bố cục theo bộ. | Chốt |
 | D-015 | 2026-12-19 | Phiên bản cache của service worker sinh bằng `node tools/gen-precache.mjs` (băm nội dung file), chạy mỗi lần trước khi phát hành. | Chốt |
 | D-016 | 2026-12-19 | Tên lá bài hiển thị hoàn toàn bằng tiếng Anh (The Fool, Ace of Cups, Queen of Swords), gồm cả bộ lọc (Major Arcana, Wands, Cups, Swords, Pentacles) và ô tìm kiếm (gõ tên Anh). Mọi nội dung còn lại vẫn tiếng Việt. Dữ liệu `ten` là một chuỗi tiếng Anh, bỏ `ten.vi`. Nhãn bậc cung đình trên hình: A, P, Kn, Q, K. | Chốt (user, 2026-12-19) |
+| D-017 | 2026-12-19 | Nguồn chi tiết hình: user chọn chỉ dựa vào chữ trên mạng. Kiểm tra thử (The Fool, The Moon) cho thấy các trang web gần như chỉ nêu ý nghĩa, phần mô tả hình thường lấy từ Rider-Waite-Smith, không phải Deviant Moon. Không viết mô tả hình theo suy đoán. Đề xuất: user gửi ảnh 2 lá để làm thử, hoặc đánh dấu `doTinCay: thap` cho mọi mô tả hình dựa trên chữ. | Đề xuất, chờ user |
 
 ## Lá nguồn mâu thuẫn
 
