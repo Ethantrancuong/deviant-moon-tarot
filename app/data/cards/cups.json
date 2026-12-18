@@ -2,10 +2,7 @@
   {
     "id": "cups-01",
     "mau": true,
-    "ten": {
-      "vi": "Át Cốc",
-      "en": "Ace of Cups"
-    },
+    "ten": "Ace of Cups",
     "loai": "minor",
     "bo": "cups",
     "so": 1,

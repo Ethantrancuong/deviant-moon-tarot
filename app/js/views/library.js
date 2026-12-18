@@ -2,6 +2,7 @@ import { head } from "../ui/layout.js";
 import { mountPicker } from "../ui/picker.js";
 import { cardArt } from "../ui/card-art.js";
 import { cardDetailHTML } from "../ui/card-detail.js";
+import { groupName } from "../data.js";
 import { esc, go } from "../util.js";
 
 export function renderLibrary(root, ctx) {
@@ -23,7 +24,7 @@ function renderDetail(root, { data }, id) {
   root.innerHTML = `
     <a class="back" href="#/thu-vien">← Thư viện</a>
     <div class="hero">${cardArt(card)}</div>
-    <p class="label center">${esc(card.ten.en)}</p>
-    <h1 class="title center">${esc(card.ten.vi)}</h1>
+    <p class="label center">${esc(groupName(card))}</p>
+    <h1 class="title center">${esc(card.ten)}</h1>
     ${cardDetailHTML(card)}`;
 }

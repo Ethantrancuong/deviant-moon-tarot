@@ -2,10 +2,7 @@
   {
     "id": "maj-00",
     "mau": true,
-    "ten": {
-      "vi": "Kẻ Khờ",
-      "en": "The Fool"
-    },
+    "ten": "The Fool",
     "loai": "major",
     "bo": null,
     "so": "0",
@@ -92,10 +89,7 @@
   {
     "id": "maj-18",
     "mau": true,
-    "ten": {
-      "vi": "Mặt Trăng",
-      "en": "The Moon"
-    },
+    "ten": "The Moon",
     "loai": "major",
     "bo": null,
     "so": "18",

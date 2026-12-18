@@ -3,6 +3,7 @@ import { mountPicker } from "../ui/picker.js";
 import { cardArt } from "../ui/card-art.js";
 import { cardDetailHTML } from "../ui/card-detail.js";
 import { store } from "../store.js";
+import { groupName } from "../data.js";
 import { esc, go } from "../util.js";
 
 export function renderOneCard(root, ctx) {
@@ -73,8 +74,8 @@ function renderResult(root, { data, query }) {
   root.innerHTML = `
     <a class="back" href="#/mot-la">← Chọn lại</a>
     <div class="hero">${cardArt(card, { reversed: chieu === "nguoc" })}</div>
-    <p class="label center">${esc(card.ten.en)} · ${chieu === "nguoc" ? "ngược" : "xuôi"}</p>
-    <h1 class="title center">${esc(card.ten.vi)}</h1>
+    <p class="label center">${esc(groupName(card))} · ${chieu === "nguoc" ? "ngược" : "xuôi"}</p>
+    <h1 class="title center">${esc(card.ten)}</h1>
     <p class="center" style="margin-top:10px"><span class="chip">${esc(theme.ten)}</span></p>
     ${cardDetailHTML(card, { chieu, theme })}`;
 }

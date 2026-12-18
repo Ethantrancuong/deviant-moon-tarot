@@ -2,7 +2,7 @@
 import { esc } from "../util.js";
 
 const ROMAN = ["0", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI", "XVII", "XVIII", "XIX", "XX", "XXI"];
-const RANK = { 1: "A", 11: "TĐ", 12: "HS", 13: "HH", 14: "QV" };
+const RANK = { 1: "A", 11: "P", 12: "Kn", 13: "Q", 14: "K" };
 const CREAM = "#FFF6DA";
 const GOLD = "url(#dm-goldu)";
 
@@ -151,7 +151,7 @@ export function cardArt(card, { reversed = false, label = true } = {}) {
     body = COURT[card.so](CREAM) + placed(SUIT[key](CREAM, 2.1 / 0.95), 100, 196, 0.95);
   }
 
-  const aria = `${esc(card.ten.vi)} (${esc(card.ten.en)})`;
+  const aria = esc(card.ten);
   const badge = reversed && label ? `<span class="rev-badge">NGƯỢC</span>` : "";
   return `<div class="card-art${reversed ? " is-reversed" : ""}"><svg viewBox="0 0 200 300" role="img" aria-label="${aria}" xmlns="http://www.w3.org/2000/svg">
     <rect width="200" height="300" rx="22" fill="url(#dm-g-${key})"/>${stars}

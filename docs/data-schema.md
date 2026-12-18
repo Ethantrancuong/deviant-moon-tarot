@@ -24,7 +24,7 @@ Dữ liệu là JSON thuần, nằm trong `app/data/`. App đọc bằng `fetch`
 ```json
 {
   "id": "maj-00",
-  "ten": { "vi": "Kẻ Khờ", "en": "The Fool" },
+  "ten": "The Fool",
   "loai": "major",
   "bo": null,
   "so": "0",

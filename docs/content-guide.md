@@ -28,7 +28,7 @@
 
 - Ngắn, rõ, ngôn ngữ đời thường. Dùng "có thể", "thường gợi ý"; tránh phán chắc chắn về tương lai.
 - Chiều ngược không mặc định là "xấu". Mô tả theo đúng nguồn: bị chặn, quá mức, hướng vào trong, hoặc ngược lại của ý xuôi.
-- Thuật ngữ chuyên môn và tên lá giữ tên Anh bên cạnh tên Việt: "Kẻ Khờ · The Fool".
+- Tên lá và tên bộ luôn viết tiếng Anh (D-016): The Fool, Ace of Cups, Wands. Không dịch tên lá sang tiếng Việt, kể cả trong câu diễn giải. Phần còn lại viết tiếng Việt.
 
 ## 5. Thuật ngữ (đề xuất, chốt ở task 2.1.1)
 
@@ -63,5 +63,5 @@ Nhóm câu hỏi mẫu chốt ở task 4.2.1 (ví dụ: Có/Không, Nên hay kh�
 - [ ] Mỗi ý xuôi/ngược có `dua_tren` hợp lệ hoặc nhãn `truyen_thong`
 - [ ] Không câu nào là dịch sát hoặc chép lại một nguồn
 - [ ] Mỗi ý ≤ 30 từ; từ khóa ≤ 5 mỗi chiều
-- [ ] Dấu tiếng Việt đúng, tên lá có cả tên Anh
+- [ ] Dấu tiếng Việt đúng, tên lá viết tiếng Anh
 - [ ] `doTinCay` và `ghiChuNguon` đã điền
