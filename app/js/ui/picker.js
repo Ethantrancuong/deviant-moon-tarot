@@ -12,7 +12,7 @@ export function mountPicker(root, cards, { total = 78, selectedId = null, onPick
     <div class="pills" role="group" aria-label="Lọc theo bộ">${FILTERS.map((f) =>
       `<button type="button" class="pill pill-sm" data-f="${f.id}" aria-pressed="${f.id === "all"}">${f.ten}</button>`).join("")}</div>
     <label class="search"><span class="sr-only">Tìm lá bài theo tên</span>
-      <input type="search" placeholder="Gõ tên lá bằng tiếng Anh, ví dụ: Cups, The Moon" autocomplete="off" enterkeyhint="search"></label>
+      <input type="search" placeholder="Tên lá bằng tiếng Anh, vd: The Moon" autocomplete="off" enterkeyhint="search"></label>
     <p class="count" aria-live="polite"></p>
     <div class="grid" role="list"></div>`;
 
