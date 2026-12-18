@@ -1,0 +1,92 @@
+[
+  {
+    "id": "cups-01",
+    "mau": true,
+    "ten": {
+      "vi": "Át Cốc",
+      "en": "Ace of Cups"
+    },
+    "loai": "minor",
+    "bo": "cups",
+    "so": 1,
+    "tuKhoa": {
+      "xuoi": [
+        "Từ khóa mẫu 1",
+        "Từ khóa mẫu 2"
+      ],
+      "nguoc": [
+        "Từ khóa mẫu 1",
+        "Từ khóa mẫu 2"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nội dung mẫu để thử khung. Mô tả thật của lá được viết ở Phase 2.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Chi tiết hình mẫu thứ nhất."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Chi tiết hình mẫu thứ hai."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Chi tiết hình mẫu thứ ba."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Tóm tắt chiều xuôi (nội dung mẫu).",
+      "y": [
+        {
+          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Tóm tắt chiều ngược (nội dung mẫu).",
+      "y": [
+        {
+          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Nội dung mẫu để thử khung, chưa phải diễn giải thật."
+  }
+]

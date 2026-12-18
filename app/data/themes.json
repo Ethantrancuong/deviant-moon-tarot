@@ -1,0 +1,9 @@
+[
+  { "id": "tinh-cam", "ten": "Tình cảm", "ghiChu": null },
+  { "id": "suc-khoe", "ten": "Sức khỏe", "ghiChu": "Đây là góc nhìn tham khảo, không thay lời bác sĩ." },
+  { "id": "hoc-hanh", "ten": "Học hành", "ghiChu": null },
+  { "id": "gia-dinh", "ten": "Gia đình", "ghiChu": null },
+  { "id": "su-nghiep", "ten": "Sự nghiệp", "ghiChu": null },
+  { "id": "moi-quan-he", "ten": "Mối quan hệ", "ghiChu": null },
+  { "id": "loi-khuyen", "ten": "Lời khuyên tư vấn", "ghiChu": null }
+]
