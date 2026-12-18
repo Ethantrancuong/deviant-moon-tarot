@@ -16,7 +16,7 @@ Nhật ký quyết định. Trạng thái: **Chốt** (user đã đồng ý) ho�
 | D-010 | 2026-12-19 | Repo công khai (GitHub Pages miễn phí). Repo riêng tư cần gói GitHub trả phí. | Chốt (2026-12-19) |
 | D-011 | 2026-12-19 | Góc nhìn theo chủ đề: ẩn chính viết riêng từng lá, lá phụ viết theo bộ × chủ đề. | Chốt (trong roadmap) |
 | D-012 | 2026-12-19 | Chủ đề Sức khỏe luôn hiện dòng nhắc đây là góc nhìn tham khảo, không thay lời bác sĩ. | Chốt (trong roadmap) |
-| D-013 | 2026-12-19 | App deploy từ thư mục `app/` bằng GitHub Actions, vì `docs/` chứa file dự án không đưa lên mạng. | Đề xuất |
+| D-013 | 2026-12-19 | App deploy từ thư mục `app/` bằng GitHub Actions, vì `docs/` chứa file dự án không đưa lên mạng. | Chốt (2026-12-19) |
 | D-014 | 2026-12-19 | Icon illustration ẩn chính: Phase 1 vẽ 2 lá mẫu (0 Kẻ Khờ, XVIII Mặt Trăng) và dùng biểu tượng dự phòng cho các lá còn lại. 20 lá còn lại được vẽ cùng lúc nhập dữ liệu ẩn chính ở Phase 2.2. Lá phụ đã có đủ bố cục theo bộ. | Chốt |
 | D-015 | 2026-12-19 | Phiên bản cache của service worker sinh bằng `node tools/gen-precache.mjs` (băm nội dung file), chạy mỗi lần trước khi phát hành. | Chốt |
 

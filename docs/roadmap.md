@@ -7,17 +7,17 @@ Trạng thái: Chưa làm / Đang làm / Xong / Bị chặn.
 
 ## Tổng quan tiến độ
 
-Đã xong 16 trong 51 task nhỏ (31%). Task 1.3.1 đang bị chặn: chưa kết nối GitHub.
+Đã xong 18 trong 51 task nhỏ (35%). Phase 1 đã qua cổng chuyển phase (user duyệt 2026-12-19). App chạy tại https://ethantrancuong.github.io/deviant-moon-tarot/
 
 | Phase | Task lớn | Xong / Tổng | % |
 | --- | --- | --- | --- |
 | **Phase 0 – Chuẩn bị** | **Cả phase** | **9 / 9** | **100%** |
 | Phase 0 | 0.1 Brainstorm và chốt quyết định | 4 / 4 | 100% |
 | Phase 0 | 0.2 Bộ file nền tảng | 5 / 5 | 100% |
-| **Phase 1 – Khung PWA** | **Cả phase** | **7 / 9** | **78%** |
+| **Phase 1 – Khung PWA** | **Cả phase** | **9 / 9** | **100%** |
 | Phase 1 | 1.1 Giao diện nền tối | 3 / 3 | 100% |
 | Phase 1 | 1.2 PWA và icon | 3 / 3 | 100% |
-| Phase 1 | 1.3 Đưa lên mạng và thử trên điện thoại | 1 / 3 | 33% |
+| Phase 1 | 1.3 Đưa lên mạng và thử trên điện thoại | 3 / 3 | 100% |
 | **Phase 2 – Dữ liệu 78 lá** | **Cả phase** | **0 / 11** | **0%** |
 | Phase 2 | 2.1 Quy tắc nội dung | 0 / 2 | 0% |
 | Phase 2 | 2.2 Ẩn chính 22 lá | 0 / 3 | 0% |
@@ -34,7 +34,7 @@ Trạng thái: Chưa làm / Đang làm / Xong / Bị chặn.
 | Phase 5 | 5.1 Chất lượng | 0 / 3 | 0% |
 | Phase 5 | 5.2 Tùy chọn | 0 / 2 | 0% |
 | Phase 5 | 5.3 Chốt và bàn giao | 0 / 2 | 0% |
-| **Tổng** | | **16 / 51** | **31%** |
+| **Tổng** | | **18 / 51** | **35%** |
 
 ## Phase 0 – Chuẩn bị
 
@@ -68,8 +68,8 @@ Cổng chuyển phase: app cài được lên điện thoại user từ link Git
 - 1.2.3 Màn Giới thiệu kèm credit – Xong
 
 **1.3 Đưa lên mạng và thử trên điện thoại**
-- 1.3.1 Tạo repo và bật GitHub Pages – Bị chặn (cần user kết nối GitHub trong claude.ai và đồng ý tên repo)
-- 1.3.2 User thử Add to Home Screen – Chưa làm
+- 1.3.1 Tạo repo và bật GitHub Pages – Xong (repo `Ethantrancuong/deviant-moon-tarot`, deploy bằng GitHub Actions)
+- 1.3.2 User thử Add to Home Screen – Xong (user xác nhận icon ổn, 2026-12-19)
 - 1.3.3 Ba lá mẫu để thử khung (dùng icon illustration SVG) – Xong (nội dung giữ chỗ, đánh dấu `mau: true`)
 
 ## Phase 2 – Dữ liệu 78 lá

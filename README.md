@@ -3,7 +3,7 @@
 App web tiếng Việt, nền tối, giúp giải mã và đọc ý nghĩa 78 lá bộ Tarot Deviant Moon. Cài vào điện thoại bằng Add to Home Screen. Dùng cá nhân để học.
 
 - Roadmap (bản chia sẻ, chọn trạng thái trực tiếp): https://claude.ai/artifact/QVHBNPBVsXxYSYWYm5HsK5
-- Trạng thái hiện tại: Phase 1 – khung PWA đã dựng xong ở máy, chờ đưa lên GitHub Pages (xem `docs/roadmap.md`).
+- Trạng thái hiện tại: Phase 1 – khung PWA xong và đã chạy trên GitHub Pages (https://ethantrancuong.github.io/deviant-moon-tarot/). Tiếp theo: Phase 2 – dữ liệu 78 lá (xem `docs/roadmap.md`).
 
 ## 4 tab
 
