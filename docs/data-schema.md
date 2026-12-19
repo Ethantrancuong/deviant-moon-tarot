@@ -88,6 +88,6 @@ App ghép: ý riêng của lá + góc nhìn theo chủ đề (ẩn chính: theo 
 1. Đúng 78 lá, id duy nhất, đủ 22 + 4×14.
 2. Mỗi lá đủ trường bắt buộc, `tuKhoa` ≤ 5 từ.
 3. Mọi `dua_tren` trỏ tới id có thật; ý `tu_hinh` không để trống `dua_tren`.
-4. Mỗi ý ≤ 30 từ.
+4. Mỗi ý ≤ 60 từ (D-019).
 5. Mỗi chủ đề có góc nhìn cho đủ 22 ẩn chính và đủ 4 bộ.
 6. Không còn chuỗi `...` hoặc `TODO`.

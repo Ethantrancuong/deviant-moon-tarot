@@ -27,7 +27,7 @@ for (const c of cards) {
     const y = c[d]?.y || [];
     if (y.length < 2 || y.length > 4) err(`${c.id}.${d}: ${y.length} ý`);
     for (const i of y) {
-      if (wc(i.noiDung) > 30) err(`${c.id}.${d}: ý dài hơn 30 từ`);
+      if (wc(i.noiDung) > 60) err(`${c.id}.${d}: ý dài hơn 60 từ`);
       if (BAD.test(i.noiDung)) err(`${c.id}.${d}: chứa ký tự/nhãn lạ`);
       if (i.loai === "tu_hinh" && !i.dua_tren?.length) err(`${c.id}.${d}: ý tu_hinh thiếu dua_tren`);
       for (const r of i.dua_tren || []) if (!hid.has(r)) err(`${c.id}.${d}: dua_tren ${r} không tồn tại`);

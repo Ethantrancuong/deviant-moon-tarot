@@ -8,7 +8,7 @@ const CREAM = "#FFF6DA";
 const GOLD = "url(#dm-goldu)";
 
 const GRADIENTS = {
-  major: ["#3B1F7A", "#150A38"],
+  major: ["#5A3A1C", "#1B120B"],
   wands: ["#F29A6B", "#D9567A"],
   cups: ["#5CC8F0", "#5B6CF0"],
   swords: ["#B8C4F5", "#6B74B8"],

@@ -7,12 +7,14 @@ import { renderOneCard } from "./views/one-card.js";
 import { renderLibrary } from "./views/library.js";
 import { renderSpread, renderQA } from "./views/coming.js";
 import { renderAbout } from "./views/about.js";
+import { renderCheck } from "./views/check.js";
 
 const ROUTES = {
   "mot-la": renderOneCard,
   "trai-bai": renderSpread,
   "hoi-dap": renderQA,
   "thu-vien": renderLibrary,
+  check: renderCheck,
   "gioi-thieu": renderAbout,
 };
 const view = document.getElementById("view");

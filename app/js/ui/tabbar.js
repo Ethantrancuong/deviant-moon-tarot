@@ -1,7 +1,7 @@
 const TABS = [
   {
     id: "mot-la", ten: "Một lá",
-    icon: `<rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M12 9.5v5M9.5 12h5"/>`,
+    icon: `<rect x="6.5" y="3" width="11" height="18" rx="2.5"/><path d="M13.6 8.6a3.6 3.6 0 1 0 0 6.8 4.4 4.4 0 0 1 0-6.8z"/>`,
   },
   {
     id: "trai-bai", ten: "Trải bài",
@@ -14,6 +14,10 @@ const TABS = [
   {
     id: "thu-vien", ten: "Thư viện",
     icon: [6, 12, 18].flatMap((x) => [6, 12, 18].map((y) => `<circle cx="${x}" cy="${y}" r="1.7"/>`)).join(""),
+  },
+  {
+    id: "check", ten: "Check",
+    icon: `<circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/>`,
   },
 ];
 

@@ -6,10 +6,10 @@
 
 | Khối | Nội dung | Độ dài |
 | --- | --- | --- |
-| Mô tả hình | 3–6 chi tiết nhìn thấy trên lá, mỗi chi tiết có id `h1`, `h2`... | 1 câu ngắn mỗi chi tiết |
-| Diễn giải xuôi | 1 câu tóm tắt + 2–4 ý | mỗi ý ≤ 30 từ |
-| Diễn giải ngược | 1 câu tóm tắt + 2–4 ý | mỗi ý ≤ 30 từ |
-| Góc nhìn theo chủ đề | 1 đoạn ngắn cho mỗi chủ đề và chiều xuôi/ngược | 1–2 câu |
+| Mô tả hình | tổng quan 2–3 câu + 3–6 chi tiết nhìn thấy trên lá, mỗi chi tiết có id `h1`, `h2`... | mỗi chi tiết 1–2 câu đủ chủ vị, nói rõ vị trí, màu, hành động |
+| Diễn giải xuôi | tóm tắt 1–2 câu + 2–4 ý | mỗi ý 25–60 từ, câu hoàn chỉnh (D-019) |
+| Diễn giải ngược | tóm tắt 1–2 câu + 2–4 ý | mỗi ý 25–60 từ, câu hoàn chỉnh (D-019) |
+| Góc nhìn theo chủ đề | 1 đoạn cho mỗi chủ đề và chiều xuôi/ngược | 2–3 câu, nêu lý do rồi gợi ý việc nên làm |
 
 ## 2. Bám sát hình
 
@@ -26,7 +26,7 @@
 
 ## 4. Giọng văn
 
-- Ngắn, rõ, ngôn ngữ đời thường. Dùng "có thể", "thường gợi ý"; tránh phán chắc chắn về tương lai.
+- Rõ và đủ ý, ngôn ngữ đời thường, viết thành câu hoàn chỉnh. Không dùng kiểu rút gọn "hình ảnh: ý nghĩa"; nói hình ảnh nói lên điều gì và vì sao, rồi nêu điều đó có thể áp vào đời sống ra sao. Dùng "có thể", "thường gợi ý"; tránh phán chắc chắn về tương lai.
 - Chiều ngược không mặc định là "xấu". Mô tả theo đúng nguồn: bị chặn, quá mức, hướng vào trong, hoặc ngược lại của ý xuôi.
 - Tên lá và tên bộ luôn viết tiếng Anh (D-016): The Fool, Ace of Cups, Wands. Không dịch tên lá sang tiếng Việt, kể cả trong câu diễn giải. Phần còn lại viết tiếng Việt.
 
@@ -62,6 +62,6 @@ Nhóm câu hỏi mẫu chốt ở task 4.2.1 (ví dụ: Có/Không, Nên hay kh�
 - [ ] Đủ 4 khối, mô tả hình có 3–6 chi tiết có id
 - [ ] Mỗi ý xuôi/ngược có `dua_tren` hợp lệ hoặc nhãn `truyen_thong`
 - [ ] Không câu nào là dịch sát hoặc chép lại một nguồn
-- [ ] Mỗi ý ≤ 30 từ; từ khóa ≤ 5 mỗi chiều
+- [ ] Mỗi ý ≤ 60 từ, đọc một lần là hiểu; từ khóa ≤ 5 mỗi chiều
 - [ ] Dấu tiếng Việt đúng, tên lá viết tiếng Anh
 - [ ] `doTinCay` và `ghiChuNguon` đã điền
