@@ -1,7 +1,7 @@
 // Service worker: cache toàn bộ app khi cài, trả từ cache trước (chạy offline).
 // Hai hằng số bên dưới được ghi lại bởi tools/gen-precache.mjs, không sửa tay.
 /* PRECACHE:START */
-const VERSION = "98e112065e";
+const VERSION = "d138037b6b";
 const PRECACHE = [
   "./",
   "css/fonts.css",
@@ -37,6 +37,7 @@ const PRECACHE = [
   "js/store.js",
   "js/ui/card-art.js",
   "js/ui/card-detail.js",
+  "js/ui/card-images.js",
   "js/ui/layout.js",
   "js/ui/picker.js",
   "js/ui/tabbar.js",

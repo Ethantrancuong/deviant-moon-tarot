@@ -1,3 +1,4 @@
+import { getImageUrl } from "./card-images.js";
 // Icon illustration cho lá bài, sinh bằng SVG (thiết kế gốc, không dùng tranh Deviant Moon).
 import { esc } from "../util.js";
 
@@ -129,6 +130,11 @@ const FALLBACK_MAJOR = (c, id, w) =>
   `<circle cx="50" cy="50" r="32" ${L(c, w)}/><circle cx="50" cy="50" r="25" ${L(c, w * 0.6)} stroke-dasharray="1.5 4" opacity=".7"/>${wash(c, "M50 20L56 44L80 50L56 56L50 80L44 56L20 50L44 44Z", 0.2)}<path d="M50 20L56 44L80 50L56 56L50 80L44 56L20 50L44 44Z" ${L(c, w)}/>`;
 
 export function cardArt(card, { reversed = false, label = true } = {}) {
+  const photo = getImageUrl(card.id);
+  if (photo) {
+    const b = reversed && label ? `<span class="rev-badge">NGƯỢC</span>` : "";
+    return `<div class="card-art has-photo${reversed ? " is-reversed" : ""}"><img src="${photo}" alt="${esc(card.ten)}" decoding="async"/>${b}</div>`;
+  }
   const key = card.loai === "major" ? "major" : card.bo;
   const rnd = seeded(card.id);
   const stars = Array.from({ length: 7 }, () => {

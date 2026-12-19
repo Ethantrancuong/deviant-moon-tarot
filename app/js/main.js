@@ -2,6 +2,7 @@ import { loadData } from "./data.js";
 import { parseHash } from "./util.js";
 import { renderTabbar } from "./ui/tabbar.js";
 import { injectDefs } from "./ui/card-art.js";
+import { loadStoredImages } from "./ui/card-images.js";
 import { renderOneCard } from "./views/one-card.js";
 import { renderLibrary } from "./views/library.js";
 import { renderSpread, renderQA } from "./views/coming.js";
@@ -27,6 +28,8 @@ function drawStars() {
   }
 }
 
+const imagesReady = loadStoredImages();
+
 async function route() {
   const { parts, query } = parseHash();
   if (!(parts[0] in ROUTES)) {
@@ -34,6 +37,7 @@ async function route() {
     return;
   }
   const data = await loadData();
+  await imagesReady;
   renderTabbar(tabbar, parts[0]);
   view.innerHTML = "";
   ROUTES[parts[0]](view, { data, parts, query });
