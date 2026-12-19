@@ -14,12 +14,13 @@ async function getJSON(url, fallback) {
 
 export async function loadData() {
   if (cache) return cache;
-  const [themes, ...lists] = await Promise.all([
+  const [themes, lensMajor, ...lists] = await Promise.all([
     getJSON("data/themes.json", []),
+    getJSON("data/lenses/major.json", {}),
     ...CARD_FILES.map((f) => getJSON(`data/cards/${f}.json`, [])),
   ]);
   const cards = lists.flat();
-  cache = { themes, cards, byId: Object.fromEntries(cards.map((c) => [c.id, c])), total: 78 };
+  cache = { themes, lensMajor, cards, byId: Object.fromEntries(cards.map((c) => [c.id, c])), total: 78 };
   return cache;
 }
 

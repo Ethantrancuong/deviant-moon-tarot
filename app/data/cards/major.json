@@ -1,176 +1,221 @@
 [
   {
     "id": "maj-00",
-    "mau": true,
     "ten": "The Fool",
     "loai": "major",
     "bo": null,
     "so": "0",
     "tuKhoa": {
       "xuoi": [
-        "Từ khóa mẫu 1",
-        "Từ khóa mẫu 2"
+        "Khởi đầu mới",
+        "Tin tưởng",
+        "Hồn nhiên",
+        "Dám thử"
       ],
       "nguoc": [
-        "Từ khóa mẫu 1",
-        "Từ khóa mẫu 2"
+        "Bốc đồng",
+        "Thiếu chuẩn bị",
+        "Do dự"
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nội dung mẫu để thử khung. Mô tả thật của lá được viết ở Phase 2.",
+      "tongQuan": "Một nhân vật mặt trăng ăn mặc như chú hề đứng ở mép đá sát mặt nước, vui vẻ ngước nhìn trời.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Chi tiết hình mẫu thứ nhất."
+          "noiDung": "Bộ đồ hề sọc đỏ và đen, đội mũ hề."
         },
         {
           "id": "h2",
-          "noiDung": "Chi tiết hình mẫu thứ hai."
+          "noiDung": "Đứng sát mép đá cạnh nước, mặt ngước lên trời, vẻ vô tư."
         },
         {
           "id": "h3",
-          "noiDung": "Chi tiết hình mẫu thứ ba."
+          "noiDung": "Vác gậy có buộc bọc đồ nhỏ, tay cầm một bông hoa."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Dưới nước có một con cá lớn đang há miệng."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Một con chó nhỏ bám theo sau chân."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Tóm tắt chiều xuôi (nội dung mẫu).",
+      "tomTat": "Một khởi đầu nhẹ nhàng: bạn dám bước đi dù chưa nhìn thấy hết đường.",
       "y": [
         {
-          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "noiDung": "Đứng sát mép đá mà vẫn ngước nhìn trời: tin tưởng và sẵn sàng bước dù chưa thấy hết đường.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h2"
           ]
         },
         {
-          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "noiDung": "Bọc đồ nhỏ trên đầu gậy: mang ít hành trang, khởi đầu gọn nhẹ, không đòi mọi thứ phải chắc chắn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
-          "loai": "truyen_thong",
-          "dua_tren": []
+          "noiDung": "Bông hoa trong tay và bộ đồ hề: giữ sự hồn nhiên, vui vẻ khi bắt đầu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Con chó bám sau chân: có người đồng hành hoặc trực giác trung thành đi cùng bạn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h5"
+          ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Tóm tắt chiều ngược (nội dung mẫu).",
+      "tomTat": "Bước vội khi chưa nhìn kỹ, hoặc đứng yên vì ngại bắt đầu.",
       "y": [
         {
-          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "noiDung": "Con cá há miệng dưới nước dễ bị bỏ quên: rủi ro có thật nhưng chưa được nhìn tới.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h4"
           ]
         },
         {
-          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "noiDung": "Mặt chỉ ngước lên trời khi chân đã sát mép đá: thiếu chú ý đến thực tế trước mắt.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
-            "h3"
+            "h2"
           ]
         },
         {
-          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
+          "noiDung": "Con chó theo sau bị phớt lờ: lời nhắc của người thân hoặc trực giác không được nghe.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h5"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là nỗi sợ khiến bạn trì hoãn, mãi không dám bước bước đầu tiên.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
     "doTinCay": "thap",
-    "ghiChuNguon": "Nội dung mẫu để thử khung, chưa phải diễn giải thật."
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung về The Fool, viết lại bằng lời mới."
   },
   {
     "id": "maj-18",
-    "mau": true,
     "ten": "The Moon",
     "loai": "major",
     "bo": null,
     "so": "18",
     "tuKhoa": {
       "xuoi": [
-        "Từ khóa mẫu 1",
-        "Từ khóa mẫu 2"
+        "Mơ hồ",
+        "Trực giác",
+        "Nỗi sợ",
+        "Điều ẩn giấu"
       ],
       "nguoc": [
-        "Từ khóa mẫu 1",
-        "Từ khóa mẫu 2"
+        "Sáng tỏ dần",
+        "Lo âu bị nén",
+        "Ảo tưởng lộ ra"
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nội dung mẫu để thử khung. Mô tả thật của lá được viết ở Phase 2.",
+      "tongQuan": "Một đêm lạnh dưới vầng trăng lớn, nơi con đường dẫn về hai tòa tháp xa còn mờ.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Chi tiết hình mẫu thứ nhất."
+          "noiDung": "Vầng trăng lớn với gương mặt trầm tư, tỏa ánh sáng lạnh."
         },
         {
           "id": "h2",
-          "noiDung": "Chi tiết hình mẫu thứ hai."
+          "noiDung": "Con đường ngoằn ngoèo kéo dài về phía hai tòa tháp ở xa."
         },
         {
           "id": "h3",
-          "noiDung": "Chi tiết hình mẫu thứ ba."
+          "noiDung": "Một sinh vật giáp xác từ dưới nước bò lên bờ."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Chó và sói đứng hai bên đường, cùng tru về phía trăng."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Tóm tắt chiều xuôi (nội dung mẫu).",
+      "tomTat": "Mọi thứ nhìn qua ánh sáng mờ: tin cảm giác của mình nhưng đừng vội kết luận.",
       "y": [
         {
-          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "noiDung": "Ánh trăng lạnh với gương mặt trầm tư: bạn thấy sự việc qua ánh sáng mờ nên dễ hiểu sai, hãy kiểm chứng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "noiDung": "Con đường ngoằn ngoèo tới hai tòa tháp xa: có lối đi nhưng chưa thấy đích, nên đi chậm từng đoạn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Sinh vật bò lên từ nước: cảm xúc hoặc ký ức chôn sâu đang trồi lên mặt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
-          "loai": "truyen_thong",
-          "dua_tren": []
+          "noiDung": "Chó và sói cùng tru: phần đã thuần và phần hoang dã trong bạn cùng bị khuấy động, sinh ra lo sợ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Tóm tắt chiều ngược (nội dung mẫu).",
+      "tomTat": "Sương mù dần tan, hoặc nỗi sợ bị nén lại chưa gọi tên.",
       "y": [
         {
-          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "noiDung": "Ánh trăng bớt che mờ: điều bị giấu hoặc ảo tưởng dần lộ ra, bạn nhìn rõ hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "noiDung": "Sinh vật bò lên bờ: thứ từng bị chôn sâu hiện ra, bạn có thể đối diện hoặc tiếp tục né tránh.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
+          "noiDung": "Con đường vẫn dẫn về hai tòa tháp: bớt lo âu, dám đi tiếp dù chưa thật rõ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là lo âu bị đè nén, chưa được nói ra nên vẫn âm ỉ.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
     "doTinCay": "thap",
-    "ghiChuNguon": "Nội dung mẫu để thử khung, chưa phải diễn giải thật."
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), có nhiều nét giống bản Rider-Waite-Smith, chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung về The Moon, viết lại bằng lời mới."
   }
 ]

@@ -1,0 +1,62 @@
+{
+  "maj-00": {
+    "tinh-cam": {
+      "xuoi": "Một mối quan hệ mới hoặc một lần mở lòng. Cứ bước thử, đừng đòi chắc chắn ngay.",
+      "nguoc": "Lao vào quá nhanh, hoặc sợ tổn thương nên đứng ngoài cuộc."
+    },
+    "suc-khoe": {
+      "xuoi": "Thử một thói quen sống mới với tâm thế nhẹ nhàng.",
+      "nguoc": "Bỏ qua dấu hiệu của cơ thể, hoặc làm liều khi chưa tìm hiểu. Hỏi ý kiến bác sĩ khi cần."
+    },
+    "hoc-hanh": {
+      "xuoi": "Bắt đầu một môn hoặc hướng học mới; sự tò mò là lợi thế của bạn.",
+      "nguoc": "Học dở dang vì thiếu kế hoạch, hoặc cứ hoãn việc bắt đầu."
+    },
+    "gia-dinh": {
+      "xuoi": "Một khởi đầu mới trong nhà (chỗ ở, thành viên mới). Giữ tinh thần cởi mở.",
+      "nguoc": "Quyết định bốc đồng có thể ảnh hưởng cả nhà. Nên bàn kỹ trước."
+    },
+    "su-nghiep": {
+      "xuoi": "Một dự án hoặc ngã rẽ mới. Bắt đầu bằng bước nhỏ, đừng chờ mọi thứ hoàn hảo.",
+      "nguoc": "Đổi việc hoặc đầu tư thiếu chuẩn bị, hoặc kẹt lại vì sợ bước đi."
+    },
+    "moi-quan-he": {
+      "xuoi": "Gặp người mới với ít định kiến, sẵn lòng làm quen.",
+      "nguoc": "Tin quá nhanh, hoặc khép lòng không cho ai cơ hội."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy bước bước đầu tiên, nhưng nhìn xuống chân một lần trước khi bước.",
+      "nguoc": "Dừng lại chuẩn bị đúng một việc cần thiết, rồi bắt đầu bằng bước nhỏ."
+    }
+  },
+  "maj-18": {
+    "tinh-cam": {
+      "xuoi": "Cảm xúc mơ hồ, khó đoán tâm ý. Chờ thêm thông tin thay vì kết luận từ nỗi lo.",
+      "nguoc": "Hiểu lầm dần được gỡ, hoặc nỗi bất an bị giấu đi chưa nói ra."
+    },
+    "suc-khoe": {
+      "xuoi": "Căng thẳng, giấc ngủ hoặc lo âu có thể đang nặng hơn. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Lo âu có dấu hiệu dịu lại, hoặc bị nén. Nên chia sẻ với người tin cậy hoặc chuyên gia."
+    },
+    "hoc-hanh": {
+      "xuoi": "Chưa rõ hướng đi, kiến thức còn mờ. Hãy đi chậm và hỏi lại điều chưa chắc.",
+      "nguoc": "Vấn đề dần sáng tỏ; hoặc nỗi sợ thi cử khiến bạn né tránh phần khó."
+    },
+    "gia-dinh": {
+      "xuoi": "Có điều chưa nói ra trong nhà, dễ hiểu lầm nhau. Lắng nghe trước khi phán đoán.",
+      "nguoc": "Điều bị giấu bắt đầu lộ ra; có cơ hội nói chuyện thẳng thắn."
+    },
+    "su-nghiep": {
+      "xuoi": "Thông tin chưa đầy đủ, dễ nhìn sai tình hình. Kiểm chứng trước khi quyết định lớn.",
+      "nguoc": "Tình hình sáng tỏ dần, hoặc bạn tiếp tục né một nỗi lo công việc."
+    },
+    "moi-quan-he": {
+      "xuoi": "Khó đoán người kia nghĩ gì, dễ suy diễn. Hỏi thẳng thay vì tự đoán.",
+      "nguoc": "Sự thật dần lộ ra, hoặc có điều đang bị che giấu hay nén lại."
+    },
+    "loi-khuyen": {
+      "xuoi": "Tin trực giác nhưng kiểm chứng bằng việc cụ thể; đi chậm từng đoạn.",
+      "nguoc": "Gọi tên nỗi sợ ra thành lời, rồi xử lý từng việc một."
+    }
+  }
+}

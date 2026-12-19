@@ -18,17 +18,20 @@ function reading(card, key, open) {
 }
 
 // chieu: "xuoi" | "nguoc" | null (xem cả hai, như ở Thư viện); theme: chủ đề đã chọn hoặc null
-export function cardDetailHTML(card, { chieu = null, theme = null } = {}) {
+export function cardDetailHTML(card, { chieu = null, theme = null, lens = null } = {}) {
   const order = chieu === "nguoc" ? ["nguoc", "xuoi"] : ["xuoi", "nguoc"];
+  const thap = card.doTinCay === "thap" && !card.mau
+    ? `<p class="banner">Mô tả hình của lá này lấy từ nguồn ngoài, chưa đối chiếu với ảnh gốc. Độ tin cậy: thấp.</p>`
+    : "";
   const mau = card.mau
     ? `<p class="banner">Đây là nội dung mẫu để thử khung. Mô tả và diễn giải thật của lá này được viết ở Phase 2.</p>`
     : "";
   const themeBlock = theme
     ? `<section class="panel"><span class="label">Góc nhìn: ${esc(theme.ten)}</span>
-        <p class="note">Phần góc nhìn theo chủ đề được viết ở Phase 3 (task 3.2.4).</p>
+        ${lens ? `<p class="lead" style="margin:6px 0 0">${esc(lens[chieu || "xuoi"])}</p>` : `<p class="note">Góc nhìn theo chủ đề của lá này sẽ có khi nội dung được viết xong.</p>`}
         ${theme.ghiChu ? `<p class="warn">${esc(theme.ghiChu)}</p>` : ""}</section>`
     : "";
-  return `${mau}
+  return `${mau}${thap}
     <section class="panel"><span class="label">Mô tả hình</span>
       <p class="lead" style="margin:0 0 12px">${esc(card.moTaHinh.tongQuan)}</p>
       <ul class="detail-list">${card.moTaHinh.chiTiet.map((d) => `<li><span class="chip">${esc(d.id)}</span>${esc(d.noiDung)}</li>`).join("")}</ul>
