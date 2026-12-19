@@ -1,0 +1,122 @@
+{
+  "cups": {
+    "tinh-cam": {
+      "xuoi": "Cảm xúc là trọng tâm: hãy lắng nghe và nói ra lòng mình.",
+      "nguoc": "Cảm xúc bị kìm hoặc quá tải; cần gọi tên để dễ chịu."
+    },
+    "suc-khoe": {
+      "xuoi": "Chuyện tinh thần ảnh hưởng cơ thể: nghỉ ngơi, thư giãn. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Căng thẳng cảm xúc có thể bộc lộ qua cơ thể; nên chia sẻ hoặc hỏi chuyên gia."
+    },
+    "hoc-hanh": {
+      "xuoi": "Học tốt hơn khi có hứng thú và môi trường dễ chịu.",
+      "nguoc": "Mất hứng hoặc áp lực tình cảm làm việc học chững."
+    },
+    "gia-dinh": {
+      "xuoi": "Chăm sóc và sự ấm áp trong nhà là điều cần nuôi.",
+      "nguoc": "Cảm xúc trong nhà chưa được nói ra."
+    },
+    "su-nghiep": {
+      "xuoi": "Làm việc hợp đam mê và quan hệ đồng nghiệp tử tế.",
+      "nguoc": "Cảm xúc làm lệch quyết định công việc."
+    },
+    "moi-quan-he": {
+      "xuoi": "Cởi mở, thấu cảm, quan tâm nhau.",
+      "nguoc": "Hiểu lầm cảm xúc hoặc phụ thuộc nhau."
+    },
+    "loi-khuyen": {
+      "xuoi": "Nghe trái tim nhưng đừng bỏ qua thực tế.",
+      "nguoc": "Dừng lại để xem cảm xúc đang dẫn mình đi đâu."
+    }
+  },
+  "wands": {
+    "tinh-cam": {
+      "xuoi": "Đam mê và chủ động là chìa khóa trong tình cảm.",
+      "nguoc": "Nóng vội hoặc cạn hứng làm quan hệ chững."
+    },
+    "suc-khoe": {
+      "xuoi": "Năng lượng, vận động và sức sống. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Làm quá sức hoặc cạn năng lượng; nên nghỉ và hỏi chuyên gia khi cần."
+    },
+    "hoc-hanh": {
+      "xuoi": "Hãy bắt tay thực hành; hứng khởi giúp bạn tiến nhanh.",
+      "nguoc": "Bắt đầu nhiều mà không duy trì."
+    },
+    "gia-dinh": {
+      "xuoi": "Cả nhà cùng chung năng lượng và mục tiêu.",
+      "nguoc": "Nóng nảy, tranh cãi trong nhà."
+    },
+    "su-nghiep": {
+      "xuoi": "Sáng kiến, tham vọng và hành động rõ ràng.",
+      "nguoc": "Thiếu kiên nhẫn hoặc kế hoạch chưa chín."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ sôi nổi, có thử thách và lửa.",
+      "nguoc": "Cạnh tranh hoặc nóng tính làm xích mích."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy hành động với mục tiêu rõ.",
+      "nguoc": "Chậm lại, tránh bốc đồng."
+    }
+  },
+  "swords": {
+    "tinh-cam": {
+      "xuoi": "Cần nói rõ, trung thực với nhau.",
+      "nguoc": "Lời nói sắc hoặc im lặng làm tổn thương."
+    },
+    "suc-khoe": {
+      "xuoi": "Chú ý căng thẳng, giấc ngủ và suy nghĩ lo âu. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Lo âu kéo dài; nên chia sẻ hoặc hỏi chuyên gia."
+    },
+    "hoc-hanh": {
+      "xuoi": "Tư duy rõ, phân tích tốt, chú ý lập luận.",
+      "nguoc": "Suy nghĩ rối hoặc tự phê bình quá nhiều."
+    },
+    "gia-dinh": {
+      "xuoi": "Trao đổi thẳng, rõ ràng và công bằng trong nhà.",
+      "nguoc": "Mâu thuẫn bằng lời hoặc im lặng lạnh."
+    },
+    "su-nghiep": {
+      "xuoi": "Lý trí, phân tích và quyết định sáng suốt.",
+      "nguoc": "Cẩn thận lời nói và quyết định vội."
+    },
+    "moi-quan-he": {
+      "xuoi": "Giao tiếp rõ, ranh giới rõ.",
+      "nguoc": "Hiểu lầm hoặc xung đột bằng lời."
+    },
+    "loi-khuyen": {
+      "xuoi": "Suy nghĩ kỹ rồi hãy nói và quyết định.",
+      "nguoc": "Đừng để nỗi lo lấn át thực tế."
+    }
+  },
+  "pentacles": {
+    "tinh-cam": {
+      "xuoi": "Tình cảm bền, thực tế và có cam kết.",
+      "nguoc": "Quá vật chất hoặc thiếu quan tâm cảm xúc."
+    },
+    "suc-khoe": {
+      "xuoi": "Thói quen ăn ngủ, vận động đều là nền tảng. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Bỏ bê thói quen cơ bản; nên đi khám định kỳ."
+    },
+    "hoc-hanh": {
+      "xuoi": "Học kiên trì, từng bước và áp dụng vào thực tế.",
+      "nguoc": "Lơ là hoặc học chưa vào việc thực tế."
+    },
+    "gia-dinh": {
+      "xuoi": "Ổn định, an toàn và chăm lo cho cả nhà.",
+      "nguoc": "Lo tiền bạc hoặc áp lực trách nhiệm."
+    },
+    "su-nghiep": {
+      "xuoi": "Làm việc chăm, tay nghề và thu nhập vững.",
+      "nguoc": "Công việc chưa ổn hoặc quá chú ý tiền."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ ổn định, dựa trên hành động cụ thể.",
+      "nguoc": "Quan hệ thiên về lợi ích hoặc kém linh hoạt."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy làm từng bước, chắc chắn.",
+      "nguoc": "Xem lại thứ tự ưu tiên về tiền bạc và thời gian."
+    }
+  }
+}

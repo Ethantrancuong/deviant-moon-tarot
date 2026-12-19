@@ -5,7 +5,7 @@
       "nguoc": "Lao vào quá nhanh, hoặc sợ tổn thương nên đứng ngoài cuộc."
     },
     "suc-khoe": {
-      "xuoi": "Thử một thói quen sống mới với tâm thế nhẹ nhàng.",
+      "xuoi": "Thử một thói quen sống mới với tâm thế nhẹ nhàng. Tham khảo, không thay lời bác sĩ.",
       "nguoc": "Bỏ qua dấu hiệu của cơ thể, hoặc làm liều khi chưa tìm hiểu. Hỏi ý kiến bác sĩ khi cần."
     },
     "hoc-hanh": {
@@ -57,6 +57,606 @@
     "loi-khuyen": {
       "xuoi": "Tin trực giác nhưng kiểm chứng bằng việc cụ thể; đi chậm từng đoạn.",
       "nguoc": "Gọi tên nỗi sợ ra thành lời, rồi xử lý từng việc một."
+    }
+  },
+  "maj-01": {
+    "tinh-cam": {
+      "xuoi": "Chủ động bày tỏ và hành động; bạn có đủ khả năng làm mối quan hệ tiến lên.",
+      "nguoc": "Lời nói hay hơn việc làm, hoặc có người dùng sự khéo léo để thao túng."
+    },
+    "suc-khoe": {
+      "xuoi": "Năng lượng và ý chí tốt để bắt đầu thói quen mới. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Bắt đầu nhiều thứ mà không duy trì được, hoặc tin cách chữa thiếu kiểm chứng."
+    },
+    "hoc-hanh": {
+      "xuoi": "Bạn có đủ kiến thức nền; hãy bắt tay thực hành thay vì chỉ nghĩ.",
+      "nguoc": "Học rải rác, thiếu tập trung, hoặc không tận dụng điều đã biết."
+    },
+    "gia-dinh": {
+      "xuoi": "Bạn có thể là người khởi xướng việc tốt cho cả nhà; hành động cụ thể.",
+      "nguoc": "Hứa hẹn nhiều trong nhà nhưng thiếu thực hiện."
+    },
+    "su-nghiep": {
+      "xuoi": "Thời điểm tốt để triển khai ý tưởng; tận dụng mọi nguồn lực đang có.",
+      "nguoc": "Tài năng bị lãng phí, hoặc cẩn thận với lời hứa quá đẹp."
+    },
+    "moi-quan-he": {
+      "xuoi": "Giao tiếp rõ, khéo léo, tạo ấn tượng tốt với người đối diện.",
+      "nguoc": "Cẩn thận lời nói hoa mỹ; kiểm tra xem người kia có thật lòng không."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy dùng đúng thứ bạn đang có để bắt đầu; đừng chờ thêm công cụ.",
+      "nguoc": "Gom nguồn lực lại và chọn một việc, thay vì làm tản mạn."
+    }
+  },
+  "maj-02": {
+    "tinh-cam": {
+      "xuoi": "Có điều chưa nói ra; lắng nghe cảm giác và chờ người kia mở lòng.",
+      "nguoc": "Bí mật hoặc im lặng kéo dài làm hai người xa nhau."
+    },
+    "suc-khoe": {
+      "xuoi": "Lắng nghe cơ thể và giấc ngủ. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Bỏ qua tín hiệu cơ thể; nên khám hoặc hỏi chuyên gia khi cần."
+    },
+    "hoc-hanh": {
+      "xuoi": "Học bằng quan sát và suy ngẫm; có kiến thức ẩn cần thời gian để hiểu.",
+      "nguoc": "Học bề mặt, thiếu hiểu sâu; đừng bỏ qua điều bạn linh cảm là chưa ổn."
+    },
+    "gia-dinh": {
+      "xuoi": "Trong nhà có điều chưa nói; quan sát nhẹ nhàng, tránh ép hỏi.",
+      "nguoc": "Bí mật trong gia đình làm không khí nặng nề, cần chia sẻ."
+    },
+    "su-nghiep": {
+      "xuoi": "Thông tin chưa đầy đủ; quan sát trước khi quyết định.",
+      "nguoc": "Bỏ qua trực giác về một đối tác hoặc cơ hội; nên kiểm tra kỹ."
+    },
+    "moi-quan-he": {
+      "xuoi": "Người kia có điều chưa nói; kiên nhẫn chờ thay vì ép.",
+      "nguoc": "Bí mật hoặc khoảng cách im lặng đang làm quan hệ xa dần."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy tin vào cảm giác bên trong và chờ thêm thông tin.",
+      "nguoc": "Nghe lại trực giác của mình; bạn đã biết câu trả lời nhưng chưa tin."
+    }
+  },
+  "maj-03": {
+    "tinh-cam": {
+      "xuoi": "Tình cảm nồng ấm, chăm sóc nhau; có thể có tin vui hoặc sự gắn kết sâu hơn.",
+      "nguoc": "Quan tâm quá mức làm người kia ngạt, hoặc bạn bỏ quên nhu cầu của mình."
+    },
+    "suc-khoe": {
+      "xuoi": "Cơ thể cần nuôi dưỡng, nghỉ ngơi và ăn uống đủ chất. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Chăm người khác mà bỏ bản thân; nên dành thời gian chăm sóc chính mình."
+    },
+    "hoc-hanh": {
+      "xuoi": "Môi trường học thoải mái giúp bạn nảy nở; sáng tạo được nuôi dưỡng.",
+      "nguoc": "Học trong áp lực làm kiệt sức; cần nghỉ và nuôi lại hứng thú."
+    },
+    "gia-dinh": {
+      "xuoi": "Gia đình ấm áp, có người chăm lo; có thể thêm thành viên hoặc sự sung túc.",
+      "nguoc": "Bảo bọc quá mức trong nhà, hoặc nhà thiếu sự quan tâm."
+    },
+    "su-nghiep": {
+      "xuoi": "Dự án đang được nuôi lớn; sáng tạo và kiên nhẫn sẽ có quả.",
+      "nguoc": "Dự án chưa nảy mầm hoặc bạn làm việc mà không được nuôi dưỡng."
+    },
+    "moi-quan-he": {
+      "xuoi": "Mối quan hệ thân thiết, nuôi dưỡng nhau và cho đi một cách tự nhiên.",
+      "nguoc": "Người kia bảo bọc hoặc phụ thuộc quá mức; cần giữ ranh giới."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy nuôi dưỡng điều bạn muốn và kiên nhẫn đợi nó lớn.",
+      "nguoc": "Đừng bỏ rơi chính mình; chăm bản thân trước để có thể chăm người khác."
+    }
+  },
+  "maj-04": {
+    "tinh-cam": {
+      "xuoi": "Mối quan hệ cần sự ổn định, cam kết và người biết che chở.",
+      "nguoc": "Kiểm soát hoặc cứng nhắc làm người kia ngột ngạt."
+    },
+    "suc-khoe": {
+      "xuoi": "Giữ kỷ luật sinh hoạt, lịch ngủ và thói quen. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Thiếu kỷ luật hoặc quá khắt khe với cơ thể; cần cân bằng."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kỷ luật và kế hoạch học rõ ràng sẽ giúp bạn tiến bộ.",
+      "nguoc": "Quá cứng nhắc hoặc thiếu kỷ luật làm việc học kém hiệu quả."
+    },
+    "gia-dinh": {
+      "xuoi": "Có người giữ vai trò trụ cột; quy tắc rõ trong nhà giúp ổn định.",
+      "nguoc": "Gia đình có người độc đoán, kiểm soát hoặc thiếu người đứng ra."
+    },
+    "su-nghiep": {
+      "xuoi": "Thời điểm tốt để xây cấu trúc, lãnh đạo và chịu trách nhiệm.",
+      "nguoc": "Kiểm soát quá mức hoặc thiếu lãnh đạo; cứng nhắc làm đội mất động lực."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ dựa trên tôn trọng và ranh giới rõ ràng.",
+      "nguoc": "Có người muốn áp đặt; cần giữ giới hạn của mình."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy lập cấu trúc rõ và dám chịu trách nhiệm cho quyết định.",
+      "nguoc": "Nới lỏng sự kiểm soát và lắng nghe thêm ý kiến."
+    }
+  },
+  "maj-05": {
+    "tinh-cam": {
+      "xuoi": "Một mối quan hệ theo chuẩn mực, hướng đến cam kết rõ ràng.",
+      "nguoc": "Khuôn khổ cũ không hợp; cần cách riêng của hai người."
+    },
+    "suc-khoe": {
+      "xuoi": "Làm theo phác đồ và lời khuyên chuyên môn đáng tin. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Nghi ngờ cách điều trị truyền thống hoặc tự thử cách khác; nên hỏi chuyên gia."
+    },
+    "hoc-hanh": {
+      "xuoi": "Thầy giỏi và chương trình bài bản sẽ giúp bạn học tốt.",
+      "nguoc": "Phương pháp học cũ không hợp, hãy tìm cách riêng."
+    },
+    "gia-dinh": {
+      "xuoi": "Truyền thống gia đình, nghi lễ và giá trị chung giữ nhà gắn bó.",
+      "nguoc": "Gia đình có quy tắc cũ làm bạn ngột ngạt; cần trao đổi để đổi mới."
+    },
+    "su-nghiep": {
+      "xuoi": "Làm theo quy trình, học từ người đi trước, tuân theo quy tắc tổ chức.",
+      "nguoc": "Quy trình cũ không còn hợp; bạn muốn đổi cách làm."
+    },
+    "moi-quan-he": {
+      "xuoi": "Mối quan hệ có chuẩn mực và giá trị chung, có người dẫn dắt.",
+      "nguoc": "Có người áp đặt hoặc không hợp với quy ước xã hội; bạn muốn tự do."
+    },
+    "loi-khuyen": {
+      "xuoi": "Học từ người có kinh nghiệm và tôn trọng quy tắc đã được chứng minh.",
+      "nguoc": "Thử tìm lối đi riêng nếu khuôn khổ cũ không còn hợp."
+    }
+  },
+  "maj-06": {
+    "tinh-cam": {
+      "xuoi": "Một sự kết nối thật và cần lựa chọn rõ về điều bạn muốn.",
+      "nguoc": "Bất đồng giá trị hoặc phân vân giữa hai người."
+    },
+    "suc-khoe": {
+      "xuoi": "Chọn lối sống hợp giá trị của mình sẽ tốt cho cơ thể. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Lối sống trái giá trị làm bạn căng thẳng."
+    },
+    "hoc-hanh": {
+      "xuoi": "Chọn ngành hoặc hướng học hợp với giá trị bản thân.",
+      "nguoc": "Phân vân giữa hai hướng; chọn sai theo áp lực người khác."
+    },
+    "gia-dinh": {
+      "xuoi": "Gia đình hòa hợp, có sự chọn lựa chung trong nhà.",
+      "nguoc": "Bất đồng trong nhà vì giá trị khác nhau."
+    },
+    "su-nghiep": {
+      "xuoi": "Chọn công việc hợp giá trị và có người đồng hành đáng tin.",
+      "nguoc": "Chọn việc vì cám dỗ, lệch giá trị bản thân."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ dựa trên sự thành thật và tôn trọng lẫn nhau.",
+      "nguoc": "Hiểu lầm, mất cân bằng hoặc khác nhau về giá trị."
+    },
+    "loi-khuyen": {
+      "xuoi": "Chọn theo điều bạn thực sự coi trọng, không theo cám dỗ.",
+      "nguoc": "Dừng lại xem lựa chọn có đúng giá trị của bạn không."
+    }
+  },
+  "maj-07": {
+    "tinh-cam": {
+      "xuoi": "Bạn chủ động theo đuổi và dẫn dắt mối quan hệ với ý chí rõ.",
+      "nguoc": "Hai bên kéo nhau về hai hướng; cần thống nhất."
+    },
+    "suc-khoe": {
+      "xuoi": "Kỷ luật và ý chí giúp bạn đạt mục tiêu sức khỏe. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Nóng vội muốn kết quả; nên đi từ từ và có hướng dẫn."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kiên trì giúp bạn vượt qua kỳ thi hoặc mục tiêu học.",
+      "nguoc": "Phân tán hoặc bị hai áp lực kéo ngược; cần ưu tiên."
+    },
+    "gia-dinh": {
+      "xuoi": "Cả nhà cùng tiến về một mục tiêu chung, có người dẫn dắt.",
+      "nguoc": "Các thành viên kéo nhau hai hướng; cần nói chuyện."
+    },
+    "su-nghiep": {
+      "xuoi": "Thời điểm tốt để tiến lên dự án, có quyết tâm và chiến thắng.",
+      "nguoc": "Mất phương hướng hoặc hiếu thắng; cần chọn đúng hướng."
+    },
+    "moi-quan-he": {
+      "xuoi": "Hợp tác tiến về mục tiêu chung, cùng chiến đấu cho điều quan trọng.",
+      "nguoc": "Cạnh tranh hoặc kéo nhau về hai phía."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy định rõ mục tiêu và điều khiển các lực kéo trái chiều.",
+      "nguoc": "Dừng lại xác định phương hướng trước khi tiến tiếp."
+    }
+  },
+  "maj-08": {
+    "tinh-cam": {
+      "xuoi": "Tình cảm dịu dàng, kiên nhẫn; bạn xử lý khó khăn bằng sự mềm mỏng.",
+      "nguoc": "Nóng giận hoặc nghi ngờ bản thân làm mối quan hệ chao đảo."
+    },
+    "suc-khoe": {
+      "xuoi": "Nội lực bền bỉ, hồi phục dần. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Kiệt sức, thiếu tự tin vào khả năng hồi phục; cần hỗ trợ."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kiên trì và nhẹ nhàng sẽ giúp bạn vượt qua môn khó.",
+      "nguoc": "Nản và nghi ngờ khả năng của mình; hãy bắt đầu bằng bước nhỏ."
+    },
+    "gia-dinh": {
+      "xuoi": "Gia đình giải quyết xung đột bằng sự kiên nhẫn và trắc ẩn.",
+      "nguoc": "Cãi vã bùng nổ; cần bình tĩnh và đừng áp đặt."
+    },
+    "su-nghiep": {
+      "xuoi": "Bình tĩnh xử lý áp lực; sức mạnh mềm có hiệu quả hơn cứng rắn.",
+      "nguoc": "Mất kiểm soát cảm xúc nơi làm việc, hoặc tự ti."
+    },
+    "moi-quan-he": {
+      "xuoi": "Kiên nhẫn và thấu hiểu giúp xoa dịu người khó tính.",
+      "nguoc": "Hiểu lầm hoặc dùng sức ép; thử dịu dàng hơn."
+    },
+    "loi-khuyen": {
+      "xuoi": "Giữ bình tĩnh và dịu dàng với chính mình và người khác.",
+      "nguoc": "Tin vào sức mạnh của mình; đừng nghĩ mình yếu."
+    }
+  },
+  "maj-09": {
+    "tinh-cam": {
+      "xuoi": "Thời gian suy nghĩ về điều bạn thực sự muốn trong tình cảm.",
+      "nguoc": "Thu mình quá mức làm bạn xa người thương."
+    },
+    "suc-khoe": {
+      "xuoi": "Cần nghỉ ngơi yên tĩnh và lắng nghe cơ thể. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Cô lập kéo dài ảnh hưởng tinh thần; hãy chia sẻ với người tin cậy."
+    },
+    "hoc-hanh": {
+      "xuoi": "Tự học, nghiên cứu sâu và tìm hướng đi riêng.",
+      "nguoc": "Học một mình quá lâu hoặc bế tắc; nên hỏi thầy cô."
+    },
+    "gia-dinh": {
+      "xuoi": "Một người trong nhà cần không gian riêng để suy nghĩ.",
+      "nguoc": "Có người cô lập trong gia đình; cần quan tâm nhẹ nhàng."
+    },
+    "su-nghiep": {
+      "xuoi": "Tìm hướng đi dài hạn của mình bằng cách tách khỏi ồn ào.",
+      "nguoc": "Thu mình trong công việc hoặc mất phương hướng nghề nghiệp."
+    },
+    "moi-quan-he": {
+      "xuoi": "Cần khoảng lặng riêng; hãy tôn trọng nhu cầu ở một mình.",
+      "nguoc": "Khoảng cách trở nên cô đơn; nên liên lạc."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy dừng, ở một mình một chút và tự soi đường.",
+      "nguoc": "Đừng trốn tránh; hãy ra khỏi hang và nhờ người dẫn đường."
+    }
+  },
+  "maj-10": {
+    "tinh-cam": {
+      "xuoi": "Mối quan hệ đang bước sang một chu kỳ mới; hãy đón nhận thay đổi.",
+      "nguoc": "Quan hệ vướng một vòng lặp cũ; cần thoát ra."
+    },
+    "suc-khoe": {
+      "xuoi": "Sức khỏe có chu kỳ lên xuống; sẽ có đổi thay. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Cảm giác xui hoặc lặp lại thói quen xấu."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kết quả học có lúc lên, lúc xuống; đừng nản.",
+      "nguoc": "Lặp lại cùng sai lầm khi học; cần đổi cách."
+    },
+    "gia-dinh": {
+      "xuoi": "Gia đình bước vào chu kỳ mới, có biến đổi.",
+      "nguoc": "Gia đình lặp lại cùng xung đột, khó thay đổi."
+    },
+    "su-nghiep": {
+      "xuoi": "Cơ hội đang xoay chiều; hãy nắm bắt khi thuận lợi.",
+      "nguoc": "Thời vận xuống; đừng chống lại, thích nghi và chờ chu kỳ mới."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ có lúc lên xuống; thích nghi cùng nhau.",
+      "nguoc": "Quan hệ lặp lại vòng cũ; hãy đổi cách tiếp cận."
+    },
+    "loi-khuyen": {
+      "xuoi": "Mọi thứ đều xoay vòng; hãy thích nghi thay vì bám chặt.",
+      "nguoc": "Dừng lại xem mình đang lặp lại điều gì."
+    }
+  },
+  "maj-11": {
+    "tinh-cam": {
+      "xuoi": "Quan hệ cần sự công bằng và thành thật hai chiều.",
+      "nguoc": "Bất công hoặc thiên vị trong quan hệ."
+    },
+    "suc-khoe": {
+      "xuoi": "Cân bằng giữa làm và nghỉ; đủ giấc, đủ chất. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Mất cân bằng lối sống; bỏ qua hệ quả sức khỏe."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kết quả học xứng với công sức bỏ ra.",
+      "nguoc": "Đánh giá không công bằng hoặc bạn né trách nhiệm học."
+    },
+    "gia-dinh": {
+      "xuoi": "Trong nhà cần công bằng; chia việc và trách nhiệm rõ ràng.",
+      "nguoc": "Một người trong nhà chịu thiệt; cần nói thẳng."
+    },
+    "su-nghiep": {
+      "xuoi": "Quyết định công bằng, có trách nhiệm; vấn đề pháp lý, hợp đồng rõ ràng.",
+      "nguoc": "Thiên vị hoặc quyết định thiếu công bằng; kiểm tra lại."
+    },
+    "moi-quan-he": {
+      "xuoi": "Nói thẳng, công bằng và đối xử bình đẳng với nhau.",
+      "nguoc": "Một bên chịu bất công; cần cân lại."
+    },
+    "loi-khuyen": {
+      "xuoi": "Cân nhắc đủ hai phía và chịu trách nhiệm với lựa chọn.",
+      "nguoc": "Đừng né trách nhiệm; xem lại có công bằng không."
+    }
+  },
+  "maj-12": {
+    "tinh-cam": {
+      "xuoi": "Dừng lại một chút để nhìn mối quan hệ từ góc khác.",
+      "nguoc": "Mắc kẹt trong quan hệ và hy sinh mà không đổi lại."
+    },
+    "suc-khoe": {
+      "xuoi": "Cơ thể cần nghỉ và buông bỏ căng thẳng. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Bế tắc kéo dài; cần hướng dẫn mới."
+    },
+    "hoc-hanh": {
+      "xuoi": "Đổi cách học hoặc dừng để hiểu sâu hơn.",
+      "nguoc": "Bế tắc hoặc trì hoãn việc học; cần đổi cách."
+    },
+    "gia-dinh": {
+      "xuoi": "Cần kiên nhẫn chờ và nhìn việc nhà từ góc của người khác.",
+      "nguoc": "Hy sinh quá nhiều cho gia đình mà không được ghi nhận."
+    },
+    "su-nghiep": {
+      "xuoi": "Dự án tạm dừng chờ thời điểm; góc nhìn mới sẽ mở ra.",
+      "nguoc": "Trì hoãn hoặc hy sinh vô ích; cần quyết định."
+    },
+    "moi-quan-he": {
+      "xuoi": "Hãy nhìn quan hệ từ góc nhìn của người kia.",
+      "nguoc": "Mắc kẹt; một bên hy sinh quá nhiều."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy chờ và nhìn khác đi; đừng vội hành động.",
+      "nguoc": "Đừng bế tắc mãi; bước ra khỏi tư thế cũ."
+    }
+  },
+  "maj-13": {
+    "tinh-cam": {
+      "xuoi": "Một giai đoạn tình cảm khép lại để mở ra điều mới.",
+      "nguoc": "Khó buông một mối quan hệ đã hết; níu kéo làm đau thêm."
+    },
+    "suc-khoe": {
+      "xuoi": "Thay đổi lối sống tích cực; kết thúc thói quen cũ. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Níu thói quen không tốt; cần chuyển đổi dần."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kết thúc một giai đoạn học và mở ra giai đoạn mới.",
+      "nguoc": "Níu cách học cũ; cần đổi hướng."
+    },
+    "gia-dinh": {
+      "xuoi": "Giai đoạn chuyển giao trong gia đình; hãy đón nhận thay đổi.",
+      "nguoc": "Khó chấp nhận một thay đổi lớn trong nhà."
+    },
+    "su-nghiep": {
+      "xuoi": "Kết thúc một vai trò hoặc dự án để nhường chỗ cho điều mới.",
+      "nguoc": "Níu giữ công việc cũ đã hết; chống lại đổi thay."
+    },
+    "moi-quan-he": {
+      "xuoi": "Một mối quan hệ cần được chuyển hóa hoặc kết thúc.",
+      "nguoc": "Níu kéo quan hệ đã hết hạn."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy buông điều đã hết để mở đường cho điều mới.",
+      "nguoc": "Đừng níu mãi; thay đổi đang chờ bạn."
+    }
+  },
+  "maj-14": {
+    "tinh-cam": {
+      "xuoi": "Hai người điều chỉnh nhịp cho vừa nhau; kiên nhẫn hòa hợp.",
+      "nguoc": "Lệch nhịp hoặc cực đoan; cần tìm lại điểm giữa."
+    },
+    "suc-khoe": {
+      "xuoi": "Cân bằng nhẹ nhàng giữa nghỉ và vận động. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Lối sống mất cân bằng, làm quá hoặc bỏ bê."
+    },
+    "hoc-hanh": {
+      "xuoi": "Học đều tay, trộn lý thuyết và thực hành sẽ hiệu quả.",
+      "nguoc": "Học dồn hoặc bỏ bê; cần nhịp ổn định."
+    },
+    "gia-dinh": {
+      "xuoi": "Trong nhà cần hòa giải và cân bằng, mỗi người nhường một chút.",
+      "nguoc": "Mâu thuẫn do mỗi người đi một cực."
+    },
+    "su-nghiep": {
+      "xuoi": "Hợp tác nhịp nhàng, tiến từng bước vừa phải.",
+      "nguoc": "Làm quá sức hoặc thiếu cân bằng giữa các phần việc."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ hài hòa nhờ biết điều chỉnh và lắng nghe.",
+      "nguoc": "Không hợp nhịp; cần thỏa hiệp."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy tìm điểm giữa và đi từ từ, đừng vội.",
+      "nguoc": "Điều chỉnh lại những gì đang lệch."
+    }
+  },
+  "maj-15": {
+    "tinh-cam": {
+      "xuoi": "Có sự ràng buộc hoặc ham muốn mạnh; hãy tự hỏi mình có đang tự do không.",
+      "nguoc": "Thoát khỏi một mối ràng buộc không lành mạnh."
+    },
+    "suc-khoe": {
+      "xuoi": "Để ý thói quen khó bỏ hoặc lệ thuộc. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Bắt đầu thoát khỏi thói quen xấu; có thể tìm người hỗ trợ."
+    },
+    "hoc-hanh": {
+      "xuoi": "Bị cuốn vào thứ gây xao nhãng; hãy giữ kiểm soát.",
+      "nguoc": "Gỡ được sự xao nhãng; lấy lại sự tập trung."
+    },
+    "gia-dinh": {
+      "xuoi": "Có sự ràng buộc hoặc áp lực kiểm soát trong nhà.",
+      "nguoc": "Dần thoát khỏi mô thức cũ trong gia đình."
+    },
+    "su-nghiep": {
+      "xuoi": "Cám dỗ lợi nhuận hoặc ràng buộc hợp đồng; xem kỹ điều khoản.",
+      "nguoc": "Gỡ khỏi ràng buộc công việc không lành mạnh."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ có sự phụ thuộc hoặc kiểm soát; xem có tự nguyện không.",
+      "nguoc": "Cắt đứt hoặc nới lỏng một quan hệ ràng buộc."
+    },
+    "loi-khuyen": {
+      "xuoi": "Nhìn rõ điều đang trói bạn; xích này bạn có thể gỡ.",
+      "nguoc": "Bạn đang bắt đầu tự do; tiếp tục giữ vững."
+    }
+  },
+  "maj-16": {
+    "tinh-cam": {
+      "xuoi": "Một cú sốc hoặc sự thật bất ngờ làm quan hệ rung chuyển.",
+      "nguoc": "Tránh né một đổ vỡ đã chờ sẵn; chuẩn bị tinh thần."
+    },
+    "suc-khoe": {
+      "xuoi": "Cơ thể báo động mạnh; hãy nghỉ và đi khám nếu cần. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Cú sốc nhẹ đi; hồi phục sau căng thẳng."
+    },
+    "hoc-hanh": {
+      "xuoi": "Kết quả bất ngờ hoặc phải đổi kế hoạch học đột ngột.",
+      "nguoc": "Tránh được rắc rối nhưng vẫn cần học lại điều quan trọng."
+    },
+    "gia-dinh": {
+      "xuoi": "Thay đổi bất ngờ trong nhà; hãy đứng cạnh nhau.",
+      "nguoc": "Lo âu kéo dài vì biến cố trước đó."
+    },
+    "su-nghiep": {
+      "xuoi": "Biến động bất ngờ làm sụp kế hoạch cũ; xây lại chắc hơn.",
+      "nguoc": "Né được thiệt hại nhưng vẫn cần sửa nền móng."
+    },
+    "moi-quan-he": {
+      "xuoi": "Sự thật phơi bày, quan hệ phải đổi hoặc kết thúc.",
+      "nguoc": "Níu kéo cấu trúc đã lung lay."
+    },
+    "loi-khuyen": {
+      "xuoi": "Cấu trúc cũ đã sụp; hãy xây lại chắc hơn.",
+      "nguoc": "Đừng sợ thay đổi; sửa sớm sẽ đỡ vỡ lớn."
+    }
+  },
+  "maj-17": {
+    "tinh-cam": {
+      "xuoi": "Hy vọng và sự chữa lành; mở lòng tin vào điều tốt.",
+      "nguoc": "Mất niềm tin tạm thời; hãy dịu dàng với bản thân."
+    },
+    "suc-khoe": {
+      "xuoi": "Chữa lành và hồi phục dần. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Cạn năng lượng; cần nghỉ và bổ sung."
+    },
+    "hoc-hanh": {
+      "xuoi": "Cảm hứng và hy vọng giúp bạn học tốt.",
+      "nguoc": "Mất cảm hứng; hãy tìm lại nguồn động lực."
+    },
+    "gia-dinh": {
+      "xuoi": "Bình yên trở lại trong nhà; tin vào tương lai chung.",
+      "nguoc": "Mất hy vọng hoặc thiếu sự gắn kết."
+    },
+    "su-nghiep": {
+      "xuoi": "Hướng đi rõ ràng, được truyền cảm hứng và cởi mở.",
+      "nguoc": "Mất niềm tin; tạm nghỉ rồi tìm lại ý nghĩa."
+    },
+    "moi-quan-he": {
+      "xuoi": "Chân thành, cởi mở và tin tưởng nhau.",
+      "nguoc": "Mất niềm tin; cần xây lại sự an tâm."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy giữ hy vọng và tiếp tục rót năng lượng vào điều bạn tin.",
+      "nguoc": "Tìm lại niềm tin vào chính mình."
+    }
+  },
+  "maj-19": {
+    "tinh-cam": {
+      "xuoi": "Niềm vui rõ ràng, hạnh phúc và chân thành.",
+      "nguoc": "Niềm vui chưa trọn; đừng quá lạc quan."
+    },
+    "suc-khoe": {
+      "xuoi": "Sức sống tốt, nhiều năng lượng. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Năng lượng tạm xuống; nên nghỉ ngơi."
+    },
+    "hoc-hanh": {
+      "xuoi": "Học hiệu quả, kết quả sáng sủa.",
+      "nguoc": "Chủ quan hoặc kết quả chậm hơn mong đợi."
+    },
+    "gia-dinh": {
+      "xuoi": "Gia đình vui vẻ, đầm ấm, có tin vui.",
+      "nguoc": "Niềm vui bị che mờ tạm thời."
+    },
+    "su-nghiep": {
+      "xuoi": "Thành công rõ ràng, được ghi nhận.",
+      "nguoc": "Thành quả đến chậm; đừng quá chủ quan."
+    },
+    "moi-quan-he": {
+      "xuoi": "Quan hệ ấm áp, thẳng thắn và vui vẻ.",
+      "nguoc": "Một chút lạnh nhạt, nhưng sẽ qua."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy làm điều bạn thấy vui và sáng sủa.",
+      "nguoc": "Đừng quá lạc quan; kiểm tra lại các chi tiết."
+    }
+  },
+  "maj-20": {
+    "tinh-cam": {
+      "xuoi": "Một tiếng gọi giúp mối quan hệ được nhìn lại và làm mới.",
+      "nguoc": "Tự trách, không dám tha thứ cho nhau."
+    },
+    "suc-khoe": {
+      "xuoi": "Một bước tái khởi động cho sức khỏe. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Bỏ qua tín hiệu cơ thể; nên khám khi cần."
+    },
+    "hoc-hanh": {
+      "xuoi": "Nhìn lại việc học và quyết định bắt đầu lại.",
+      "nguoc": "Phớt lờ kết quả; né nhìn lại."
+    },
+    "gia-dinh": {
+      "xuoi": "Hòa giải trong gia đình và sang trang mới.",
+      "nguoc": "Chuyện cũ chưa được tha thứ."
+    },
+    "su-nghiep": {
+      "xuoi": "Cơ hội đánh giá lại và đổi hướng nghề nghiệp.",
+      "nguoc": "Bỏ qua tiếng gọi thay đổi; tự phán xét quá nặng."
+    },
+    "moi-quan-he": {
+      "xuoi": "Nhìn lại, tha thứ và bắt đầu lại cùng nhau.",
+      "nguoc": "Giữ mãi lỗi cũ làm quan hệ không tiến."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy lắng nghe tiếng gọi bên trong và bước ra.",
+      "nguoc": "Đừng chê trách mình quá; hãy tha thứ để đi tiếp."
+    }
+  },
+  "maj-21": {
+    "tinh-cam": {
+      "xuoi": "Quan hệ trọn vẹn, hòa hợp và hoàn thiện.",
+      "nguoc": "Còn thiếu một mảnh; cần nói rõ."
+    },
+    "suc-khoe": {
+      "xuoi": "Cơ thể và tinh thần cân bằng. Tham khảo, không thay lời bác sĩ.",
+      "nguoc": "Chưa hồi phục hoàn toàn; kiên nhẫn."
+    },
+    "hoc-hanh": {
+      "xuoi": "Hoàn thành khóa học hoặc mục tiêu lớn.",
+      "nguoc": "Còn thiếu bước cuối; đừng bỏ dở."
+    },
+    "gia-dinh": {
+      "xuoi": "Gia đình hòa thuận, trọn vẹn.",
+      "nguoc": "Còn một việc chưa khép lại trong nhà."
+    },
+    "su-nghiep": {
+      "xuoi": "Hoàn tất dự án và đạt thành tựu.",
+      "nguoc": "Dự án gần xong nhưng thiếu bước cuối."
+    },
+    "moi-quan-he": {
+      "xuoi": "Hai người đồng hành, trọn vẹn và hòa hợp.",
+      "nguoc": "Chưa dứt khoát khép lại hoặc bắt đầu."
+    },
+    "loi-khuyen": {
+      "xuoi": "Hãy ăn mừng chặng đã xong và chuẩn bị chặng mới.",
+      "nguoc": "Hoàn tất phần còn dở trước khi sang trang."
     }
   }
 }

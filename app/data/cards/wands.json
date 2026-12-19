@@ -1,1 +1,1124 @@
-[]
+[
+  {
+    "id": "wands-01",
+    "ten": "Ace of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 1,
+    "tuKhoa": {
+      "xuoi": [
+        "Khởi đầu",
+        "Cảm hứng",
+        "Năng lượng mới"
+      ],
+      "nguoc": [
+        "Trì hoãn",
+        "Thiếu động lực",
+        "Ý tưởng chưa nở"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Bàn tay từ mây tối nắm cây gậy nảy lá và bốc lửa, thành phố công nghiệp xa xa.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Bàn tay vươn ra từ đám mây tối nắm chặt cây gậy gỗ lớn."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Đầu gậy nảy mầm lá xanh và bốc lửa."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Phía dưới xa xa là thành phố công nghiệp dưới màn đêm."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Một tia lửa sáng tạo và cơ hội khởi đầu.",
+      "y": [
+        {
+          "noiDung": "Bàn tay từ mây: cơ hội đến như một món quà bất ngờ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Gậy vừa nảy lá vừa bốc lửa: ý tưởng có cả sự sống lẫn năng lượng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Thành phố phía xa: ý tưởng có đất để thực hiện.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Ý tưởng chưa thành vì thiếu động lực hoặc trì hoãn.",
+      "y": [
+        {
+          "noiDung": "Ngọn lửa còn nhỏ giữa màn đêm: cần thổi thêm sức để cháy.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là cơ hội đến sai thời điểm.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-02",
+    "ten": "2 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 2,
+    "tuKhoa": {
+      "xuoi": [
+        "Lập kế hoạch",
+        "Tầm nhìn",
+        "Quyết định"
+      ],
+      "nguoc": [
+        "Sợ bước ra",
+        "Kế hoạch dở",
+        "Phân vân"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật trên ban công đá cầm quả địa cầu nhìn ra biển, một gậy gắn trên tường.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật áo choàng đỏ đen đứng trên ban công thành đá."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Nhìn ra vùng đất và biển rộng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Một tay cầm quả địa cầu nhỏ, tay kia vịn gậy; gậy thứ hai gắn trên tường đá."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Đứng giữa cái đã có và cái muốn mở rộng.",
+      "y": [
+        {
+          "noiDung": "Quả địa cầu trên tay: bạn đang cân nhắc những khả năng lớn hơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Nhìn ra biển từ ban công: tầm nhìn xa, nhưng chưa bước ra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Một gậy gắn tường, một gậy cầm tay: điều ổn định và điều muốn thử cùng tồn tại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Do dự, ngại rời nơi an toàn.",
+      "y": [
+        {
+          "noiDung": "Ban công đá giữ bạn lại: sợ rủi ro nên chưa bước ra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là kế hoạch chưa đủ chắc.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-03",
+    "ten": "3 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 3,
+    "tuKhoa": {
+      "xuoi": [
+        "Mở rộng",
+        "Chờ kết quả",
+        "Tầm xa"
+      ],
+      "nguoc": [
+        "Trục trặc",
+        "Chậm trễ",
+        "Thiếu chuẩn bị"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật quay lưng trên vách đá nhìn tàu căng buồm ra xa, ba gậy cắm quanh.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật áo choàng đứng quay lưng trên vách đá cao."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Nhìn ra mặt biển nơi những con tàu căng buồm đi xa."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Ba cây gậy cắm thẳng xuống đất, một tay tựa gậy gần nhất."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Bạn đã gieo hạt, giờ chờ kết quả từ xa.",
+      "y": [
+        {
+          "noiDung": "Tàu căng buồm ra xa: điều bạn gửi đi đang trên đường tới đích.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Đứng trên vách cao: tầm nhìn rộng, kiên nhẫn chờ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Ba gậy cắm vững: nền tảng đã vững.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Tàu chậm hoặc kế hoạch gặp trục trặc.",
+      "y": [
+        {
+          "noiDung": "Tàu đi xa mà chưa thấy về: kết quả chậm hơn mong đợi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là mở rộng khi chưa chuẩn bị đủ.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-04",
+    "ten": "4 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 4,
+    "tuKhoa": {
+      "xuoi": [
+        "Ăn mừng",
+        "Ổn định",
+        "Mái ấm"
+      ],
+      "nguoc": [
+        "Căng thẳng nhà",
+        "Chưa vững",
+        "Hoãn mừng"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Bốn gậy cao kết hoa và ruy-băng thành cổng, hai nhân vật vui mừng trước tòa nhà ấm cúng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Bốn cây gậy cao dựng thẳng đứng."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Phía trên kết vòng hoa và dải ruy-băng rực rỡ như cổng chào."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai nhân vật vui vẻ giơ tay trước tòa nhà ấm cúng."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Niềm vui khi đạt nền tảng ổn định.",
+      "y": [
+        {
+          "noiDung": "Cổng bốn gậy kết hoa: một chặng đạt được, đáng ăn mừng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hai người giơ tay: niềm vui chia sẻ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Tòa nhà ấm cúng: sự an toàn, mái ấm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Nền chưa chắc hoặc không khí trong nhà căng thẳng.",
+      "y": [
+        {
+          "noiDung": "Cổng vẫn dựng nhưng niềm vui chưa tới: có điều chưa yên.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thành quả chưa đủ để mừng.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-05",
+    "ten": "5 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 5,
+    "tuKhoa": {
+      "xuoi": [
+        "Cạnh tranh",
+        "Tranh luận",
+        "Hỗn độn"
+      ],
+      "nguoc": [
+        "Hòa giải",
+        "Tránh xung đột",
+        "Căng ngầm"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Năm nhân vật vung gậy xô đẩy nhau trong cuộc ẩu đả hỗn loạn.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Năm nhân vật mặc trang phục khác nhau cầm năm cây gậy giơ cao."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Xô đẩy, vung gậy loạn xạ vào nhau."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Không khí tranh cãi, ẩu đả hỗn loạn."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Va chạm ý kiến hoặc cạnh tranh nhiều phía.",
+      "y": [
+        {
+          "noiDung": "Năm người, năm trang phục: nhiều ý kiến khác nhau va nhau.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Vung gậy loạn xạ: năng lượng nhiều nhưng thiếu phối hợp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Xung đột dịu đi hoặc ngầm căng thẳng.",
+      "y": [
+        {
+          "noiDung": "Gậy hạ xuống: tranh cãi lắng, có thể tìm lối chung.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là né tránh xung đột nên căng thẳng ngầm.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-06",
+    "ten": "6 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 6,
+    "tuKhoa": {
+      "xuoi": [
+        "Chiến thắng",
+        "Được công nhận",
+        "Tự tin"
+      ],
+      "nguoc": [
+        "Kiêu ngạo",
+        "Thất bại",
+        "Thiếu ghi nhận"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật đội nguyệt quế cưỡi ngựa giữa đám đông giơ gậy hoan hô.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật đội vòng nguyệt quế cầm gậy buộc vòng hoa chiến thắng."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hiên ngang cưỡi ngựa giữa đám đông."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Những người xung quanh giơ cao năm cây gậy reo hò."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Thành công được ghi nhận và chúc mừng.",
+      "y": [
+        {
+          "noiDung": "Vòng nguyệt quế và gậy hoa: thắng lợi xứng đáng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Đám đông reo hò: được người khác công nhận.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cưỡi ngựa hiên ngang: tự tin, được ủng hộ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Thành quả chưa được ghi nhận hoặc kiêu ngạo.",
+      "y": [
+        {
+          "noiDung": "Đám đông có thể quay đi: tiếng vỗ tay không bền nếu quá tự mãn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thất bại hoặc thiếu sự công nhận.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-07",
+    "ten": "7 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 7,
+    "tuKhoa": {
+      "xuoi": [
+        "Bảo vệ lập trường",
+        "Kiên định",
+        "Đứng vững"
+      ],
+      "nguoc": [
+        "Kiệt sức",
+        "Bỏ cuộc",
+        "Bị áp đảo"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật trên mỏm cao thủ thế với một gậy chống sáu gậy tấn công từ dưới.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật đứng trên mỏm đất cao."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Tay nắm chặt một cây gậy, thủ thế quyết liệt."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Sáu cây gậy khác chĩa lên tấn công từ bên dưới."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Giữ vững lập trường trước nhiều áp lực.",
+      "y": [
+        {
+          "noiDung": "Đứng trên cao: bạn có lợi thế, đáng giữ vị trí.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Một gậy chống sáu gậy: một mình đối mặt nhiều sức ép.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá mệt vì phòng thủ, muốn buông.",
+      "y": [
+        {
+          "noiDung": "Sáu gậy từ dưới liên tục: dễ kiệt sức khi bị tấn công mãi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn không còn muốn tranh nữa.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-08",
+    "ten": "8 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 8,
+    "tuKhoa": {
+      "xuoi": [
+        "Tốc độ",
+        "Tin nhanh",
+        "Chuyển động"
+      ],
+      "nguoc": [
+        "Chậm trễ",
+        "Hỗn loạn",
+        "Dừng lại"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Tám gậy nảy lá bay chéo qua trời đêm, hướng xuống đất; không có nhân vật.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Tám cây gậy gỗ nảy mầm lá xanh."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Bay vút chéo qua bầu trời đêm với tốc độ cực nhanh."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hướng thẳng xuống vùng đất; lá bài không có nhân vật."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Mọi thứ chuyển động nhanh, tin tức sắp tới.",
+      "y": [
+        {
+          "noiDung": "Tám gậy bay cùng hướng: mọi việc đồng loạt tiến nhanh.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hướng xuống đất: sắp có kết quả cụ thể.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Không có người: sự việc tự diễn ra, khó can thiệp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Việc chậm hoặc quá nhanh gây rối.",
+      "y": [
+        {
+          "noiDung": "Gậy bay mà chưa chạm đất: việc kẹt giữa chừng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là vội quá nên rối.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-09",
+    "ten": "9 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 9,
+    "tuKhoa": {
+      "xuoi": [
+        "Cảnh giác",
+        "Kiên cường",
+        "Gần đích"
+      ],
+      "nguoc": [
+        "Kiệt sức",
+        "Đa nghi",
+        "Bỏ cuộc"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật mặt nạ mỏ chim ngồi canh trên bệ đá, tay cầm gậy bốc lửa, tám gậy làm hàng rào.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật đeo mặt nạ mỏ chim, khoác áo choàng đen."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngồi trên bệ đá canh chừng, tay nắm gậy bốc lửa quấn dây lá."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Tám gậy cắm thẳng phía sau thành hàng rào phòng thủ."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Mệt nhưng vẫn canh giữ, sắp gần đích.",
+      "y": [
+        {
+          "noiDung": "Canh chừng trên bệ đá: bạn vẫn cảnh giác sau nhiều thử thách.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hàng rào tám gậy: những gì đã làm là nền phòng thủ vững.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Mặt nạ kín: che chắn bản thân, ít tin người.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Mỏi mệt, đa nghi, muốn buông.",
+      "y": [
+        {
+          "noiDung": "Mặt nạ kín và gậy bốc lửa: có thể đa nghi và kiệt sức.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là gần đích mà muốn dừng.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-10",
+    "ten": "10 of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 10,
+    "tuKhoa": {
+      "xuoi": [
+        "Gánh nặng",
+        "Trách nhiệm",
+        "Làm quá sức"
+      ],
+      "nguoc": [
+        "Buông bớt",
+        "Ủy thác",
+        "Sụp đổ"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật cúi lưng vác bó mười gậy hướng về thành phố có ống khói.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật cúi gập lưng, mệt mỏi, nặng nề."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ôm vác cả bó mười cây gậy dài trên vai."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Lê bước về phía thành phố có những ống khói xa xa."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Gánh quá nhiều trách nhiệm một mình.",
+      "y": [
+        {
+          "noiDung": "Cúi lưng vác bó gậy: gánh nặng đã vượt sức.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Đích đến là thành phố xa: còn một đoạn nữa, nhưng gần rồi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Đến lúc buông bớt hoặc chia sẻ.",
+      "y": [
+        {
+          "noiDung": "Bó gậy đè nặng: nên bỏ bớt hoặc nhờ người cầm hộ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là gánh quá lâu rồi sụp.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-11",
+    "ten": "Page of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 11,
+    "tuKhoa": {
+      "xuoi": [
+        "Khám phá",
+        "Hăng hái",
+        "Tin mới"
+      ],
+      "nguoc": [
+        "Nản",
+        "Thiếu kiên nhẫn",
+        "Ý tưởng bay"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật trẻ áo vàng cam giữa đất khô cằn ngước nhìn ngọn gậy dựng cao.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật trẻ mặc đồ tông vàng cam rực rỡ."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Đứng giữa vùng đất khô cằn."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai tay nắm gậy dài dựng đứng, ngước nhìn ngọn đầy hào hứng."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Nhiệt huyết của người mới và tò mò.",
+      "y": [
+        {
+          "noiDung": "Ngước nhìn ngọn gậy: tò mò, muốn khám phá.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Áo vàng cam rực: năng lượng, nhiệt huyết.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Đất khô cằn: khởi đầu còn thiếu thốn, cần tự tạo.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Hào hứng nhưng thiếu kiên nhẫn hoặc dễ nản.",
+      "y": [
+        {
+          "noiDung": "Đất cằn mà chỉ nhìn ngọn: dễ bỏ giữa chừng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là ý tưởng chưa thành hành động.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-12",
+    "ten": "Knight of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 12,
+    "tuKhoa": {
+      "xuoi": [
+        "Hành động",
+        "Đam mê",
+        "Phiêu lưu"
+      ],
+      "nguoc": [
+        "Nóng vội",
+        "Bốc đồng",
+        "Bỏ dở"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hiệp sĩ giáp đỏ cam cưỡi ngựa chồm lao đi giữa vùng hoang, giơ cao gậy.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hiệp sĩ mặc giáp tông đỏ cam rực lửa."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngựa chồm hai chân trước, lao vút giữa vùng đất hoang."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Giơ cao cây gậy với khí thế mạnh mẽ, nóng nảy."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Lao vào hành động với đam mê lớn.",
+      "y": [
+        {
+          "noiDung": "Ngựa chồm lao đi: nhanh, đầy xung lực.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Giáp đỏ cam rực lửa: đam mê và năng lượng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Giơ gậy cao: sẵn sàng thách thức.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Nóng vội, bốc đồng, dễ bỏ dở.",
+      "y": [
+        {
+          "noiDung": "Lao giữa vùng hoang không đích: dễ đi mà không biết tới đâu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là nóng tính hoặc thiếu kiên trì.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-13",
+    "ten": "Queen of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 13,
+    "tuKhoa": {
+      "xuoi": [
+        "Tự tin",
+        "Quyến rũ",
+        "Ấm áp"
+      ],
+      "nguoc": [
+        "Ghen tuông",
+        "Áp đặt",
+        "Mất tự tin"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nữ hoàng váy vàng đỏ trên ngai đá, cầm gậy nảy mầm và hoa hướng dương, mèo đen dưới chân.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nữ hoàng mặc váy vàng đỏ rực rỡ ngồi uy quyền trên ngai đá."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Một tay cầm gậy nảy mầm, tay kia cầm bông hướng dương lớn."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Dưới chân ngai có con mèo đen canh giữ."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Tự tin, ấm áp và biết mình muốn gì.",
+      "y": [
+        {
+          "noiDung": "Gậy nảy mầm và hoa hướng dương: sức sống và sự lạc quan.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Ngồi uy quyền: tự tin, có sức hút.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Mèo đen canh chân ngai: trực giác và sự độc lập.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Mất tự tin hoặc thể hiện quá mạnh.",
+      "y": [
+        {
+          "noiDung": "Mèo đen dưới ngai có thể trở nên cảnh giác: nghi ngờ, ghen.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là áp đặt hoặc nóng tính.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "wands-14",
+    "ten": "King of Wands",
+    "loai": "minor",
+    "bo": "wands",
+    "so": 14,
+    "tuKhoa": {
+      "xuoi": [
+        "Lãnh đạo",
+        "Tầm nhìn",
+        "Quyết đoán"
+      ],
+      "nguoc": [
+        "Độc đoán",
+        "Nóng nảy",
+        "Thiếu kiên nhẫn"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Đức vua vương miện lửa, áo đỏ thẫm, ngồi ngai đá nắm gậy dài có lá xanh.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Đức vua đội vương miện hình ngọn lửa."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Mặc áo choàng đỏ thẫm ngồi trên ngai đá lớn."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Nắm chặt cây gậy dài có lá xanh, tự tin và quyết đoán."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Lãnh đạo bằng tầm nhìn và quyết đoán.",
+      "y": [
+        {
+          "noiDung": "Vương miện lửa: nhiệt huyết dẫn dắt người khác.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Ngồi ngai đá: vị trí vững, có quyền lực.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Gậy có lá xanh: quyền lực đi cùng sự sống.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Lãnh đạo độc đoán, nóng nảy.",
+      "y": [
+        {
+          "noiDung": "Lửa trên đầu có thể bùng quá: dễ nóng nảy, áp đặt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là không lắng nghe người khác.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  }
+]

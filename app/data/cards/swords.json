@@ -1,1 +1,1108 @@
-[]
+[
+  {
+    "id": "swords-01",
+    "ten": "Ace of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 1,
+    "tuKhoa": {
+      "xuoi": [
+        "Sự thật",
+        "Đột phá",
+        "Tư duy rõ"
+      ],
+      "nguoc": [
+        "Rối trí",
+        "Lời nói sắc",
+        "Chưa rõ"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Thiên thần mặt hai nửa trăng nắm thanh kiếm khổng lồ dựng đứng, mũi kiếm sáng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Thiên thần cánh đá xám, mặt chia hai nửa trăng: một nửa tối nhắm mắt, một nửa sáng mở mắt."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Đầu đội vương miện vàng kết nguyệt quế."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai tay nắm thanh kiếm khổng lồ dựng đứng, dây gai quấn lưỡi và mũi kiếm phát sáng."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Một ý nghĩ rõ ràng, sắc bén xuất hiện.",
+      "y": [
+        {
+          "noiDung": "Mũi kiếm phát sáng: một sự thật hoặc ý tưởng sáng tỏ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Mặt hai nửa trăng: nhìn cả mặt tối và mặt sáng của vấn đề.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Vương miện nguyệt quế: chiến thắng bằng trí tuệ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Suy nghĩ rối hoặc lời nói làm đau.",
+      "y": [
+        {
+          "noiDung": "Dây gai quấn lưỡi kiếm: sự thật có thể làm đau người cầm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là chưa nhìn ra điều rõ ràng.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-02",
+    "ten": "2 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 2,
+    "tuKhoa": {
+      "xuoi": [
+        "Bế tắc",
+        "Do dự",
+        "Tránh chọn"
+      ],
+      "nguoc": [
+        "Buộc phải chọn",
+        "Rối bời",
+        "Thấy rõ hơn"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nữ nhân vật bị bịt mắt ngồi trên bệ đá, hai kiếm bắt chéo trước ngực, trước nước tối và trăng khuyết.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật nữ bị bịt mắt, ngồi bất động trên bệ đá."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Trước mặt là vùng nước tối và vầng trăng khuyết."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai tay cầm hai thanh kiếm dài bắt chéo trước ngực."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Do dự, tự che mắt để tránh quyết định.",
+      "y": [
+        {
+          "noiDung": "Bịt mắt: bạn chưa muốn nhìn sự thật.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Hai kiếm bắt chéo: bảo vệ mình, ngăn mọi thứ vào.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Nước tối trước mặt: tương lai chưa rõ nên khó chọn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Đến lúc phải chọn, hoặc rối hơn.",
+      "y": [
+        {
+          "noiDung": "Khăn bịt mắt có thể rơi: bạn sắp thấy rõ và phải chọn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là càng tránh càng rối.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-03",
+    "ten": "3 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 3,
+    "tuKhoa": {
+      "xuoi": [
+        "Đau lòng",
+        "Chia ly",
+        "Sự thật đau"
+      ],
+      "nguoc": [
+        "Hồi phục",
+        "Tha thứ",
+        "Giữ nỗi đau"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Trái tim đỏ bị ba kiếm xuyên qua giữa trời mây mưa, thành phố công nghiệp bên dưới.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Trái tim đỏ lớn treo lơ lửng giữa bầu trời đêm u ám."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Mây đen và mưa rơi."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Ba thanh kiếm sắc nhọn đâm xuyên tim; bên dưới là thành phố công nghiệp tối tăm."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Nỗi đau tình cảm hoặc một lời nói làm tổn thương.",
+      "y": [
+        {
+          "noiDung": "Tim bị ba kiếm xuyên: tổn thương rõ ràng, khó phủ nhận.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Mây đen và mưa: thời gian buồn, cần để cảm xúc chảy.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Đang dần lành hoặc còn giữ nỗi đau.",
+      "y": [
+        {
+          "noiDung": "Mưa rồi sẽ tạnh: vết thương có thể lành khi bạn chịu để nó đi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là nhắc lại đau cũ mà chưa tha thứ.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-04",
+    "ten": "4 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 4,
+    "tuKhoa": {
+      "xuoi": [
+        "Nghỉ ngơi",
+        "Hồi phục",
+        "Tạm dừng"
+      ],
+      "nguoc": [
+        "Kiệt sức",
+        "Bồn chồn",
+        "Thức dậy"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật nằm yên dưới hố như mộ, tay khoanh chéo, kiếm cắm và hoa hồng quanh.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật mặc đồ tối rách rưới nằm dưới hố đất sâu như ngôi mộ."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hai tay khoanh chéo, mắt vẫn mở to, cơ thể bất động."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Vài bông hồng đỏ nở quanh; một kiếm bên thân và ba kiếm cắm từ trên xuống."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Cần nghỉ để hồi phục sau căng thẳng.",
+      "y": [
+        {
+          "noiDung": "Nằm yên trong hố: dừng lại, rút khỏi ồn ào để nghỉ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Mắt vẫn mở: đầu óc còn tỉnh, đang suy ngẫm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hoa hồng nở: sự sống vẫn tiếp tục quanh bạn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Nghỉ không đủ hoặc không yên.",
+      "y": [
+        {
+          "noiDung": "Ba kiếm trên đầu vẫn đó: khó nghỉ khi lo nghĩ chưa dứt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sẵn sàng thức dậy và quay lại.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-05",
+    "ten": "5 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 5,
+    "tuKhoa": {
+      "xuoi": [
+        "Thắng bằng mánh",
+        "Mâu thuẫn",
+        "Cái giá"
+      ],
+      "nguoc": [
+        "Hối hận",
+        "Hòa giải",
+        "Buông tranh"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật đắc thắng ôm ba kiếm ngoái lại, hai người khác cúi đầu bỏ đi, hai kiếm rơi.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật mang vẻ đắc thắng, ranh mãnh ôm ba thanh kiếm."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngoái nhìn lại phía sau."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Xa xa hai nhân vật cúi đầu bỏ đi, để lại hai kiếm trên đất."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Thắng thế nhưng để lại tổn thương.",
+      "y": [
+        {
+          "noiDung": "Ôm ba kiếm, vẻ ranh mãnh: thắng bằng cách không đẹp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Hai người cúi đầu bỏ đi: người thua chịu thiệt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ngoái lại: dè chừng hậu quả.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Hối hận hoặc muốn hòa giải sau xung đột.",
+      "y": [
+        {
+          "noiDung": "Ngoái lại nhìn: bạn bắt đầu thấy cái giá của chiến thắng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là buông cuộc tranh để giữ quan hệ.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-06",
+    "ten": "6 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 6,
+    "tuKhoa": {
+      "xuoi": [
+        "Chuyển tiếp",
+        "Rời nơi khó",
+        "Bình yên dần"
+      ],
+      "nguoc": [
+        "Mắc kẹt",
+        "Chưa buông",
+        "Khó đi"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Người lái đò chèo thuyền qua nước tối chở một người trùm áo và đứa trẻ, sáu kiếm ở mũi thuyền.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Người lái đò chèo thuyền gỗ lướt trên mặt nước tối."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Trên thuyền có nhân vật trùm áo choàng và đứa trẻ thu mình."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Sáu thanh kiếm cắm thẳng ở mũi thuyền, hướng về bờ bên kia."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Rời giai đoạn khó để tới nơi yên hơn.",
+      "y": [
+        {
+          "noiDung": "Thuyền qua nước tối: chuyển từ rối ren sang ổn định.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Người trùm áo và đứa trẻ co lại: mang theo nỗi buồn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Sáu kiếm cắm ở thuyền: những lo âu còn theo bạn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Khó rời đi hoặc mắc kẹt với điều cũ.",
+      "y": [
+        {
+          "noiDung": "Thuyền chưa rời bờ: chưa buông được điều cũ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là rời đi mà vẫn mang nỗi buồn.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-07",
+    "ten": "7 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 7,
+    "tuKhoa": {
+      "xuoi": [
+        "Lén lút",
+        "Né tránh",
+        "Chiến thuật"
+      ],
+      "nguoc": [
+        "Bị lộ",
+        "Thú nhận",
+        "Lương tâm"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật nhón chân trốn khỏi trại đêm, ôm năm kiếm, để hai kiếm cắm lại.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật lén lút như kẻ trộm nhón chân rời khu lều trại ban đêm."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Tay ôm năm thanh kiếm, đầu ngoái canh chừng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai thanh kiếm còn cắm trên mặt đất."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Hành động lén lút hoặc né tránh trực diện.",
+      "y": [
+        {
+          "noiDung": "Nhón chân khỏi trại: làm việc không công khai.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Ôm năm kiếm: lấy được nhiều nhưng không hết.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hai kiếm bị bỏ lại: không thể mang tất cả, có thứ phải bỏ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bị phát hiện hoặc muốn thú nhận.",
+      "y": [
+        {
+          "noiDung": "Ngoái lại nhìn: sợ bị bắt, lương tâm không yên.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sắp bị lộ hoặc muốn nói thật.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-08",
+    "ten": "8 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 8,
+    "tuKhoa": {
+      "xuoi": [
+        "Bị kìm hãm",
+        "Tự giam",
+        "Nhìn hẹp"
+      ],
+      "nguoc": [
+        "Giải thoát",
+        "Thấy lối",
+        "Lấy lại sức"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nữ nhân vật bị trói và bịt mắt đứng trong vòng tám kiếm cắm quanh như lồng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật nữ bị trói chặt và bịt mắt."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Đứng cô độc trên khoảng đất hẹp dưới bầu trời xám."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Tám thanh kiếm cắm quanh như hàng rào lồng."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Cảm giác bị mắc kẹt, phần lớn do cách nghĩ.",
+      "y": [
+        {
+          "noiDung": "Bịt mắt và trói: bạn không thấy lối ra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Vòng kiếm cắm quanh: nhiều rào cản nhưng không kín.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Đứng cô độc: cảm giác bị cô lập.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bắt đầu thoát khỏi sự giam cầm tự đặt.",
+      "y": [
+        {
+          "noiDung": "Dây trói lỏng và mắt dần thấy: lối ra đã mở.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là lấy lại quyền chủ động.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-09",
+    "ten": "9 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 9,
+    "tuKhoa": {
+      "xuoi": [
+        "Lo âu",
+        "Mất ngủ",
+        "Ác mộng"
+      ],
+      "nguoc": [
+        "Giải tỏa",
+        "Sợ hơn thực tế",
+        "Tìm giúp đỡ"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật bật dậy trên giường ôm mặt, tường sau treo chín thanh kiếm.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật ngồi bật dậy trên giường giữa đêm tối."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hai tay ôm mặt đầy đau khổ, hoảng loạn."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Trên tường sau là chín thanh kiếm treo ngay ngắn, đè nặng."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Lo lắng ban đêm, nỗi sợ đè nặng.",
+      "y": [
+        {
+          "noiDung": "Ngồi dậy ôm mặt: lo âu và có thể mất ngủ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Chín kiếm treo trên tường: những nỗi lo chồng chất.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Nỗi lo giảm dần hoặc bạn tìm sự giúp đỡ.",
+      "y": [
+        {
+          "noiDung": "Kiếm chỉ treo trên tường: nỗi sợ phần lớn trong đầu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là nên chia sẻ với người tin cậy.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-10",
+    "ten": "10 of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 10,
+    "tuKhoa": {
+      "xuoi": [
+        "Kết thúc",
+        "Chạm đáy",
+        "Bình minh sắp tới"
+      ],
+      "nguoc": [
+        "Hồi phục",
+        "Níu nỗi đau",
+        "Qua đáy"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật nằm úp bất động, mười kiếm ghim dọc lưng, đường chân trời le lói bình minh.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật nằm úp mặt bất động trên nền đất lạnh."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Mười thanh kiếm cắm dọc sống lưng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Bầu trời đen kịt, nhưng chân trời xa le lói tia sáng bình minh."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Một kết thúc đau nhưng không còn gì tệ hơn.",
+      "y": [
+        {
+          "noiDung": "Mười kiếm cắm lưng: đã chạm đáy, mọi thứ đã qua.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Bình minh ở chân trời: sau đáy là hồi phục.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Hồi phục dần hoặc chưa chịu rời nỗi đau.",
+      "y": [
+        {
+          "noiDung": "Ánh bình minh dần lên: bạn bắt đầu đứng dậy.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là còn bám vào chuyện đã qua.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-11",
+    "ten": "Page of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 11,
+    "tuKhoa": {
+      "xuoi": [
+        "Tò mò",
+        "Cảnh giác",
+        "Học hỏi"
+      ],
+      "nguoc": [
+        "Hấp tấp",
+        "Lời nói thiếu suy nghĩ",
+        "Dò xét"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật trẻ trên gò đất gió, nắm kiếm dựng cao, liếc nhìn quanh cảnh giác.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật trẻ đứng trên gò đất gồ ghề."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Bầu trời nhiều gió."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Tay nắm chắc thanh kiếm dựng cao, liếc nhìn xung quanh sắc sảo."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Tò mò, quan sát và học điều mới.",
+      "y": [
+        {
+          "noiDung": "Liếc quanh cảnh giác: quan sát kỹ trước khi nói.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Nắm kiếm dựng cao: sẵn sàng dùng ý tưởng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Gió và đất gồ ghề: môi trường thay đổi, cần tỉnh táo.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Nói trước khi nghĩ hoặc dò xét quá mức.",
+      "y": [
+        {
+          "noiDung": "Gió cuốn nhanh: dễ bị cuốn đi, nói điều hấp tấp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là soi xét người khác.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-12",
+    "ten": "Knight of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 12,
+    "tuKhoa": {
+      "xuoi": [
+        "Hành động nhanh",
+        "Quyết liệt",
+        "Thẳng thắn"
+      ],
+      "nguoc": [
+        "Vội vã",
+        "Liều lĩnh",
+        "Phũ phàng"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hiệp sĩ giáp tối cưỡi ngựa phi giữa trời giông, vung kiếm về phía trước.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hiệp sĩ mặc giáp tối màu."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Cưỡi ngựa phi nước đại giữa bầu trời giông gió."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Vung cao thanh kiếm về phía trước, quyết liệt và nóng vội."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Lao tới mục tiêu nhanh và thẳng thắn.",
+      "y": [
+        {
+          "noiDung": "Ngựa phi nước đại: quyết tâm, tốc độ cao.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Vung kiếm về phía trước: nói và làm thẳng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Vội vã, liều lĩnh hoặc phũ phàng.",
+      "y": [
+        {
+          "noiDung": "Giữa trời giông mà vẫn lao: dễ liều và quên nhìn xung quanh.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là lời nói quá sắc làm tổn thương.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-13",
+    "ten": "Queen of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 13,
+    "tuKhoa": {
+      "xuoi": [
+        "Lý trí",
+        "Thẳng thắn",
+        "Độc lập"
+      ],
+      "nguoc": [
+        "Lạnh lùng",
+        "Cay nghiệt",
+        "Cô lập"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nữ hoàng mặt lạnh ngồi ngai đá cao giữa nền trời mây, một tay cầm kiếm dựng, tay kia đưa ra.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nữ hoàng mặt trăng sắc mặt lạnh lùng."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngồi thẳng lưng trên ngai đá cao giữa trời nhiều mây."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Một tay cầm kiếm dựng đứng, tay kia đưa ra phía trước dứt khoát."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Rõ ràng, thẳng thắn và lý trí.",
+      "y": [
+        {
+          "noiDung": "Ngồi thẳng, mặt lạnh: giữ được sự khách quan.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Tay đưa ra dứt khoát: nói rõ giới hạn của mình.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá lạnh lùng hoặc cay nghiệt.",
+      "y": [
+        {
+          "noiDung": "Ngai cao giữa mây: dễ cô lập, xa người khác.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là lời nói sắc làm tổn thương.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "swords-14",
+    "ten": "King of Swords",
+    "loai": "minor",
+    "bo": "swords",
+    "so": 14,
+    "tuKhoa": {
+      "xuoi": [
+        "Công bằng",
+        "Trí tuệ",
+        "Quyền uy"
+      ],
+      "nguoc": [
+        "Khắc nghiệt",
+        "Lạnh lùng",
+        "Lạm quyền"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Đức vua áo xanh thẫm ngồi ngai đá, tay nắm thanh kiếm lớn dựng đứng, ánh mắt nghiêm khắc.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Đức vua mặc áo choàng xanh thẫm, ngồi uy nghiêm trên ngai đá."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Tay nắm chặt thanh kiếm lớn dựng thẳng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Ánh mắt nghiêm khắc, sắc bén, không lộ cảm xúc."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Quyết định công bằng bằng trí tuệ.",
+      "y": [
+        {
+          "noiDung": "Kiếm lớn dựng thẳng: đúng sai rõ ràng, nguyên tắc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Ánh mắt không cảm xúc: phán xét khách quan.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ngồi uy nghiêm: có quyền và trách nhiệm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá khắt khe hoặc dùng quyền áp người khác.",
+      "y": [
+        {
+          "noiDung": "Mặt không cảm xúc: dễ lạnh nhạt, thiếu cảm thông.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là dùng lý lẽ để áp đặt.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  }
+]

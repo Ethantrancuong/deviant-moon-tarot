@@ -1,7 +1,7 @@
 // Service worker: cache toàn bộ app khi cài, trả từ cache trước (chạy offline).
 // Hai hằng số bên dưới được ghi lại bởi tools/gen-precache.mjs, không sửa tay.
 /* PRECACHE:START */
-const VERSION = "db4cf64f54";
+const VERSION = "98e112065e";
 const PRECACHE = [
   "./",
   "css/fonts.css",
@@ -12,6 +12,7 @@ const PRECACHE = [
   "data/cards/swords.json",
   "data/cards/wands.json",
   "data/lenses/major.json",
+  "data/lenses/suits.json",
   "data/themes.json",
   "fonts/be-vietnam-pro-latin-400-normal.woff2",
   "fonts/be-vietnam-pro-latin-600-normal.woff2",

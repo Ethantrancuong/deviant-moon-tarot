@@ -1,1 +1,1122 @@
-[]
+[
+  {
+    "id": "pentacles-01",
+    "ten": "Ace of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 1,
+    "tuKhoa": {
+      "xuoi": [
+        "Cơ hội vật chất",
+        "Khởi đầu",
+        "Hạt giống"
+      ],
+      "nguoc": [
+        "Bỏ lỡ",
+        "Thiếu kế hoạch",
+        "Chưa thành"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Đồng xu sao năm cánh sáng giữa trời đêm, vườn xanh và con đường qua cổng vòm.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Đồng xu lớn in sao năm cánh phát sáng được nâng lên giữa bầu trời đêm."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Bên dưới là khu vườn xanh tốt."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Con đường dẫn qua cổng vòm hướng về thành phố công nghiệp xa xa."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Cơ hội thực tế và thịnh vượng bắt đầu.",
+      "y": [
+        {
+          "noiDung": "Đồng xu sáng giữa trời: một cơ hội đáng giá xuất hiện.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Vườn xanh tốt: nền tảng sẵn sàng nảy nở.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Con đường qua cổng: có hướng đi cụ thể tới thành phố.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Cơ hội bị bỏ lỡ hoặc kế hoạch thiếu chắc.",
+      "y": [
+        {
+          "noiDung": "Con đường chưa ai bước: cơ hội vẫn đó nhưng chưa đi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là ý tưởng chưa thành kế hoạch.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-02",
+    "ten": "2 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 2,
+    "tuKhoa": {
+      "xuoi": [
+        "Cân bằng",
+        "Linh hoạt",
+        "Xoay xở"
+      ],
+      "nguoc": [
+        "Quá tải",
+        "Mất cân bằng",
+        "Rối thứ tự"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật đồ hề nhào lộn tung hứng hai đồng xu nối dải vô cực, biển động sau lưng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật mặc đồ hề giữ thăng bằng và nhào lộn."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hai tay tung hứng hai đồng xu nối với nhau bằng dải ruy-băng hình vô cực."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Phía sau là mặt biển nổi sóng dữ dội với những con tàu chòng chành."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Xoay xở nhiều việc và giữ cân bằng.",
+      "y": [
+        {
+          "noiDung": "Tung hứng hai đồng xu: bạn đang cân bằng hai ưu tiên.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Dải vô cực: nhịp đều lặp lại, cần linh hoạt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Sóng và tàu chòng chành: biến động xung quanh.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá tải, đồng xu có thể rơi.",
+      "y": [
+        {
+          "noiDung": "Sóng dữ sau lưng: một cú xô là mất thăng bằng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thiếu thứ tự ưu tiên.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-03",
+    "ten": "3 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 3,
+    "tuKhoa": {
+      "xuoi": [
+        "Hợp tác",
+        "Tay nghề",
+        "Làm cùng nhau"
+      ],
+      "nguoc": [
+        "Thiếu phối hợp",
+        "Làm cẩu thả",
+        "Bất đồng"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Người thợ làm bên vòm đá chạm ba đồng xu, tu sĩ và kiến trúc sư cầm bản vẽ trao đổi.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Người thợ thủ công làm việc chăm chú bên vòm đá chạm khắc ba đồng xu."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hai nhân vật khác: một tu sĩ và một kiến trúc sư hoặc quý tộc."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Họ cầm bản vẽ trao đổi, kiểm tra tiến độ."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Làm việc cùng nhau, mỗi người một vai.",
+      "y": [
+        {
+          "noiDung": "Thợ làm bên vòm đá: tay nghề thật, cẩn thận.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Hai người cầm bản vẽ: có người hướng dẫn và kiểm tra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ba đồng xu trên vòm: ba phần việc hòa vào nhau.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bất đồng hoặc làm không đạt chuẩn.",
+      "y": [
+        {
+          "noiDung": "Bản vẽ và công trình có thể lệch: thiếu phối hợp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là làm qua loa.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-04",
+    "ten": "4 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 4,
+    "tuKhoa": {
+      "xuoi": [
+        "Giữ chặt",
+        "An toàn",
+        "Kiểm soát"
+      ],
+      "nguoc": [
+        "Buông tay",
+        "Hà tiện",
+        "Chia sẻ"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật ôm đồng xu trước ngực, đội một đồng và đạp hai đồng, ngồi co cụm trước thành phố.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật ngồi co cụm trên bệ đá trước thành phố."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Vẻ mặt cảnh giác và ích kỷ."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Ôm một đồng xu, đội một đồng trên đầu, đạp hai đồng dưới chân."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Giữ chặt những gì có vì sợ mất.",
+      "y": [
+        {
+          "noiDung": "Ôm đồng xu trước ngực: bảo vệ tài sản, cần an toàn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Đội trên đầu và đạp dưới chân: bám giữ đến mức khó cử động.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Mặt cảnh giác: đề phòng người khác.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Học cách buông hoặc quá hà tiện.",
+      "y": [
+        {
+          "noiDung": "Nếu thả tay, đồng xu vẫn còn: bạn có thể nới ra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là keo kiệt hoặc phải chia sẻ.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-05",
+    "ten": "5 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 5,
+    "tuKhoa": {
+      "xuoi": [
+        "Thiếu thốn",
+        "Cô đơn",
+        "Khó khăn"
+      ],
+      "nguoc": [
+        "Hồi phục",
+        "Nhận giúp đỡ",
+        "Qua khó"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hai nhân vật rách rưới (một người chống nạng) đi trong đêm lạnh qua cửa kính sáng hình năm đồng xu.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hai nhân vật ăn mặc rách rưới, khổ sở."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Một người chống nạng, lê bước giữa đêm lạnh."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Phía sau là ô cửa kính màu sáng đèn hình năm đồng xu mà họ không ngước nhìn."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Thiếu thốn nhưng nơi nương tựa ở rất gần.",
+      "y": [
+        {
+          "noiDung": "Đi trong đêm lạnh: thời gian thiếu thốn, khó khăn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cửa kính sáng đèn phía sau: có nơi giúp mà bạn chưa thấy.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bắt đầu hồi phục hoặc chịu nhận giúp đỡ.",
+      "y": [
+        {
+          "noiDung": "Quay lại nhìn ô cửa sáng: bạn thấy nơi nương tựa.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là qua giai đoạn khó.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-06",
+    "ten": "6 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 6,
+    "tuKhoa": {
+      "xuoi": [
+        "Cho và nhận",
+        "Rộng lượng",
+        "Công bằng"
+      ],
+      "nguoc": [
+        "Bất công",
+        "Nợ ơn",
+        "Có điều kiện"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Thương nhân giàu có tay cầm cân, tay thả đồng xu cho những người quỳ xin.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Thương nhân ăn mặc giàu có đứng ở giữa."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Một tay cầm chiếc cân thăng bằng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Tay kia thả đồng xu cho những người nghèo quỳ gối giơ tay xin."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Cho và nhận một cách công bằng.",
+      "y": [
+        {
+          "noiDung": "Chiếc cân trên tay: cho dựa trên sự công bằng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Thả đồng xu xuống: rộng lượng và hỗ trợ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Người quỳ bên dưới: có người đang cần giúp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Cho nhận mất cân bằng hoặc có điều kiện.",
+      "y": [
+        {
+          "noiDung": "Người ở trên, người quỳ dưới: quan hệ không ngang bằng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là cho để có quyền kiểm soát.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-07",
+    "ten": "7 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 7,
+    "tuKhoa": {
+      "xuoi": [
+        "Kiên nhẫn",
+        "Chờ thu hoạch",
+        "Đánh giá"
+      ],
+      "nguoc": [
+        "Nản",
+        "Công sức uổng",
+        "Thiếu kiên nhẫn"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Người làm vườn mệt mỏi chống cuốc nhìn bụi cây có bảy đồng xu đang lớn.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Người làm vườn dáng mệt mỏi đứng chống tay lên chiếc cuốc."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Trầm ngâm nhìn vào bụi cây sum suê."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Bảy đồng xu đang lớn dần chờ thu hoạch."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Dừng nhìn lại thành quả của kiên nhẫn.",
+      "y": [
+        {
+          "noiDung": "Chống cuốc nhìn bụi cây: tạm dừng để đánh giá công sức.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Bảy đồng xu đang lớn: thành quả đang đến, chưa chín hẳn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Nản vì thấy chậm hoặc công sức chưa đúng chỗ.",
+      "y": [
+        {
+          "noiDung": "Người làm vườn mệt mỏi: dễ bỏ khi chưa thấy quả.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là cần đổi cách chăm.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-08",
+    "ten": "8 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 8,
+    "tuKhoa": {
+      "xuoi": [
+        "Tay nghề",
+        "Chăm chỉ",
+        "Học việc"
+      ],
+      "nguoc": [
+        "Hời hợt",
+        "Nhàm chán",
+        "Cầu toàn"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Người thợ tập trung đục từng đồng xu, tám đồng xu hoàn thiện treo thành hàng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Người thợ ngồi tập trung cao độ bên bàn làm việc."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Tay cầm búa và đục chế tác từng đồng xu tỉ mỉ."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Những đồng xu hoàn thiện treo ngay ngắn thành hàng bên cạnh."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Rèn tay nghề bằng sự kiên trì.",
+      "y": [
+        {
+          "noiDung": "Cầm búa và đục tỉ mỉ: làm kỹ từng bước.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Ngồi tập trung: chuyên tâm vào việc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Hàng xu treo ngay ngắn: thành quả tích lũy.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Làm cẩu thả hoặc cầu toàn quá mức.",
+      "y": [
+        {
+          "noiDung": "Hàng xu giống hệt nhau: dễ nhàm chán, làm theo thói quen.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sa đà vào chi tiết.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-09",
+    "ten": "9 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 9,
+    "tuKhoa": {
+      "xuoi": [
+        "Độc lập",
+        "Sung túc",
+        "Thành quả"
+      ],
+      "nguoc": [
+        "Phụ thuộc",
+        "Cô đơn",
+        "Khoe mẽ"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Quý cô ăn mặc sang trọng giữa vườn trù phú, chim ưng đậu trên tay đeo găng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Quý cô mặc trang phục sang trọng đứng thảnh thơi trong vườn trù phú."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Xung quanh có chín đồng xu."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Trên tay đeo găng có con chim ưng đậu yên bình."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Sự độc lập sung túc có được nhờ công sức.",
+      "y": [
+        {
+          "noiDung": "Đứng thảnh thơi giữa vườn: tận hưởng thành quả.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Chim ưng đậu yên: kỷ luật và làm chủ bản thân.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Phụ thuộc hoặc sung túc mà cô đơn.",
+      "y": [
+        {
+          "noiDung": "Vườn đẹp nhưng chỉ có một mình: dễ cô đơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sự giàu có chưa tự chủ.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-10",
+    "ten": "10 of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 10,
+    "tuKhoa": {
+      "xuoi": [
+        "Gia đình",
+        "Di sản",
+        "Ổn định lâu dài"
+      ],
+      "nguoc": [
+        "Xung đột thừa kế",
+        "Bất ổn",
+        "Áp lực dòng họ"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Gia đình nhiều thế hệ trước cổng thành, mười đồng xu xếp theo hình Cây Sự Sống.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Gia đình nhiều thế hệ quây quần trước cổng thành rộng lớn."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Vị trưởng lão ngồi thư thái bên những chú chó; phía trước là cặp vợ chồng và đứa trẻ."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Mười đồng xu xếp theo cấu trúc Cây Sự Sống."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Sự ổn định và truyền thống nhiều thế hệ.",
+      "y": [
+        {
+          "noiDung": "Nhiều thế hệ cùng ở: gia đình gắn kết, truyền thống vững.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cổng thành rộng: sự an toàn và bảo vệ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cây Sự Sống bằng xu: sự thịnh vượng được truyền lại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bất đồng tài sản hoặc áp lực từ gia đình.",
+      "y": [
+        {
+          "noiDung": "Cấu trúc chặt có thể ngột ngạt: bị ràng buộc bởi truyền thống.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là tranh chấp thừa kế.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-11",
+    "ten": "Page of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 11,
+    "tuKhoa": {
+      "xuoi": [
+        "Học hỏi",
+        "Tập trung",
+        "Cơ hội mới"
+      ],
+      "nguoc": [
+        "Mơ hồ",
+        "Trì hoãn",
+        "Chưa thực tế"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật trẻ giữa đất rộng nâng niu một đồng xu, chăm chú quan sát.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật trẻ đứng giữa khoảng đất rộng."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hai tay nâng niu một đồng xu trước mặt."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Ánh mắt say mê, cẩn trọng và ham học."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Chăm chú học hỏi và bắt đầu từ cái nhỏ.",
+      "y": [
+        {
+          "noiDung": "Nâng niu đồng xu: trân trọng cơ hội nhỏ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Ánh mắt say mê: ham học, kiên nhẫn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Đất rộng: nhiều chỗ để thử và phát triển.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Mơ mà chưa làm hoặc trì hoãn.",
+      "y": [
+        {
+          "noiDung": "Chỉ ngắm đồng xu: dễ chỉ nghĩ mà không bắt tay làm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là mục tiêu chưa thực tế.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-12",
+    "ten": "Knight of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 12,
+    "tuKhoa": {
+      "xuoi": [
+        "Kiên trì",
+        "Đáng tin",
+        "Từng bước"
+      ],
+      "nguoc": [
+        "Trì trệ",
+        "Cứng nhắc",
+        "Chậm quá"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hiệp sĩ giáp nặng trên ngựa đen đứng yên trên cánh đồng đã cày, giữ chắc đồng xu.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hiệp sĩ mặc giáp nặng ngồi vững trên con ngựa đen khỏe."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngựa đứng yên hoặc bước rất chậm trên cánh đồng đã cày xới."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Tay giữ chắc đồng xu, kiên nhẫn và bền bỉ."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Tiến từng bước chắc chắn và đáng tin.",
+      "y": [
+        {
+          "noiDung": "Ngựa bước chậm: tiến chậm mà chắc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Giữ chắc đồng xu: có trách nhiệm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cánh đồng cày xới: làm việc kỹ, chờ mùa.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá chậm hoặc cứng nhắc.",
+      "y": [
+        {
+          "noiDung": "Ngựa đứng yên: dễ bị kẹt vì quá thận trọng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thiếu linh hoạt.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-13",
+    "ten": "Queen of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 13,
+    "tuKhoa": {
+      "xuoi": [
+        "Chăm lo",
+        "Thực tế",
+        "Nuôi dưỡng"
+      ],
+      "nguoc": [
+        "Lo quá",
+        "Bỏ bê bản thân",
+        "Tiết kiệm quá"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nữ hoàng áo đen đội mũ cao, ôm đồng xu sao lớn trước tòa nhà ống khói, ba sinh vật nhỏ bám váy.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nữ hoàng mặt trăng khuyết, đội mũ chóp cao đen, mặc váy đen dài kín đáo."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Đứng vững chãi trước các tòa nhà có ống khói."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai tay ôm nâng niu đồng xu sao lớn; ba sinh vật nhỏ nép bám váy."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Chăm lo thực tế cho người mình thương.",
+      "y": [
+        {
+          "noiDung": "Ôm đồng xu sao: giữ gìn tài sản cẩn thận.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ba sinh vật bám váy: người dựa vào bạn để che chở.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Đứng vững chãi: ổn định và đáng tin.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Lo quá hoặc bỏ quên bản thân.",
+      "y": [
+        {
+          "noiDung": "Nhiều người dựa vào một mình bà: dễ quá tải.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là quá chặt về tiền.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "pentacles-14",
+    "ten": "King of Pentacles",
+    "loai": "minor",
+    "bo": "pentacles",
+    "so": 14,
+    "tuKhoa": {
+      "xuoi": [
+        "Thịnh vượng",
+        "Ổn định",
+        "Thành công"
+      ],
+      "nguoc": [
+        "Tham",
+        "Cố chấp",
+        "Ham vật chất"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Đức vua áo lộng lẫy ngồi ngai đá chạm đầu bò và dây leo trĩu quả, cầm đồng xu và quyền trượng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Đức vua mặc áo choàng lộng lẫy ngồi vững trên ngai đá."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngai chạm đầu bò đực và dây leo trĩu quả."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Một tay cầm đồng xu lớn, tay kia cầm quyền trượng; phía sau là lâu đài và thành phố phồn thịnh."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Thịnh vượng ổn định do làm chắc.",
+      "y": [
+        {
+          "noiDung": "Ngai chạm bò đực và dây leo trĩu quả: sức bền và sự dồi dào.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Đồng xu và quyền trượng: nắm tài sản và quyền.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Lâu đài sau lưng: nền tảng lâu dài.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá ham tiền hoặc cứng đầu.",
+      "y": [
+        {
+          "noiDung": "Dây leo trĩu quả có thể thành gánh: chạy theo vật chất.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là cố chấp giữ quyền.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  }
+]

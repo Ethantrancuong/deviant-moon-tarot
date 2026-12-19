@@ -1,89 +1,1116 @@
 [
   {
     "id": "cups-01",
-    "mau": true,
     "ten": "Ace of Cups",
     "loai": "minor",
     "bo": "cups",
     "so": 1,
     "tuKhoa": {
       "xuoi": [
-        "Từ khóa mẫu 1",
-        "Từ khóa mẫu 2"
+        "Khởi đầu cảm xúc",
+        "Tràn đầy",
+        "Mở lòng"
       ],
       "nguoc": [
-        "Từ khóa mẫu 1",
-        "Từ khóa mẫu 2"
+        "Cảm xúc nghẹn",
+        "Khép lòng",
+        "Tình cảm bị chặn"
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nội dung mẫu để thử khung. Mô tả thật của lá được viết ở Phase 2.",
+      "tongQuan": "Chiếc cốc bạc phát sáng trên mặt nước đêm, năm dòng nước tuôn xuống.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Chi tiết hình mẫu thứ nhất."
+          "noiDung": "Chiếc cốc bạc lớn tỏa sáng lơ lửng trên mặt nước tối."
         },
         {
           "id": "h2",
-          "noiDung": "Chi tiết hình mẫu thứ hai."
+          "noiDung": "Năm dòng nước phun trào từ miệng cốc xuống biển đêm."
         },
         {
           "id": "h3",
-          "noiDung": "Chi tiết hình mẫu thứ ba."
+          "noiDung": "Những giọt sáng lấp lánh và vầng trăng khuyết quanh cốc."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Tóm tắt chiều xuôi (nội dung mẫu).",
+      "tomTat": "Một nguồn cảm xúc mới đang tràn đầy.",
       "y": [
         {
-          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "noiDung": "Cốc bạc phát sáng: một tình cảm hoặc cảm hứng mới vừa xuất hiện.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
+          "noiDung": "Năm dòng nước đổ xuống: cảm xúc tuôn chảy dồi dào, hào phóng.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
-            "h3"
+            "h2"
           ]
         },
         {
-          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
-          "loai": "truyen_thong",
-          "dua_tren": []
+          "noiDung": "Vầng trăng khuyết và giọt sáng: điều này đến nhẹ nhàng, trực giác nhiều hơn lý trí.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Tóm tắt chiều ngược (nội dung mẫu).",
+      "tomTat": "Dòng cảm xúc bị nghẽn hoặc chưa dám để chảy.",
       "y": [
         {
-          "noiDung": "Ý mẫu bám vào chi tiết hình thứ nhất.",
+          "noiDung": "Cốc vẫn sáng nhưng nước chưa đổ: bạn có cảm xúc mà chưa cho phép mình thể hiện.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h1",
+            "h2"
           ]
         },
         {
-          "noiDung": "Ý mẫu bám vào hai chi tiết hình.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2",
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Ý truyền thống mẫu, không thấy trực tiếp trên hình.",
+          "noiDung": "Cũng có thể là cảm hứng cạn hoặc cảm giác trống rỗng tạm thời.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
     "doTinCay": "thap",
-    "ghiChuNguon": "Nội dung mẫu để thử khung, chưa phải diễn giải thật."
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-02",
+    "ten": "2 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 2,
+    "tuKhoa": {
+      "xuoi": [
+        "Kết nối",
+        "Hòa hợp",
+        "Hai bên đồng thuận"
+      ],
+      "nguoc": [
+        "Mất cân bằng",
+        "Hiểu lầm",
+        "Xa cách"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hai nhân vật đối diện bên bờ nước nâng cốc về nhau dưới vầng trăng sáng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hai nhân vật nam nữ đứng đối diện nhau bên bờ nước."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Họ cùng nâng hai chiếc cốc hướng về nhau."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Biểu tượng có cánh và vầng trăng tỏa sáng phía trên đầu họ."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Sự kết nối đôi bên, chân thành và cân bằng.",
+      "y": [
+        {
+          "noiDung": "Hai người đối diện nâng cốc: sự trao đổi qua lại, tôn trọng lẫn nhau.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Biểu tượng có cánh và vầng trăng phía trên: mối nối kết có phần thiêng liêng, vượt bề ngoài.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Mối kết nối lệch nhịp, một bên cho nhiều hơn nhận.",
+      "y": [
+        {
+          "noiDung": "Hai chiếc cốc không còn hướng về nhau: giao tiếp đứt hoặc ý không khớp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là xích mích, hoặc quan hệ chưa cân bằng.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-03",
+    "ten": "3 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 3,
+    "tuKhoa": {
+      "xuoi": [
+        "Ăn mừng",
+        "Tình bạn",
+        "Niềm vui chung"
+      ],
+      "nguoc": [
+        "Quá đà",
+        "Tin đồn",
+        "Cô lập"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Ba nhân vật nữ cùng nâng cốc giữa lễ hội đêm, dưới chân có hoa quả.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Ba nhân vật nữ mặc váy sặc sỡ đứng quây tròn."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Họ cùng giơ cao ba chiếc cốc cụng vào nhau."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Dưới chân là hoa quả trong bối cảnh lễ hội về đêm."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Niềm vui cùng nhau, ăn mừng và tình bạn.",
+      "y": [
+        {
+          "noiDung": "Ba chiếc cốc cụng nhau: niềm vui chung, thành quả được ăn mừng cùng bạn bè.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Vòng tròn quây quần: sự gắn kết và hỗ trợ trong nhóm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Hoa quả dưới chân: có thành quả đáng ăn mừng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Vui quá đà, hoặc nhóm có rạn nứt.",
+      "y": [
+        {
+          "noiDung": "Vòng tròn có thể vỡ: bạn bè xa dần hoặc có lời đồn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sa đà tiệc tùng hoặc cảm thấy bị loại khỏi nhóm.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-04",
+    "ten": "4 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 4,
+    "tuKhoa": {
+      "xuoi": [
+        "Chán nản",
+        "Thờ ơ",
+        "Cân nhắc lại"
+      ],
+      "nguoc": [
+        "Thức tỉnh",
+        "Nhận ra cơ hội",
+        "Bước ra"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật ngồi khoanh tay dưới gốc cây khô, bỏ qua chiếc cốc thứ tư được đưa tới.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật mặc đồ tối ngồi khoanh tay tựa gốc cây khô."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ba chiếc cốc đặt dưới đất trước mặt, vẻ chán nản."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Một cánh tay đưa ra chiếc cốc thứ tư nhưng bị phớt lờ."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Chán chường nên bỏ lỡ điều đang được đưa tới.",
+      "y": [
+        {
+          "noiDung": "Ngồi khoanh tay, nhìn ba chiếc cốc: bạn mải xem điều đã có mà thấy chán.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cánh tay đưa chiếc cốc thứ tư: có cơ hội mới đang mời mà bạn không để ý.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bạn bắt đầu nhận ra cơ hội và rời khỏi sự thờ ơ.",
+      "y": [
+        {
+          "noiDung": "Nếu quay lại, bạn sẽ thấy cánh tay đưa cốc: cơ hội vẫn còn đó.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thoát khỏi giai đoạn buồn chán và có động lực trở lại.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-05",
+    "ten": "5 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 5,
+    "tuKhoa": {
+      "xuoi": [
+        "Tiếc nuối",
+        "Mất mát",
+        "Nhìn lại cái đã mất"
+      ],
+      "nguoc": [
+        "Chấp nhận",
+        "Hồi phục",
+        "Đi tiếp"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật áo đen cúi đầu nhìn ba cốc đổ, sau lưng còn hai cốc đứng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật khoác áo choàng đen cúi đầu ủ rũ."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ba chiếc cốc đổ tràn ra đất trước mặt."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai chiếc cốc vẫn đứng nguyên phía sau lưng; xa xa có cầu và thành phố u tối."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Mải buồn vì điều đã mất mà quên điều còn lại.",
+      "y": [
+        {
+          "noiDung": "Cúi đầu nhìn cốc đổ: bạn đang tiếc nuối một mất mát.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hai cốc còn đứng sau lưng: vẫn còn thứ để giữ và dựa vào.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bạn bắt đầu quay lại, thấy điều còn lại, và đi tiếp.",
+      "y": [
+        {
+          "noiDung": "Quay lại nhìn hai cốc và chiếc cầu: hướng ra khỏi nỗi buồn đã hiện ra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là mất mát còn đó nhưng bạn đã học cách chấp nhận.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-06",
+    "ten": "6 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 6,
+    "tuKhoa": {
+      "xuoi": [
+        "Hoài niệm",
+        "Tuổi thơ",
+        "Quà tặng ấm áp"
+      ],
+      "nguoc": [
+        "Mắc kẹt quá khứ",
+        "Không thực tế",
+        "Buông hoài niệm"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hai đứa trẻ trong sân nhà cổ trao nhau chiếc cốc cắm đầy hoa.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hai đứa trẻ đứng trong sân nhà cổ kính."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Một đứa trao cho đứa kia chiếc cốc cắm hoa tươi."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Xung quanh có thêm năm chiếc cốc cắm hoa."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Ký ức ấm áp, sự cho đi chân thành.",
+      "y": [
+        {
+          "noiDung": "Hai đứa trẻ trao hoa: lòng tốt đơn giản, trong sáng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Sân nhà cổ: người hoặc kỷ niệm quen thuộc trở lại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Nhiều cốc đầy hoa: có nhiều điều đẹp để nhớ và trân trọng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Sống nhiều trong quá khứ hoặc nhìn nó quá đẹp.",
+      "y": [
+        {
+          "noiDung": "Sân cổ làm bạn muốn ở mãi: dễ kẹt trong hoài niệm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể đến lúc buông kỷ niệm để bước tới.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-07",
+    "ten": "7 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 7,
+    "tuKhoa": {
+      "xuoi": [
+        "Nhiều lựa chọn",
+        "Mơ mộng",
+        "Ảo tưởng"
+      ],
+      "nguoc": [
+        "Chọn rõ",
+        "Tỉnh táo",
+        "Hành động"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật nhìn lên bảy chiếc cốc lơ lửng trên mây, mỗi cốc chứa một hình ảo mộng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật đứng nhìn lên bầu trời đêm."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Bảy chiếc cốc lơ lửng trên những đám mây."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Mỗi cốc chứa một hình khác nhau: lâu đài, châu báu, rắn, vòng nguyệt quế, quái vật, bóng người."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Nhiều lựa chọn hấp dẫn nhưng khó phân biệt thật và ảo.",
+      "y": [
+        {
+          "noiDung": "Bảy cốc trên mây: nhiều khả năng hiện ra, chưa chắc có thật.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Lâu đài, châu báu, vòng nguyệt quế: ước mơ lớn hấp dẫn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Rắn và quái vật lẫn trong đó: có mặt tối cần soi kỹ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bạn bắt đầu tỉnh táo và chọn một hướng.",
+      "y": [
+        {
+          "noiDung": "Nhân vật không còn nhìn mây: đến lúc bỏ ảo tưởng, chọn điều thực tế.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là quá nhiều lựa chọn khiến bạn bế tắc.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-08",
+    "ten": "8 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 8,
+    "tuKhoa": {
+      "xuoi": [
+        "Rời đi",
+        "Tìm ý nghĩa",
+        "Buông bỏ"
+      ],
+      "nguoc": [
+        "Níu kéo",
+        "Quay lại",
+        "Sợ đi"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật áo đỏ chống gậy quay lưng bước lên đồi đá dưới trăng, bỏ lại tám cốc.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật khoác áo choàng đỏ, tay chống gậy, quay lưng đi."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Đi lên vùng đồi đá gập ghềnh dưới trăng khuyết."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Tám chiếc cốc xếp chồng bị bỏ lại bên bờ nước tối."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Rời điều đã có để đi tìm ý nghĩa sâu hơn.",
+      "y": [
+        {
+          "noiDung": "Quay lưng và chống gậy đi: một quyết định rời đi có chủ ý.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Đồi đá gập ghềnh: con đường mới không dễ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Tám cốc bị bỏ lại: điều ở lại chưa đủ làm bạn thỏa lòng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Đứng giữa, không nỡ đi hoặc quay lại.",
+      "y": [
+        {
+          "noiDung": "Tám cốc vẫn ở đó: bạn dễ bị kéo lại điều quen thuộc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là rời đi vì trốn tránh hơn là vì mục tiêu rõ.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-09",
+    "ten": "9 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 9,
+    "tuKhoa": {
+      "xuoi": [
+        "Ước nguyện",
+        "Hài lòng",
+        "Thỏa mãn"
+      ],
+      "nguoc": [
+        "Tự mãn",
+        "Vật chất đủ",
+        "Mong muốn trống"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Người đàn ông áo đỏ bên bờ nước cầm đèn gọi ra vị thần đèn, chín cốc bạc bay quanh.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Người đàn ông mặc đồ đỏ khom người bên bờ nước."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Tay cầm đèn dầu, triệu hồi vị thần đèn thân xanh tím."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Thần đèn khoanh tay tự mãn giữa luồng sáng, chín cốc bạc bay quanh."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Điều ước được đáp lại và cảm giác thỏa mãn.",
+      "y": [
+        {
+          "noiDung": "Chiếc đèn và vị thần: điều bạn ước có thể thành sự thật.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Chín cốc bạc bay quanh: sự đầy đủ, hài lòng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Vẻ tự mãn của thần đèn: tự hào với điều mình đạt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Đạt điều ước nhưng chưa thật vui, hoặc tự mãn.",
+      "y": [
+        {
+          "noiDung": "Thần đèn tự mãn, người khom lưng: có thể hưởng thụ mà thiếu ý nghĩa sâu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là đạt mà vẫn thấy trống.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-10",
+    "ten": "10 of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 10,
+    "tuKhoa": {
+      "xuoi": [
+        "Hạnh phúc gia đình",
+        "Trọn vẹn",
+        "Hài hòa"
+      ],
+      "nguoc": [
+        "Rạn nứt",
+        "Hình mẫu hoàn hảo",
+        "Xung đột nhà"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Cặp đôi ôm nhau nhìn cầu vồng mang mười cốc, hai đứa trẻ nhảy múa trước ngôi nhà nhỏ.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Cặp đôi ôm nhau nhìn lên cầu vồng rực rỡ."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Mười chiếc cốc bạc vắt ngang bầu trời cầu vồng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Hai đứa trẻ nắm tay nhảy múa; xa xa là ngôi nhà nhỏ yên bình."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Niềm vui và sự gắn kết gia đình trọn vẹn.",
+      "y": [
+        {
+          "noiDung": "Cầu vồng và mười cốc: hạnh phúc sung túc, mong ước đạt được.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hai đứa trẻ nhảy múa: không khí vui vẻ, hồn nhiên.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ngôi nhà nhỏ yên bình: sự ổn định, an toàn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Hạnh phúc chưa trọn hoặc gia đình có rạn nứt.",
+      "y": [
+        {
+          "noiDung": "Cầu vồng vẫn còn xa: hình ảnh đẹp nhưng thực tế chưa khớp.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bất hòa trong nhà cần được nói ra.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-11",
+    "ten": "Page of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 11,
+    "tuKhoa": {
+      "xuoi": [
+        "Tin vui cảm xúc",
+        "Tò mò",
+        "Dịu dàng"
+      ],
+      "nguoc": [
+        "Nhạy cảm quá",
+        "Non nớt",
+        "Bỏ qua trực giác"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nhân vật trẻ bên bờ biển ngạc nhiên nhìn con cá nhỏ thò đầu từ chiếc cốc bạc.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nhân vật trẻ mặc đồ sặc sỡ đứng bên bờ biển sóng vỗ."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Nét mặt ngạc nhiên, thích thú."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Con cá nhỏ thò đầu ra từ chiếc cốc bạc."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Một thông điệp hoặc cảm hứng nhỏ bất ngờ.",
+      "y": [
+        {
+          "noiDung": "Con cá thò đầu trong cốc: một điều bất ngờ, dễ thương xuất hiện từ trực giác.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Vẻ thích thú nhìn cốc: tò mò và mở lòng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Bờ biển sóng vỗ: cảm xúc chưa quá sâu, mới bắt đầu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Cảm xúc non nớt hoặc bỏ qua tiếng gọi nhỏ bên trong.",
+      "y": [
+        {
+          "noiDung": "Con cá vẫn đang nhìn bạn: đừng bỏ qua điều nhỏ nhưng thật.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là quá nhạy cảm hoặc mơ mộng.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-12",
+    "ten": "Knight of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 12,
+    "tuKhoa": {
+      "xuoi": [
+        "Lãng mạn",
+        "Lời mời",
+        "Theo trái tim"
+      ],
+      "nguoc": [
+        "Hão huyền",
+        "Thất thường",
+        "Hứa suông"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Hiệp sĩ giáp xanh bạc cưỡi ngựa trắng thong thả bên dòng nước, nâng cao chiếc cốc.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Hiệp sĩ mặc giáp xanh bạc, mũ có đôi cánh."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Cưỡi con ngựa trắng bước đi thong thả bên dòng nước."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Nâng cao chiếc cốc bạc về phía trước, điềm tĩnh, lãng mạn."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Một lời mời hoặc đề nghị từ trái tim, nhẹ nhàng.",
+      "y": [
+        {
+          "noiDung": "Nâng cốc đưa ra: một đề nghị hoặc lời tỏ tình dịu dàng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Ngựa bước thong thả: mọi việc diễn ra từ từ, không vội.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Mũ có cánh: tâm trí bay bổng, lãng mạn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quá mơ mộng hoặc lời hứa chưa thực hiện.",
+      "y": [
+        {
+          "noiDung": "Bước chậm bên dòng nước: dễ trôi theo cảm xúc, thiếu hành động.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thất thường hoặc hứa mà không làm.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-13",
+    "ten": "Queen of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 13,
+    "tuKhoa": {
+      "xuoi": [
+        "Thấu cảm",
+        "Trực giác",
+        "Chăm sóc"
+      ],
+      "nguoc": [
+        "Quá nhạy cảm",
+        "Phụ thuộc cảm xúc",
+        "Kìm nén"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Nữ hoàng áo xanh thẫm ngồi ngai đá sát mép nước, hai tay nâng chiếc cốc bạc có nắp.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Nữ hoàng mặc áo choàng xanh thẫm ngồi ngai đá sát mép nước."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Hai tay nâng niu chiếc cốc bạc có nắp tinh xảo."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Ánh mắt trầm tư nhìn vào chiếc cốc."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Sự thấu cảm sâu và trực giác dịu dàng.",
+      "y": [
+        {
+          "noiDung": "Ngồi sát nước: gần với cảm xúc của chính mình và người khác.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cốc có nắp: giữ cảm xúc cẩn trọng, không phô bày hết.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Ánh mắt trầm tư: biết lắng nghe và hiểu sâu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Cảm xúc tràn ngập hoặc giấu quá kỹ.",
+      "y": [
+        {
+          "noiDung": "Cốc đậy nắp quá chặt: có thể kìm nén cảm xúc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là chìm trong cảm xúc của người khác.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+  },
+  {
+    "id": "cups-14",
+    "ten": "King of Cups",
+    "loai": "minor",
+    "bo": "cups",
+    "so": 14,
+    "tuKhoa": {
+      "xuoi": [
+        "Cân bằng cảm xúc",
+        "Điềm tĩnh",
+        "Bao dung"
+      ],
+      "nguoc": [
+        "Thao túng cảm xúc",
+        "Kìm nén",
+        "Biến động"
+      ]
+    },
+    "moTaHinh": {
+      "tongQuan": "Đức vua áo xanh vàng ngồi vững trên ngai đá giữa biển động, tay cầm cốc và quyền trượng.",
+      "chiTiet": [
+        {
+          "id": "h1",
+          "noiDung": "Đức vua mặc áo choàng xanh vàng ngồi vững chãi trên ngai đá."
+        },
+        {
+          "id": "h2",
+          "noiDung": "Ngai nổi giữa mặt biển đang nổi sóng."
+        },
+        {
+          "id": "h3",
+          "noiDung": "Một tay cầm cốc bạc, tay kia cầm quyền trượng; xa có tàu nhỏ và cá nhảy."
+        }
+      ]
+    },
+    "xuoi": {
+      "tomTat": "Giữ vững cảm xúc giữa sóng gió.",
+      "y": [
+        {
+          "noiDung": "Ngồi vững giữa sóng: điềm tĩnh và làm chủ cảm xúc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cốc và quyền trượng hai tay: kết hợp tình cảm và lý trí.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Cảm xúc bị dồn nén hoặc kiểm soát người khác.",
+      "y": [
+        {
+          "noiDung": "Sóng quanh ngai có thể nuốt bạn: dễ bùng nổ nếu kìm quá lâu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là dùng cảm xúc để thao túng.",
+          "loai": "truyen_thong",
+          "dua_tren": []
+        }
+      ]
+    },
+    "doTinCay": "thap",
+    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
   }
 ]

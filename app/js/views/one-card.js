@@ -77,5 +77,5 @@ function renderResult(root, { data, query }) {
     <p class="label center">${esc(groupName(card))} · ${chieu === "nguoc" ? "ngược" : "xuôi"}</p>
     <h1 class="title center">${esc(card.ten)}</h1>
     <p class="center" style="margin-top:10px"><span class="chip">${esc(theme.ten)}</span></p>
-    ${cardDetailHTML(card, { chieu, theme, lens: card.loai === "major" ? data.lensMajor?.[card.id]?.[theme.id] : null })}`;
+    ${cardDetailHTML(card, { chieu, theme, lens: card.loai === "major" ? data.lensMajor?.[card.id]?.[theme.id] : data.lensSuits?.[card.bo]?.[theme.id] })}`;
 }
