@@ -19,97 +19,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một nhân vật mặt trăng ăn mặc như chú hề đứng ở mép đá sát mặt nước, vui vẻ ngước nhìn trời.",
+      "tongQuan": "Một nhân vật gầy, mặc đồ sọc đỏ trắng, đang nhảy múa trên mặt nước phẳng. Phía sau là một thành phố ven kênh với tháp và mái vòm, trăng lưỡi liềm treo trên trời.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Bộ đồ hề sọc đỏ và đen, đội mũ hề."
+          "noiDung": "Nhân vật mặc bộ đồ sọc đỏ trắng và đội mũ sọc; mặt xám có chiếc mũi dài như mỏ và một con mắt vàng."
         },
         {
           "id": "h2",
-          "noiDung": "Đứng sát mép đá cạnh nước, mặt ngước lên trời, vẻ vô tư."
+          "noiDung": "Tay giơ cao, một chân nhấc lên, dáng như đang nhảy dở một bước mà không nhìn xuống chân."
         },
         {
           "id": "h3",
-          "noiDung": "Vác gậy có buộc bọc đồ nhỏ, tay cầm một bông hoa."
+          "noiDung": "Dưới mặt nước có hai sinh vật xanh giống cá hoặc ếch ló đầu lên, nhìn theo."
         },
         {
           "id": "h4",
-          "noiDung": "Dưới nước có một con cá lớn đang há miệng."
-        },
-        {
-          "id": "h5",
-          "noiDung": "Một con chó nhỏ bám theo sau chân."
+          "noiDung": "Nền sau là thành phố ven kênh có tháp, mái vòm xanh và một chiếc thuyền gondola; trăng lưỡi liềm ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một khởi đầu nhẹ nhàng: bạn dám bước đi dù chưa nhìn thấy hết đường.",
+      "tomTat": "Một khởi đầu mới, bước đi nhẹ và tin tưởng khi chưa biết trước kết quả.",
       "y": [
         {
-          "noiDung": "Đứng sát mép đá mà vẫn ngước nhìn trời: tin tưởng và sẵn sàng bước dù chưa thấy hết đường.",
+          "noiDung": "Nhân vật đang nhảy múa, một chân nhấc khỏi mặt nước và mắt không nhìn xuống chân. Điều này gợi ý bạn sẵn sàng bước vào một hướng mới bằng sự hồn nhiên và hứng khởi, hơn là bằng một kế hoạch chi tiết.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Bọc đồ nhỏ trên đầu gậy: mang ít hành trang, khởi đầu gọn nhẹ, không đòi mọi thứ phải chắc chắn.",
+          "noiDung": "Hai sinh vật nhỏ ló lên từ nước nhìn theo. Có người hoặc việc xung quanh đang quan sát bước đi của bạn; hãy xem đó là sự tò mò chứ không phải sự phán xét, và cứ tiếp tục bước.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Bông hoa trong tay và bộ đồ hề: giữ sự hồn nhiên, vui vẻ khi bắt đầu.",
+          "noiDung": "Thành phố ven kênh phía sau cho thấy bạn đang rời một chốn quen để đi vào vùng chưa biết. Việc mới này đáng thử vì bạn thật sự muốn, không chỉ vì nó chắc chắn thành công.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Con chó bám sau chân: có người đồng hành hoặc trực giác trung thành đi cùng bạn.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h5"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Bước vội khi chưa nhìn kỹ, hoặc đứng yên vì ngại bắt đầu.",
+      "tomTat": "Bước nhảy thiếu cân nhắc, hoặc ngược lại là chần chừ vì sợ vấp ngã.",
       "y": [
         {
-          "noiDung": "Con cá há miệng dưới nước dễ bị bỏ quên: rủi ro có thật nhưng chưa được nhìn tới.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h4"
-          ]
-        },
-        {
-          "noiDung": "Mặt chỉ ngước lên trời khi chân đã sát mép đá: thiếu chú ý đến thực tế trước mắt.",
+          "noiDung": "Chân nhấc lên mà mắt không nhìn xuống: ở chiều ngược, sự hồn nhiên có thể thành liều lĩnh. Bạn có thể đang lao vào việc mới mà chưa kiểm tra những rủi ro cơ bản nhất.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Con chó theo sau bị phớt lờ: lời nhắc của người thân hoặc trực giác không được nghe.",
+          "noiDung": "Hai sinh vật dưới nước vốn chỉ tò mò, nay có thể là những tiếng nói cảnh báo mà bạn đang gạt đi. Hãy lắng nghe thử một lần trước khi quyết định.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h5"
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là nỗi sợ khiến bạn trì hoãn, mãi không dám bước bước đầu tiên.",
+          "noiDung": "Cũng có thể là điều ngược lại: bạn đứng sát mép của bước đi mới nhưng sợ sai nên cứ trì hoãn, và cơ hội dần trôi qua.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung về The Fool, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-01",
@@ -131,45 +112,47 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một pháp sư đứng sau chiếc bàn bày đủ bốn biểu tượng, một tay chỉ trời, một tay chỉ đất.",
+      "tongQuan": "Một nhân vật da trắng nhợt, mặc áo xanh, đứng giữa sân khấu như một nghệ sĩ ảo thuật. Có vẻ như nhân vật có nhiều tay, mỗi tay cầm một món đồ khác nhau.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Áo choàng đỏ và mũ chóp đen."
+          "noiDung": "Mặt trắng nhợt có một mắt vàng và đôi môi đỏ, đội mũ xanh nhọn; áo xanh với quần sọc xanh."
         },
         {
           "id": "h2",
-          "noiDung": "Trên bàn có đủ bốn biểu tượng: Wands, Cups, Swords, Pentacles."
+          "noiDung": "Một tay giơ cao cầm cành gậy, tay khác kẹp thứ gì nhỏ và tròn giữa các ngón; một thanh kiếm cong đeo ngang hông."
         },
         {
           "id": "h3",
-          "noiDung": "Một tay giơ đũa phép chỉ lên trời, tay kia chỉ xuống đất."
+          "noiDung": "Một ngón tay chạm vào chiếc chén đặt trên chiếc hộp đỏ in hình sao và trăng vàng."
         },
         {
           "id": "h4",
-          "noiDung": "Biểu tượng vô cực lơ lửng trên đầu."
+          "noiDung": "Phía sau là những cái bóng người đứng xem và một vầng trăng lưỡi liềm ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Bạn có đủ công cụ trong tay; việc còn lại là bắt đầu hành động.",
+      "tomTat": "Bạn đã có sẵn công cụ trong tay; việc còn lại là bắt đầu làm.",
       "y": [
         {
-          "noiDung": "Bốn biểu tượng trên bàn: bạn có sẵn đủ nguồn lực (cảm xúc, ý chí, trí tuệ, vật chất) để làm việc.",
+          "noiDung": "Gậy, kiếm, chén và vật tròn nhỏ đều nằm trong tay nhân vật. Đó là bốn nhóm nguồn lực quen thuộc của Tarot (ý chí, trí tuệ, cảm xúc, vật chất), cho thấy bạn thực ra đã có đủ thứ cần thiết.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Một tay chỉ trời, một tay chỉ đất: nối ý tưởng với hành động cụ thể.",
-          "loai": "tu_hinh",
-          "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Biểu tượng vô cực trên đầu: năng lực và tiềm năng dồi dào, nếu bạn tập trung.",
+          "noiDung": "Một tay chỉ lên cao, một ngón tay chạm xuống chiếc chén: ý tưởng chỉ có sức mạnh khi được nối với hành động cụ thể. Hãy chọn một việc và làm cho ra kết quả.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Những cái bóng đứng xem phía sau cho thấy việc bạn làm đang được chú ý. Đây là lúc thể hiện năng lực một cách rõ ràng, tự tin nhưng không phô trương.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h4"
@@ -178,31 +161,32 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Công cụ có nhưng bị dùng sai, phân tán hoặc dùng để đánh lừa.",
+      "tomTat": "Công cụ có nhưng bị dùng sai, phân tán, hoặc dùng để đánh lừa.",
       "y": [
         {
-          "noiDung": "Bốn biểu tượng bày trên bàn nhưng không dùng đến: tài năng có sẵn mà chưa được phát huy.",
+          "noiDung": "Nhân vật có nhiều tay nhưng mỗi tay một việc: ở chiều ngược, bạn dễ làm quá nhiều thứ cùng lúc nên không việc nào đến nơi đến chốn. Hãy chọn một việc trước.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Một tay chỉ trời, một tay chỉ đất: ý tưởng và việc làm bị đứt đoạn, nói nhiều hơn làm.",
+          "noiDung": "Chiếc chén, thanh kiếm và vật tròn nằm đó mà chưa được dùng cho mục đích rõ ràng: tài năng có sẵn nhưng chưa được phát huy.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là sự khéo léo bị dùng để lừa hoặc thao túng người khác.",
+          "noiDung": "Cũng có thể là sự khéo léo bị dùng để che giấu hoặc thao túng người khác, nên cần nhìn kỹ xem ai đang bày trò.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-02",
@@ -224,55 +208,49 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một nữ tư tế ngồi tĩnh lặng giữa hai cột đá, sau lưng là tấm màn che kín.",
+      "tongQuan": "Một nhân vật có đầu hình trăng khuyết ngồi bất động trên nền ô vuông đen trắng, giữa tấm áo đen xù và dải vàng uốn lượn. Hai cánh tay gầy dang ra với những ngón tay dài.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Áo choàng xanh thẫm, ngồi giữa hai cột đá trắng và đen."
+          "noiDung": "Đầu trắng hình lưỡi liềm có một mắt vàng, môi đỏ, và một mảng xanh như vầng trăng nhỏ nằm bên trong."
         },
         {
           "id": "h2",
-          "noiDung": "Phía sau là tấm màn che."
+          "noiDung": "Áo choàng đen xù phủ kín người, bên trong là áo đỏ và dải vàng uốn thành hình chữ S dọc cơ thể."
         },
         {
           "id": "h3",
-          "noiDung": "Vương miện ba pha mặt trăng trên đầu."
+          "noiDung": "Hai cánh tay trắng gầy dang ra với các ngón rất dài, và hai cánh xám xếp phía sau lưng."
         },
         {
           "id": "h4",
-          "noiDung": "Cuộn giấy ghi chữ TORA trong lòng, vầng trăng lưỡi liềm dưới chân."
+          "noiDung": "Ngồi trên nền ô vuông đen trắng, chân trần; thành phố xanh nhạt mờ ở phía sau."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Điều bạn cần biết đang nằm bên trong; hãy lắng nghe trước khi hành động.",
+      "tomTat": "Điều bạn cần biết nằm bên trong; hãy lắng nghe trước khi hành động.",
       "y": [
         {
-          "noiDung": "Tấm màn che phía sau: có điều chưa được tiết lộ, nên chờ và quan sát thay vì ép câu trả lời.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Ngồi bất động giữa hai cột trắng đen: giữ cân bằng giữa hai mặt đối lập, tin vào trực giác.",
+          "noiDung": "Đầu hình trăng khuyết với mảng xanh như một vầng trăng thứ hai ở bên trong: trực giác của bạn đang mạnh. Hãy để ý cảm giác đầu tiên khi nghe một thông tin, vì nó thường chứa điều lý trí chưa nhận ra.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Cuộn giấy trong lòng: tri thức có đó nhưng chỉ mở ra với người biết giữ kín.",
+          "noiDung": "Áo choàng đen phủ kín và dải vàng uốn quanh người: có những điều chưa được nói ra hoặc chưa đến lúc tiết lộ. Chờ và quan sát tốt hơn là ép một câu trả lời.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h4"
+            "h2"
           ]
         },
         {
-          "noiDung": "Vương miện ba pha mặt trăng: nhịp điều chỉnh theo chu kỳ cảm xúc bên trong.",
+          "noiDung": "Hai tay dang ra nhưng ngồi yên trên nền ô vuông đen trắng: bạn giữ cân bằng giữa hai mặt đối lập, không vội chọn bên nào khi mọi thứ chưa rõ.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h3",
+            "h4"
           ]
         }
       ]
@@ -281,28 +259,28 @@
       "tomTat": "Trực giác bị phớt lờ, hoặc bí mật bị giữ quá chặt.",
       "y": [
         {
-          "noiDung": "Tấm màn vẫn buông kín: bạn thiếu thông tin hoặc chưa chịu nhìn vào điều bên trong.",
+          "noiDung": "Tấm áo đen vẫn khép kín: bạn đang thiếu thông tin, hoặc chưa chịu nhìn vào điều thật sự bên trong. Hãy thử dừng lại và hỏi bản thân mình đang né điều gì.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Cuộn giấy khép lại trong lòng: có điều đáng nói nhưng bị giấu hoặc chưa hiểu.",
+          "noiDung": "Hai tay dang rộng nhưng chỉ ngồi nhìn: có điều đáng nói mà bạn giữ lại, hoặc người khác đang giấu bạn điều gì đó.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h4"
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là chỉ nhìn bề mặt, bỏ qua tiếng nói trực giác của chính mình.",
+          "noiDung": "Cũng có thể là chỉ nhìn bề mặt, bỏ qua tiếng nói trực giác của chính mình vì sợ không chắc chắn.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-03",
@@ -324,50 +302,48 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một người phụ nữ mang thai ngồi giữa khu vườn trù phú, bên dòng suối.",
+      "tongQuan": "Một nhân vật ngồi co người trong khu vườn đầy hoa hồng gai, trên nền ô vuông đen trắng. Một con rắn xanh quấn quanh tay và người, còn bàn tay giơ lên cầm một bông hoa cam.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người phụ nữ đang mang thai, mặc váy họa tiết thiên nhiên."
+          "noiDung": "Nhân vật đội mũ xanh nhọn có hình trăng khuyết; mặt trắng với môi đỏ lớn và một mắt vàng."
         },
         {
           "id": "h2",
-          "noiDung": "Vương miện mười hai ngôi sao trên đầu."
+          "noiDung": "Tấm áo choàng tím lót lông trắng phủ phía sau, và thân người trần màu trắng ngà ngồi co lại."
         },
         {
           "id": "h3",
-          "noiDung": "Ngồi giữa vườn có lúa mì, phía sau có dòng suối chảy."
+          "noiDung": "Tay giơ lên cầm một bông hoa màu cam; một con rắn hoặc rồng xanh quấn quanh tay và cuộn đuôi dưới ghế."
         },
         {
           "id": "h4",
-          "noiDung": "Chiếc khiên mang biểu tượng sao Kim bên cạnh."
+          "noiDung": "Hai bên là bụi hoa hồng có gai và hoa đỏ; trăng lưỡi liềm ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một giai đoạn nuôi dưỡng, nở rộ và đủ đầy.",
+      "tomTat": "Một giai đoạn nuôi dưỡng, sinh sôi và đủ đầy.",
       "y": [
         {
-          "noiDung": "Mang thai giữa khu vườn trù phú: điều bạn chăm sóc đang lớn lên, thời kỳ sáng tạo và sinh sôi.",
+          "noiDung": "Khu vườn hoa hồng nở quanh nhân vật cho thấy nguồn sống đang phong phú. Những gì bạn chăm sóc (dự án, mối quan hệ, bản thân) có điều kiện để lớn lên nếu bạn kiên nhẫn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Lúa mì và dòng suối: có đủ nguồn lực, nên kiên nhẫn để mọi thứ chín tự nhiên.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Khiên sao Kim và vương miện sao: tình yêu, vẻ đẹp và sự che chở dành cho người xung quanh.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2",
             "h4"
+          ]
+        },
+        {
+          "noiDung": "Bông hoa cam được nâng lên nhẹ nhàng: sáng tạo và cái đẹp là điều đáng được trân trọng, không phải việc phải ép làm cho xong.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Con rắn xanh quấn quanh nhưng không gây hại: bản năng và sức sống của cơ thể đang hoà hợp với bạn. Hãy lắng nghe nhu cầu của cơ thể và cảm xúc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
           ]
         }
       ]
@@ -376,28 +352,28 @@
       "tomTat": "Chăm sóc thái quá, hoặc bỏ quên chính mình và nguồn nuôi dưỡng.",
       "y": [
         {
-          "noiDung": "Khu vườn không được chăm sóc: nguồn nuôi dưỡng cạn đi, bạn cần dưỡng lại bản thân trước.",
+          "noiDung": "Gai của bụi hoa hồng bắt đầu lộ rõ hơn hoa: sự chăm sóc có thể biến thành bao bọc quá mức, làm người kia thấy ngạt. Bạn cần giữ một khoảng thở cho cả hai.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Con rắn quấn chặt quanh người: bạn có thể bị ràng buộc bởi nghĩa vụ chăm sóc đến mức quên nhu cầu của chính mình. Hãy dành thời gian nạp lại năng lượng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Người mẹ mang thai quá mức bảo bọc: yêu thương thành kìm giữ, làm người kia ngạt thở.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là sự sáng tạo bị chững lại, kế hoạch chưa thể nảy mầm.",
+          "noiDung": "Cũng có thể là sự sáng tạo bị chững lại, kế hoạch chưa nảy mầm vì thiếu sự nuôi dưỡng.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-04",
@@ -419,23 +395,23 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một vị vua mặc giáp ngồi uy nghiêm trên ngai đá, sau lưng là thành phố ống khói.",
+      "tongQuan": "Một vị vua đội mũ cao, cầm quyền trượng bạc, đứng chắc trên nền ô vuông đen trắng trước một thành phố gạch. Dưới chân nhân vật là một sinh vật đỏ nhỏ bị đè xuống.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Vua mặc giáp và áo choàng đỏ."
+          "noiDung": "Mũ cao màu xanh đậm có hình trăng khuyết; mặt trắng, môi đỏ, một mắt vàng và vẻ mặt nghiêm."
         },
         {
           "id": "h2",
-          "noiDung": "Ngai đá cứng cáp chạm khắc đầu cừu đực."
+          "noiDung": "Áo tím cổ thêu sao trăng, áo choàng xanh đậm lót lông, một tay chống hông."
         },
         {
           "id": "h3",
-          "noiDung": "Một tay cầm quyền trượng Ankh, tay kia cầm quả cầu vàng."
+          "noiDung": "Tay kia cầm cây quyền trượng bạc có đầu hình trăng lưỡi liềm."
         },
         {
           "id": "h4",
-          "noiDung": "Thành phố ống khói u tối phía sau."
+          "noiDung": "Chân giống chân chim có móng vuốt, giẫm lên một sinh vật đỏ nhỏ; phía sau là tường gạch và tháp."
         }
       ]
     },
@@ -443,55 +419,55 @@
       "tomTat": "Quyền lực dựa trên cấu trúc, trách nhiệm và sự vững chãi.",
       "y": [
         {
-          "noiDung": "Ngồi trên ngai đá cứng: bạn cần nền tảng vững và quy tắc rõ ràng thay vì cảm xúc nhất thời.",
+          "noiDung": "Nhân vật đứng vững, một tay chống hông và tay kia cầm quyền trượng: lãnh đạo bằng sự điềm tĩnh và những quy tắc rõ ràng. Đây là lúc đặt ra cấu trúc thay vì để mọi thứ trôi theo cảm xúc.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Quyền trượng và quả cầu vàng: cầm quyền đi kèm trách nhiệm; lãnh đạo bằng lý trí và kế hoạch.",
-          "loai": "tu_hinh",
-          "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Giáp và đầu cừu đực: sẵn sàng bảo vệ, quyết đoán và dám đứng ra chịu trách nhiệm.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1",
-            "h2"
-          ]
-        }
-      ]
-    },
-    "nguoc": {
-      "tomTat": "Quyền lực dùng sai: quá cứng, kiểm soát hoặc thiếu kỷ luật.",
-      "y": [
-        {
-          "noiDung": "Ngai đá cứng lạnh: quy tắc cứng nhắc, thiếu chỗ cho sự linh hoạt và lắng nghe.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Thành phố ống khói u tối phía sau: áp lực và kiểm soát lấn át người xung quanh.",
+          "noiDung": "Móng vuốt giẫm lên sinh vật đỏ nhỏ cho thấy bạn đang kiểm soát được những bốc đồng hoặc nỗi sợ của mình. Kỷ luật bản thân là nền của mọi quyền lực thật.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là thiếu kỷ luật, không dám đứng ra nhận trách nhiệm.",
+          "noiDung": "Tường gạch và tháp phía sau là thứ đã được xây dựng bền vững. Hãy dựa vào những nền tảng có thật, kế hoạch và kinh nghiệm, để đưa ra quyết định.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Quyền lực bị dùng sai: quá cứng, kiểm soát, hoặc thiếu kỷ luật.",
+      "y": [
+        {
+          "noiDung": "Chân vuốt đang đè xuống một sinh vật nhỏ: quyền lực dùng để áp chế thay vì dẫn dắt. Hãy xem mình có đang kiểm soát người khác quá mức không.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Vẻ mặt nghiêm khắc và dáng đứng thẳng cứng: quy tắc quá cứng nhắc, thiếu chỗ cho sự linh hoạt và lắng nghe.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là thiếu kỷ luật, không dám đứng ra nhận trách nhiệm khi cần người quyết định.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-05",
@@ -513,23 +489,27 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một giáo sĩ ngồi giữa hai cột đá, ban phước cho hai tín đồ quỳ dưới chân.",
+      "tongQuan": "Một nhân vật mặt xám đội mũ đỏ nhọn ngồi trên bệ đá giữa nền ô vuông, trùm áo choàng đỏ viền vàng. Một người nhỏ màu xanh đang leo trên áo, hai bên là thành phố ống khói xanh lục.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Áo lễ đỏ và mũ cao."
+          "noiDung": "Mũ đỏ nhọn có hình trăng lưỡi liềm, mặt xám nhăn, mắt vàng và môi đỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Ngồi giữa hai cột đá lớn."
+          "noiDung": "Áo choàng đỏ viền vàng có cổ lông, và một cánh xám phía sau lưng."
         },
         {
           "id": "h3",
-          "noiDung": "Một tay giơ lên ban phước, tay kia cầm cây gậy chữ thập ba tầng."
+          "noiDung": "Hai tay giữ một cây quyền trượng dài có đầu bẹt như chiếc xẻng hoặc chiếc chìa, đặt chéo trước ngực."
         },
         {
           "id": "h4",
-          "noiDung": "Đôi chìa khóa bắt chéo dưới chân, hai tín đồ nhỏ quỳ lắng nghe."
+          "noiDung": "Đầu gối và bàn chân trần nổi khớp ngồi trên bệ đá; một người nhỏ màu xanh với đầu tròn trắng đang leo trên áo choàng."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Hai bên là thành phố có ống khói và khói bốc lên."
         }
       ]
     },
@@ -537,24 +517,24 @@
       "tomTat": "Tri thức được truyền lại qua truyền thống và người dẫn dắt.",
       "y": [
         {
-          "noiDung": "Hai tín đồ quỳ lắng nghe: học hỏi từ người có kinh nghiệm hoặc một tổ chức uy tín sẽ có lợi.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h4"
-          ]
-        },
-        {
-          "noiDung": "Tay giơ ban phước, gậy ba tầng: làm theo quy tắc đã được thử thách theo thời gian.",
+          "noiDung": "Nhân vật ngồi trang nghiêm với quyền trượng đặt chéo: có một khuôn khổ hay truyền thống đã được kiểm chứng, và làm theo nó lúc này sẽ giúp bạn vững hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Đôi chìa khóa bắt chéo: kiến thức nằm trong khuôn khổ; cần kiên nhẫn để mở ra.",
+          "noiDung": "Người nhỏ leo trên áo choàng cho thấy việc học hỏi đang diễn ra: bạn có thể đang là người học từ một người đi trước, hoặc là người truyền kinh nghiệm cho người khác.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h4"
+          ]
+        },
+        {
+          "noiDung": "Thành phố ống khói hai bên: những hệ thống và tổ chức đã vận hành lâu năm. Đi theo đúng quy trình, hỏi ý kiến người có kinh nghiệm, tốt hơn là tự mò lối riêng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h5"
           ]
         }
       ]
@@ -563,29 +543,28 @@
       "tomTat": "Khuôn khổ cũ không còn hợp; có thể là nổi loạn hoặc tự tìm lối riêng.",
       "y": [
         {
-          "noiDung": "Hai tín đồ quỳ dưới chân giáo sĩ: bạn có thể đang nghe theo mà không tự suy nghĩ.",
+          "noiDung": "Người nhỏ đang leo lên áo nhưng bị nhân vật lớn che khuất: bạn có thể đang làm theo mà không tự suy nghĩ. Hãy hỏi lý do đằng sau quy tắc trước khi tuân theo.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h4"
           ]
         },
         {
-          "noiDung": "Gậy ba tầng và cột đá: quy tắc cũ có thể đã lỗi thời, đến lúc xem lại.",
+          "noiDung": "Khói từ ống khói tối dần: hệ thống cũ có thể đã lỗi thời, và đã đến lúc xem lại xem nó còn hợp với bạn không.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
-            "h3"
+            "h5"
           ]
         },
         {
-          "noiDung": "Cũng có thể là phá vỡ quy tắc để đi con đường riêng của mình.",
+          "noiDung": "Cũng có thể là phá vỡ khuôn mẫu để đi con đường riêng, miễn là bạn hiểu rõ điều mình đang bỏ lại.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-06",
@@ -607,41 +586,46 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Hai nhân vật đối diện nhau dưới đôi cánh dang rộng của một thiên thần phát sáng.",
+      "tongQuan": "Một cặp đôi ôm hôn nhau trên bờ nước tĩnh lặng. Người đàn ông da xám đội mũ có dải đỏ, người phụ nữ da nhợt tóc dài bện, chân của cô vòng quanh chân anh.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Hai nhân vật nam nữ mặt trăng đứng đối diện nhau."
+          "noiDung": "Người đàn ông da xám xanh, mắt vàng, đội mũ rộng vành có dải đỏ, ôm chặt người phụ nữ và cúi xuống hôn."
         },
         {
           "id": "h2",
-          "noiDung": "Thiên thần lớn tỏa sáng, dang rộng đôi cánh phía trên."
+          "noiDung": "Người phụ nữ trắng nhợt, mái tóc dài bện thành các lọn, một chân nhấc lên vòng quanh chân người kia."
         },
         {
           "id": "h3",
-          "noiDung": "Cây tri thức, con rắn và ngọn lửa xung quanh."
+          "noiDung": "Một con rắn nhỏ màu vàng cuộn dưới chân người đàn ông."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là mặt nước phẳng, dãy núi xa và một vầng trăng tròn ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một sự kết nối hoặc một lựa chọn cần làm theo giá trị thật của mình.",
+      "tomTat": "Sự kết nối sâu sắc, và một lựa chọn xuất phát từ cảm xúc.",
       "y": [
         {
-          "noiDung": "Hai người đối diện nhau: mối quan hệ cần sự thành thật và nhìn thẳng vào nhau.",
+          "noiDung": "Hai người ôm sát vào nhau, như đã chọn nhau hoàn toàn. Lá này nói về sự gắn bó thật, và một lựa chọn bạn làm vì trái tim chứ không chỉ vì lý do thực tế.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Thiên thần dang cánh phía trên: kết nối được che chở bởi điều lớn hơn hai người, như giá trị chung.",
-          "loai": "tu_hinh",
-          "dua_tren": [
+            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Cây, rắn và lửa xung quanh: lựa chọn có cám dỗ, hãy chọn điều hợp với bản thân.",
+          "noiDung": "Cả hai đứng giữa không gian rộng, không có ai khác: sự kết nối mà bạn đang cảm thấy đủ riêng tư để cả hai có thể thành thật với nhau.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Con rắn nhỏ dưới chân nhắc rằng sự cuốn hút luôn đi cùng với cám dỗ và bản năng. Hãy chắc rằng lựa chọn của bạn hợp với giá trị của mình, không chỉ với cảm xúc nhất thời.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
@@ -650,32 +634,32 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Mất cân bằng trong quan hệ, hoặc lựa chọn đi ngược giá trị của mình.",
+      "tomTat": "Hai người lệch nhịp, mâu thuẫn trong lựa chọn, hoặc bị cuốn theo cám dỗ.",
       "y": [
         {
-          "noiDung": "Hai người đứng đối diện nhưng thiếu nhìn nhau: bất đồng hoặc không còn đồng điệu.",
+          "noiDung": "Hai người ôm nhau nhưng một bên có thể chỉ đang tựa vào bên kia: sự gắn bó mất cân bằng, một người cho đi nhiều hơn người còn lại.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h1",
+            "h2"
           ]
         },
         {
-          "noiDung": "Rắn và lửa lấn át thiên thần: cám dỗ nhất thời làm lu mờ điều thật sự quan trọng.",
+          "noiDung": "Con rắn dưới chân người đàn ông trở nên đáng chú ý hơn: một cám dỗ hoặc một điều chưa nói đang len vào giữa hai người.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là chần chừ, né tránh một quyết định cần phải đưa ra.",
+          "noiDung": "Cũng có thể là bạn đang lưỡng lự giữa hai lựa chọn mà mỗi bên đều đòi một giá phải trả, và cần thời gian để nhìn rõ giá trị của mình.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-07",
@@ -697,74 +681,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một chiến binh đứng trên cỗ xe, điều khiển hai sinh vật đối lập đen và trắng.",
+      "tongQuan": "Một chiến binh bọc giáp xanh đen, nhìn nghiêng, đội mũ sắt có gai và cầm tấm khiên tròn lớn như một chiếc bánh xe. Phía sau là khu công nghiệp ống khói trên nền đất nứt.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Chiến binh mặc giáp, đội vương miện ngôi sao."
+          "noiDung": "Mũ sắt đen xanh có gai nhọn, mép mũ như hàm răng, trùm gần hết mặt; mắt vàng nhìn thẳng về phía trước."
         },
         {
           "id": "h2",
-          "noiDung": "Cỗ xe chiến đấu có mái vòm sao."
+          "noiDung": "Bộ giáp xanh lục sẫm có đinh tán, cổ giáp dày che đến miệng."
         },
         {
           "id": "h3",
-          "noiDung": "Hai sinh vật đen và trắng kéo xe phía trước."
+          "noiDung": "Tấm khiên tròn xám lớn nằm phía trước người, trông như một chiếc bánh xe."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là khu nhà máy với ống khói bốc lửa và khói trên mặt đất nứt nẻ."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Giành thắng lợi nhờ làm chủ hai lực kéo trái chiều.",
+      "tomTat": "Ý chí và sự tập trung đưa bạn tiến về phía trước.",
       "y": [
         {
-          "noiDung": "Hai sinh vật đen trắng kéo xe: bạn điều khiển hai lực đối lập bằng ý chí thay vì để chúng kéo bạn.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Chiến binh đứng vững trên xe: quyết tâm, kỷ luật dẫn bạn tiến về mục tiêu.",
+          "noiDung": "Ánh mắt nhìn thẳng và mũ giáp che kín: bạn đang tập trung vào mục tiêu và gạt hết những thứ gây xao nhãng. Đây là lúc dồn sức cho một việc.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Mái vòm sao trên cỗ xe: mục tiêu có định hướng rõ ràng, không đi bừa.",
+          "noiDung": "Tấm khiên tròn như bánh xe cho thấy động lực đang chạy: bạn vừa bảo vệ mình vừa tiến lên. Chiến thắng ở đây đến từ kỷ luật, không phải từ may mắn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Nhà máy ống khói phía sau là thứ bạn đang bỏ lại: sự nỗ lực bền bỉ đã đưa bạn qua giai đoạn đó.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Hai lực kéo vượt khỏi tầm kiểm soát, hoặc quá hiếu thắng.",
+      "tomTat": "Mất hướng, cứng đầu, hoặc dồn sức không đúng chỗ.",
       "y": [
         {
-          "noiDung": "Hai sinh vật đen trắng kéo nhau: bạn bị giằng xé, mỗi bên đi một hướng.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Chiến binh đứng trên cỗ xe nhưng thiếu điều khiển: thắng bằng gồng ép dễ vấp ngã.",
+          "noiDung": "Mũ giáp che gần hết mặt: bạn có thể quá tập trung vào mục tiêu mà bỏ quên những tín hiệu xung quanh. Hãy dừng lại để xem hướng đi còn đúng không.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Cũng có thể là mất phương hướng, tiến lên mà không biết đích đến.",
+          "noiDung": "Tấm khiên tròn như bánh xe nhưng đứng im: bạn dốc sức mà không tiến được vì không có hướng rõ ràng, hoặc vì thiếu kiểm soát.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sự hiếu thắng hoặc nóng vội làm tổn thương người khác trên đường bạn đi.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-08",
@@ -786,74 +774,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một người phụ nữ nhẹ nhàng khép hàm một con sư tử dữ dội.",
+      "tongQuan": "Một nhân vật xanh đậm, cơ bắp, đang cúi xuống ghì lấy một sinh vật trắng có đuôi dài xám cuộn lại. Cảnh diễn ra trên nền đất vàng cạnh vài ngọn đồi.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người phụ nữ có biểu tượng vô cực trên đầu."
+          "noiDung": "Nhân vật da xanh đậm, đeo vòng vàng ở tay, mắt vàng và hàm răng nhe ra."
         },
         {
           "id": "h2",
-          "noiDung": "Hai bàn tay trần khép hàm sư tử."
+          "noiDung": "Hai tay ôm lấy thân của một sinh vật có bụng trắng và một mắt tròn, như đang vật nhau hoặc giữ chặt."
         },
         {
           "id": "h3",
-          "noiDung": "Con sư tử hung dữ đã khuất phục."
+          "noiDung": "Đuôi dài xám có vảy cuộn lên sau lưng sinh vật, và một vòng đuôi quấn quanh cổ chân nhân vật."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Nền là sa mạc vàng với đồi xanh và trăng lưỡi liềm ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Sức mạnh thật đến từ sự mềm mỏng và điềm tĩnh.",
+      "tomTat": "Sức mạnh thật là chịu đựng và giữ vững bản năng, không phải đè bẹp nó.",
       "y": [
         {
-          "noiDung": "Tay trần khép hàm sư tử: xử lý bản năng, cơn giận bằng kiên nhẫn thay vì ép buộc.",
+          "noiDung": "Nhân vật ôm chặt sinh vật chứ không đánh nó: bạn đang đối mặt với một nỗi sợ hoặc cơn giận bên trong mình. Sức mạnh ở đây là kiên trì giữ vững thay vì gạt đi.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Sư tử hung dữ đã dịu lại: sự điềm tĩnh khiến điều đáng sợ chịu hợp tác.",
+          "noiDung": "Vòng đuôi quấn quanh chân cho thấy bản năng đã bám chặt vào bạn. Việc chấp nhận và làm quen với nó sẽ hiệu quả hơn là chống lại.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Biểu tượng vô cực trên đầu: nội lực bền bỉ, không cần phô trương.",
+          "noiDung": "Khung cảnh vắng lặng, chỉ có hai nhân vật: đây là cuộc đấu tranh nội tâm, và người duy nhất cần thắng được là chính bạn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Mất kiểm soát bản năng, hoặc thiếu tự tin vào sức mạnh của mình.",
+      "tomTat": "Mất kiểm soát bản năng, hoặc nghi ngờ sức mạnh của mình.",
       "y": [
         {
-          "noiDung": "Sư tử hung dữ có thể bung ra: cơn giận hoặc nỗi sợ trào lên khi mất bình tĩnh.",
+          "noiDung": "Hàm răng nhe ra và cơ thể gồng cứng: nếu bạn dùng sức thô, cơn giận hoặc nỗi sợ sẽ bùng ra thay vì dịu lại. Hãy hít thở và chậm lại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Đuôi sinh vật vẫn cuốn chặt chân: nỗi sợ đang kéo bạn lại, và bạn có thể nghi ngờ khả năng tự làm chủ của mình.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Bàn tay trần vẫn giữ nhưng run: bạn nghi ngờ khả năng làm chủ của mình.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là dùng sức mạnh thô thay vì sự mềm mỏng và hiểu mình.",
+          "noiDung": "Cũng có thể là bạn đang gánh một việc quá sức và cần thừa nhận giới hạn của mình.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-09",
@@ -875,74 +868,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một ẩn sĩ đứng một mình trên đỉnh cao, giơ đèn lồng giữa đêm.",
+      "tongQuan": "Một nhân vật trắng nhợt ngồi co người trong góc vòm đá, một tay che mắt. Dưới sàn có một chiếc đầu lâu và một con rắn vàng, xa xa là ống khói nhà máy.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Áo choàng đen sờn cũ, đứng đơn độc trên đỉnh cao giữa màn đêm."
+          "noiDung": "Nhân vật ngồi thu mình, hai đầu gối ép sát ngực; một tay che một bên mắt nhưng các ngón tay hé mở."
         },
         {
           "id": "h2",
-          "noiDung": "Tay chống một cây gậy dài."
+          "noiDung": "Miệng đỏ há ra lộ hàm răng trắng; móng chân đỏ."
         },
         {
           "id": "h3",
-          "noiDung": "Tay kia giơ cao chiếc đèn lồng có ngôi sao bên trong."
+          "noiDung": "Dưới sàn đá có một chiếc đầu lâu nhỏ và một con rắn vàng cuộn bên cạnh."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Sau lưng là vòm đá, ống khói nhà máy và trăng lưỡi liềm ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Thời gian lui vào trong để tự soi đường bằng ánh sáng của chính mình.",
+      "tomTat": "Thời gian lùi lại, tự nhìn vào bên trong để tìm câu trả lời.",
       "y": [
         {
-          "noiDung": "Đứng một mình trên đỉnh cao giữa đêm: tách khỏi ồn ào để nhìn rõ điều quan trọng.",
+          "noiDung": "Nhân vật thu mình và che mắt: bạn đang tách khỏi ồn ào bên ngoài để nhìn vào bản thân. Đây là lúc cần sự yên tĩnh chứ không phải đám đông.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Đèn lồng có ngôi sao: bạn tự soi đường bằng trí tuệ nội tâm, không cần đám đông.",
+          "noiDung": "Các ngón tay hé ra ở chỗ che mắt: dù đang rút lui, bạn vẫn muốn nhìn và hiểu. Sự cô độc ở đây là có chủ đích và hữu ích.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h1"
           ]
         },
         {
-          "noiDung": "Cây gậy dài chống đất: tiến chậm và chắc, dựa vào kinh nghiệm đã có.",
+          "noiDung": "Đầu lâu và con rắn dưới sàn là những điều bạn đang phải đối diện: nỗi sợ, mất mát, hay bản năng. Nhìn thẳng vào chúng sẽ cho bạn sự hiểu biết lâu dài.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h3"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Cô lập quá mức, hoặc trốn tránh bằng cách thu mình lại.",
+      "tomTat": "Cô lập quá mức, hoặc né tránh điều cần đối diện.",
       "y": [
         {
-          "noiDung": "Một mình giữa đêm quá lâu: ở riêng giúp nhưng đến mức cô đơn, tách khỏi mọi người.",
+          "noiDung": "Che mắt quá chặt hoặc thu người quá lâu: bạn có thể đang tự cô lập và xa dần những người có thể giúp mình. Hãy mở lòng với một người tin cậy.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Đèn lồng không soi đường: bạn lạc hướng, cần người khác chỉ giúp.",
+          "noiDung": "Đầu lâu và con rắn nằm dưới sàn nhưng bạn không nhìn: có điều bạn đang né tránh. Nó sẽ không biến mất nếu bạn cứ nhắm mắt.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là né tránh việc đối diện chính mình bằng cách cắt đứt mọi người.",
+          "noiDung": "Cũng có thể là sau một thời gian tự thu mình, bạn đang chuẩn bị quay lại với mọi người.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-10",
@@ -964,75 +961,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một bánh xe cơ khí khắc ký hiệu huyền học xoay giữa không trung, những sinh vật kỳ dị bám quanh vành.",
+      "tongQuan": "Một cảnh như hội chợ hoặc phòng tiên tri: một người phụ nữ áo đỏ đứng cạnh chiếc bảng tròn đen khắc nhiều biểu tượng. Phía trên là một sinh vật đỏ có cánh dơi, bên cạnh là một nhân vật nhỏ ngồi trên ghế đẩu.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Bánh xe cơ khí lớn khắc các ký hiệu huyền học, xoay giữa không trung."
+          "noiDung": "Bảng tròn đen ở giữa khắc những hình như trái tim vỡ, bàn tay mở, vòng xoáy và các khuôn mặt."
         },
         {
           "id": "h2",
-          "noiDung": "Sinh vật kỳ dị bám quanh vành bánh xe."
+          "noiDung": "Một người phụ nữ trùm khăn đỏ, mặc áo đỏ và váy xanh lục, đang đưa tay chạm vào bảng."
         },
         {
           "id": "h3",
-          "noiDung": "Có kẻ đang đi lên, kẻ ở đỉnh cao và kẻ đang rơi xuống."
+          "noiDung": "Phía trên có sinh vật đỏ giống con dơi hoặc quỷ nhỏ với đôi mắt xanh, hai bên là hai đầu chim trắng."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Bên phải, một nhân vật nhỏ màu trắng đội mũ đỏ ngồi trên ghế đẩu ba chân."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Mọi thứ đều xoay vòng; không vị trí nào là mãi mãi.",
+      "tomTat": "Vận may xoay vòng, mọi thứ đang chuyển động.",
       "y": [
         {
-          "noiDung": "Bánh xe xoay: tình huống sắp đổi chiều, hãy thích nghi thay vì bám chặt.",
+          "noiDung": "Chiếc bảng tròn khắc đủ thứ: trái tim vỡ, bàn tay mở, vòng xoáy. Nó nhắc rằng cuộc sống có lúc vui lúc buồn theo chu kỳ, và bạn đang ở một điểm trong vòng đó, không phải ở điểm cuối.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Kẻ lên, kẻ ở đỉnh, kẻ rơi: vị trí nào cũng tạm thời; hãy khiêm tốn khi thuận và vững khi gặp khó.",
+          "noiDung": "Người phụ nữ đưa tay chạm vào bảng như đang vận hành nó: có những việc nằm trong tầm tay bạn. Hãy làm phần mình, phần còn lại để vòng quay lo.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h2"
           ]
         },
         {
-          "noiDung": "Ký hiệu huyền học trên bánh: có quy luật lớn hơn ý muốn của riêng bạn.",
+          "noiDung": "Sinh vật đỏ ở trên cao quan sát cả cảnh: những điều lớn hơn bạn đang tác động vào, nên đừng cố điều khiển mọi thứ.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h3"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Chống lại thay đổi, hoặc rơi vào vòng lặp xui rủi.",
+      "tomTat": "Vận xui tạm thời, hoặc chống lại một chuyển đổi đang đến.",
       "y": [
         {
-          "noiDung": "Kẻ đang rơi xuống bám vào vành bánh: bạn thấy mình bị cuốn theo, khó kiểm soát.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Bánh xe xoay vẫn tiếp tục: dù xui lúc này, chu kỳ sẽ chuyển nếu bạn không đứng yên.",
+          "noiDung": "Biểu tượng trái tim vỡ trên bảng nổi lên: một giai đoạn khó khăn đang đến, nhưng nó cũng nằm trong vòng quay và sẽ qua.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Cũng có thể là lặp lại cùng một sai lầm vì không chịu học.",
+          "noiDung": "Nhân vật nhỏ ngồi chờ trên ghế đẩu, có vẻ bất lực: bạn đang cảm thấy mọi thứ ngoài tầm kiểm soát. Hãy tập trung vào điều bạn vẫn quyết định được.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn đang chống lại một thay đổi hiển nhiên, và sẽ nhẹ nhàng hơn nếu chấp nhận nó.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-11",
@@ -1054,79 +1054,84 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một nữ thần mặt trăng ngồi thẳng lưng trước tấm màn tối, cầm kiếm và cân.",
+      "tongQuan": "Một nhân vật đội vương miện vàng, mặc áo choàng đen, hai tay đeo găng trắng cầm hai thanh kiếm dựng thẳng. Một chân trần giẫm lên bộ xương động vật dưới đất.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nữ thần mặt trăng mặc áo choàng đỏ, ngồi thẳng trước tấm màn tối."
+          "noiDung": "Vương miện vàng trên đầu; một nửa khuôn mặt màu xanh xám, nửa kia trắng nhợt có mắt vàng và môi đỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Tay phải giơ cao thanh kiếm dựng thẳng."
+          "noiDung": "Hai tay đeo găng trắng, mỗi tay cầm một thanh kiếm dựng thẳng đứng, hai bên đầu."
         },
         {
           "id": "h3",
-          "noiDung": "Tay trái cầm chiếc cân thăng bằng tuyệt đối."
+          "noiDung": "Một chùm chìa khóa treo trên ngực, phía dưới sợi dây vàng quanh cổ áo."
         },
         {
           "id": "h4",
-          "noiDung": "Ánh mắt lạnh lùng, khách quan."
+          "noiDung": "Một chân trần nhấc lên giẫm lên đầu một bộ xương nhỏ; một bộ xương khác nằm dưới sàn."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Phía sau là các tòa nhà có mái vòm trên nền xanh nhạt."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một phán xét điềm tĩnh dựa trên sự thật và hệ quả.",
+      "tomTat": "Sự công bằng, sự thật và chịu trách nhiệm cho việc mình đã làm.",
       "y": [
         {
-          "noiDung": "Chiếc cân thăng bằng: cân nhắc đủ hai phía, mọi quyết định cần công bằng.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Thanh kiếm dựng thẳng: sự thật rõ ràng, lời nói và hành động phải có trách nhiệm.",
+          "noiDung": "Hai thanh kiếm dựng đứng ở hai bên: quyết định cần dựa trên sự thật và lý lẽ rõ ràng, không theo cảm xúc nhất thời. Hãy xem lại sự việc một cách khách quan trước khi kết luận.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Ánh mắt khách quan, tấm màn tối phía sau: đặt cảm xúc sang bên để xét sự việc theo lý.",
+          "noiDung": "Gương mặt chia đôi xanh và trắng cho thấy mọi chuyện đều có hai mặt. Công bằng ở đây là nhìn đủ cả hai phía trước khi phán xét.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h4",
             "h1"
+          ]
+        },
+        {
+          "noiDung": "Chùm chìa khóa và các bộ xương dưới chân: hành động có hậu quả và có thể bị truy lại. Nếu bạn đã làm điều đúng, bạn sẽ được đối xử đúng; nếu chưa, đây là lúc chịu trách nhiệm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3",
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Thiếu công bằng, né tránh trách nhiệm, hoặc quyết định thiên vị.",
+      "tomTat": "Bất công, né tránh trách nhiệm, hoặc không trung thực.",
       "y": [
         {
-          "noiDung": "Cân không còn thăng bằng: đánh giá lệch một phía, hoặc bạn chịu một việc bất công.",
+          "noiDung": "Gương mặt chia đôi: ở chiều ngược, bạn hoặc người khác có thể chỉ nhìn một nửa sự việc. Kết luận vội sẽ dẫn đến phán xét sai.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h1"
           ]
         },
         {
-          "noiDung": "Thanh kiếm không được dùng đến: sự thật bị che, người sai không chịu nhận.",
+          "noiDung": "Các bộ xương dưới chân và chùm chìa khóa: hậu quả của việc cũ đang chờ, và bạn có thể đang tránh nhìn vào nó. Giải quyết sớm sẽ nhẹ hơn để kéo dài.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h3",
+            "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là né tránh hệ quả của hành động đã làm.",
+          "noiDung": "Cũng có thể là sự bất công mà bạn hoặc ai đó đang chịu, khi quy tắc không được áp dụng như nhau.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-12",
@@ -1148,27 +1153,35 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một nhân vật bị treo ngược một chân trên giá gỗ chữ T, nét mặt vẫn bình thản.",
+      "tongQuan": "Một nhân vật treo ngược bằng một chân từ xà ngang, giữa khu rừng cây trơ trụi dưới trăng. Nhân vật mặc áo đỏ, quần tím và đi bốt đỏ, hai tay đặt sau đầu như đang thư giãn.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Treo ngược một chân lên giá gỗ chữ T."
+          "noiDung": "Nhân vật treo ngược đầu, một chân buộc vào xà ngang bằng dây; chân kia bắt chéo."
         },
         {
           "id": "h2",
-          "noiDung": "Chân còn lại vắt chéo thành hình số 4, hai tay chắp sau lưng."
+          "noiDung": "Quần tím bó, bốt đỏ, áo vest đỏ viền vàng và cổ áo xanh nhọn."
         },
         {
           "id": "h3",
-          "noiDung": "Nét mặt bình thản, vầng hào quang sáng quanh đầu."
+          "noiDung": "Mặt xám với mắt vàng, môi đỏ và những sợi như râu rủ xuống; hai tay gập lại sau đầu."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Một vật tròn nhỏ màu trắng như đồng hồ hoặc quả cầu treo từ chân kia."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Nền là rừng cây trơ trụi mờ sương, trăng lưỡi liềm ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Bị mắc kẹt nhưng bình thản: một lúc dừng để thấy khác đi.",
+      "tomTat": "Dừng lại, buông tay, và nhìn mọi thứ từ góc độ khác.",
       "y": [
         {
-          "noiDung": "Treo ngược mà bình thản: dừng lại và nhìn từ góc khác sẽ mở ra điều bạn chưa thấy.",
+          "noiDung": "Nhân vật treo ngược nhưng dáng vẻ thoải mái, tay gối sau đầu: bạn đang bị buộc phải dừng, và thay vì chống cự, hãy dùng thời gian này để nhìn sự việc từ một góc khác.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1",
@@ -1176,48 +1189,47 @@
           ]
         },
         {
-          "noiDung": "Hai tay chắp sau lưng, chân vắt chéo: chủ động buông kiểm soát, chấp nhận chờ đợi.",
+          "noiDung": "Chân vẫn được buộc chắc vào xà ngang: việc bạn tạm dừng là có chủ đích, và nó an toàn. Hy sinh một chút (thời gian, ý muốn) lúc này sẽ đổi lấy sự hiểu rõ hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h1"
           ]
         },
         {
-          "noiDung": "Vầng hào quang quanh đầu: sự nhận ra sáng suốt đến khi bạn chịu thôi gồng.",
+          "noiDung": "Rừng cây trơ trụi dưới trăng: một mùa chờ đợi. Những gì bạn cần chưa nảy mầm, nhưng im lặng lúc này là một phần của quá trình.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h5"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Dừng không để nhìn mà vì bế tắc, hoặc hy sinh mà không có kết quả.",
+      "tomTat": "Trì hoãn không lý do, chống cự việc buông tay, hoặc hy sinh vô ích.",
       "y": [
         {
-          "noiDung": "Treo ngược nhưng không bình thản: bạn đứng yên vì sợ, không vì muốn hiểu.",
+          "noiDung": "Nhân vật treo mà không có hướng đi: bạn có thể đang mắc kẹt vì cứ chờ, trong khi việc chờ không còn mang lại điều gì mới. Hãy hỏi mình đang đợi điều gì.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h3"
+            "h1"
           ]
         },
         {
-          "noiDung": "Hai tay bị trói sau lưng: hy sinh quá lâu mà không thấy lợi ích, đến lúc đổi cách.",
+          "noiDung": "Dây buộc quanh chân vẫn kéo giữ: bạn chống lại việc buông bỏ điều cần buông, nên cảm thấy nặng nề hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h1"
           ]
         },
         {
-          "noiDung": "Cũng có thể là trì hoãn quyết định, bám vào tư thế cũ không chịu thay đổi.",
+          "noiDung": "Cũng có thể là sự hy sinh mà bạn đang làm chưa thật sự được ghi nhận hoặc không có kết quả.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-13",
@@ -1239,79 +1251,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một bộ xương mặc giáp cưỡi ngựa trắng, mặt trời le lói giữa hai tòa tháp phía xa.",
+      "tongQuan": "Một nhân vật cao gầy, màu đen xanh, đầu là hộp sọ ngựa trắng quàng khăn đỏ. Một tay nhân vật nắm lấy một sinh vật nhỏ cũng mang đầu lâu, giữa vùng đất phẳng và những ống khói nhà máy.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Bộ xương mặc giáp đen, cưỡi con ngựa trắng."
+          "noiDung": "Đầu là hộp sọ ngựa trắng với hàm răng lộ rõ, quàng khăn đỏ; sau gáy có gai và những sợi tóc rủ."
         },
         {
           "id": "h2",
-          "noiDung": "Tay cầm lá cờ đen in hoa hồng trắng năm cánh."
+          "noiDung": "Cơ thể đen xanh cao và gầy, chân dài như đang bước, một chân co lên."
         },
         {
           "id": "h3",
-          "noiDung": "Dưới chân ngựa có nhiều người thuộc các tầng lớp gục ngã hoặc cầu xin."
+          "noiDung": "Tay nhân vật giữ lấy một sinh vật nhỏ có đầu lâu, treo ở phía dưới."
         },
         {
           "id": "h4",
-          "noiDung": "Xa chân trời, mặt trời ló dần giữa hai tòa tháp."
+          "noiDung": "Nền sau là nhà máy ống khói nhả khói và chân trời phẳng với một cối xay gió nhỏ."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một cái kết không thể tránh, mở đường cho điều mới.",
+      "tomTat": "Một kết thúc cần xảy ra để cái mới có chỗ bắt đầu.",
       "y": [
         {
-          "noiDung": "Bộ xương cưỡi ngựa trắng tiến tới: kết thúc là điều tất yếu, đến với mọi người như nhau.",
+          "noiDung": "Nhân vật cao lớn bước đi thong thả, không vội vàng: sự kết thúc diễn ra theo nhịp tự nhiên của nó. Hãy để một giai đoạn khép lại thay vì cố níu giữ.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Sinh vật nhỏ đầu lâu bị dắt đi: những gì thuộc về cái cũ (thói quen, vai trò, mối quan hệ) đang được lấy đi nhẹ nhàng. Chấp nhận để nhẹ nhàng hơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Mặt trời ló giữa hai tháp: sau kết thúc có khởi đầu mới đang chờ.",
+          "noiDung": "Chân trời phẳng, cối xay gió phía xa: sau khi mọi thứ dọn trống, sẽ có chỗ cho điều mới. Thay đổi lớn nhưng không nhất thiết bi kịch.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h4"
-          ]
-        },
-        {
-          "noiDung": "Lá cờ hoa hồng trắng: chuyển hóa mang theo sự thanh lọc, không chỉ mất mát.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Níu giữ điều đã hết, hoặc sợ thay đổi nên chần chừ.",
+      "tomTat": "Chống lại sự thay đổi, hoặc bị mắc kẹt trong điều đã hết.",
       "y": [
         {
-          "noiDung": "Cầu xin dưới chân ngựa: nhiều người cố níu thứ đã đến lúc buông.",
+          "noiDung": "Chân nhân vật vẫn đang bước đi, nhưng nếu bạn không buông, bạn sẽ bị kéo theo và đau nhiều hơn. Lá ngược nhắc rằng thay đổi vẫn đến dù bạn phản kháng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Sinh vật nhỏ bị nắm giữ: bạn đang níu một điều đã hết hạn như công việc cũ, mối quan hệ cũ, thói quen cũ.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Mặt trời mới chưa lên hẳn: sự chuyển hóa bị trì hoãn vì bạn chưa chịu để cái cũ đi.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h4"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là kết thúc diễn ra chậm, bạn cảm thấy bị mắc kẹt giữa hai giai đoạn.",
+          "noiDung": "Cũng có thể là sự chuyển đổi đang diễn ra chậm và âm thầm; hãy kiên nhẫn và chú ý những dấu hiệu nhỏ.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-14",
@@ -1333,74 +1344,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một thiên thần có cánh lớn rót nước qua lại giữa hai chiếc cốc bạc, một chân trên đất, một chân dưới nước.",
+      "tongQuan": "Một nhân vật da xanh có cánh hồng nhạt và vầng hào quang tròn đang rót chất lỏng trắng từ chiếc vỏ sò trên tay vào một chiếc đĩa ở tay kia. Nền là dãy đồi vàng và một mép nước.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Thiên thần có đôi cánh lớn."
+          "noiDung": "Đầu tròn màu xanh với một mắt vàng, đôi môi đỏ và vầng hào quang vàng phía sau."
         },
         {
           "id": "h2",
-          "noiDung": "Một chân đứng trên đất, một chân nhúng xuống dòng nước."
+          "noiDung": "Hai cánh lớn màu hồng nâu nhạt, mép rách, xòe ra sau lưng."
         },
         {
           "id": "h3",
-          "noiDung": "Hai tay cầm hai chiếc cốc bạc, rót nước qua lại nhịp nhàng."
+          "noiDung": "Một tay giơ cao cầm vỏ sò rót dòng chất lỏng trắng xuống chiếc đĩa tay kia đang giữ."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Chân trần đứng cạnh mép nước; đồi thấp và bầu trời màu vàng ở phía sau."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Pha trộn hai mặt đối lập một cách vừa phải và đều đặn.",
+      "tomTat": "Cân bằng, điều hòa và kiên nhẫn pha trộn đúng liều.",
       "y": [
         {
-          "noiDung": "Nước rót qua lại giữa hai cốc: điều chỉnh liều lượng, trộn hài hòa các mặt đối lập.",
+          "noiDung": "Dòng chất lỏng chảy từ vỏ sò sang đĩa mà không đổ một giọt: bạn đang chuyển điều từ chỗ này sang chỗ khác một cách khéo léo. Lúc này cần đi từ từ và đều tay.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Một chân đất, một chân nước: đứng giữa hiện thực và cảm xúc, không nghiêng hẳn về bên nào.",
+          "noiDung": "Một chân đứng cạnh nước, một chân trên đất: bạn đang nối cảm xúc với thực tế. Thử điều chỉnh để hai thứ bổ sung chứ không đối nghịch nhau.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h4"
           ]
         },
         {
-          "noiDung": "Đôi cánh lớn: nhìn xa hơn, giữ bình tĩnh và kiên nhẫn theo quá trình.",
+          "noiDung": "Cánh rách mép nhưng dáng nhẹ nhàng: dù đã trải qua nhiều, bạn đang học cách đi một cách bình thản. Sự kiên nhẫn sẽ có kết quả.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h2"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Mất cân bằng, quá đà hoặc nóng vội muốn có kết quả.",
+      "tomTat": "Mất cân bằng, quá đà, hoặc thiếu kiên nhẫn.",
       "y": [
         {
-          "noiDung": "Nước rót tràn ra khỏi cốc: làm quá đà ở một việc, thiếu điều độ.",
+          "noiDung": "Dòng chất lỏng có thể tràn khỏi đĩa: bạn đang làm quá một việc (làm việc, ăn uống, cảm xúc) và cần giảm xuống mức vừa phải.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Chân đất và chân nước lệch nhịp: cảm xúc và thực tế không khớp, bạn mất thăng bằng.",
+          "noiDung": "Một chân ở nước, một chân trên đất nhưng không khớp: cảm xúc và thực tế đang kéo về hai hướng, tạo ra sự bất ổn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là nóng vội, không đủ kiên nhẫn để việc trộn hòa diễn ra.",
+          "noiDung": "Cũng có thể là bạn đang nóng lòng muốn kết quả nhanh, trong khi quá trình này cần thêm thời gian.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-15",
@@ -1422,78 +1437,82 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một con quỷ sừng dê ngồi trên bệ đá đen, hai người trần bị xích cổ vào bệ.",
+      "tongQuan": "Một con quỷ đỏ gầy, có sừng và cánh xám, ngồi xổm trên một mặt cầu đá. Móng vuốt dài, đuôi cuộn, hàm răng nhe ra dưới vầng trăng lưỡi liềm.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Con quỷ lớn có sừng dê và cánh dơi ngồi trên bệ đá đen."
+          "noiDung": "Quỷ đỏ có hai sừng cong trắng, mắt vàng và hàm răng nhe ra."
         },
         {
           "id": "h2",
-          "noiDung": "Tay cầm ngọn đuốc chúc xuống."
+          "noiDung": "Một cánh dơi màu xám lớn dựng sau lưng."
         },
         {
           "id": "h3",
-          "noiDung": "Hai nhân vật nam nữ trần trụi bị xích cổ vào bệ."
+          "noiDung": "Hai bàn tay có móng vuốt dài, đưa ra phía trước như đang vồ."
         },
         {
           "id": "h4",
-          "noiDung": "Sợi xích lỏng, đủ để họ tự tháo ra."
+          "noiDung": "Đuôi dài cuộn quanh chân, và chân có vuốt bám trên mặt cầu đá nứt."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Nền vàng nâu với trăng lưỡi liềm nhỏ ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Bị trói bởi thứ mình tự để cho trói.",
+      "tomTat": "Sự ràng buộc với thứ gây nghiện, ham muốn hoặc nỗi sợ.",
       "y": [
         {
-          "noiDung": "Hai người bị xích cổ vào bệ đá: bạn bị ràng buộc bởi cám dỗ, thói quen hoặc quan hệ không lành mạnh.",
+          "noiDung": "Quỷ ngồi xổm, vuốt đưa ra như sắp vồ: có điều đang giữ bạn lại, có thể là thói quen, cảm giác, hay một người. Hãy gọi tên nó một cách thật thà.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Sợi xích lỏng lẻo: sự trói buộc có phần do mình chọn; bạn có thể tự tháo ra.",
+          "noiDung": "Chiếc đuôi cuộn quanh và vuốt bám trên mặt cầu: sự ràng buộc này vừa là của quỷ vừa do bạn cho phép. Bạn có nhiều quyền chọn hơn bạn nghĩ.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h4"
           ]
         },
         {
-          "noiDung": "Ngọn đuốc chúc xuống: ham muốn bản năng đang dẫn dắt hơn là lý trí.",
+          "noiDung": "Mặt cầu đá trơ trụi bên dưới: thứ gắn bạn vào đó không đem lại sự nuôi dưỡng thật. Hãy tự hỏi nó cho bạn điều gì và lấy đi của bạn điều gì.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Nhận ra xiềng xích và bắt đầu tháo ra, hoặc chống lại sự giải thoát.",
+      "tomTat": "Thoát ra khỏi sự ràng buộc, hoặc nhận ra điều đang trói mình.",
       "y": [
         {
-          "noiDung": "Sợi xích đã lỏng: bạn đang nhận ra mình có thể tự thoát khỏi sự ràng buộc.",
+          "noiDung": "Vuốt của quỷ không còn chộp được bạn: bạn đang bắt đầu nhận ra điều đã kéo mình lại, và có sức để từ chối nó.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h4"
+            "h3"
           ]
         },
         {
-          "noiDung": "Con quỷ vẫn ngồi trên bệ: cám dỗ còn mạnh, buông ra là việc khó cần thời gian.",
+          "noiDung": "Quỷ đứng xổm chứ không đứng thẳng: quyền lực của nó đã yếu đi khi bạn không còn đưa quyền đó cho nó.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Cũng có thể là quá trình cai bỏ một thói quen hoặc rời khỏi mối quan hệ độc hại.",
+          "noiDung": "Cũng có thể là bạn đang trên đường phục hồi sau một thói quen xấu, và quá trình này cần kiên nhẫn từng ngày.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-16",
@@ -1515,41 +1534,46 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Tòa tháp đá cao bị sét đánh, vương miện vàng vỡ tung; hai nhân vật nhỏ rơi giữa bầu trời đêm đầy tia lửa.",
+      "tongQuan": "Một tòa tháp gạch đỏ cao đang bị một chùm sáng từ vật thể xoáy phía trên giáng xuống. Mái tháp văng ra, những viên gạch rơi, hai nhân vật rơi ngược đầu xuống đất.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Tòa tháp đá cao lớn bị tia sét đánh trúng đỉnh."
+          "noiDung": "Tòa tháp gạch đỏ cao với nhiều cửa sổ hẹp; mái tháp bật khỏi thân."
         },
         {
           "id": "h2",
-          "noiDung": "Chiếc vương miện vàng trên đỉnh tháp vỡ tung, tháp bốc cháy."
+          "noiDung": "Ở góc trên bên phải, vật thể xoáy phát ra chùm sáng trắng chiếu thẳng vào tháp."
         },
         {
           "id": "h3",
-          "noiDung": "Hai nhân vật nhỏ đang rơi từ trên cao giữa bầu trời đêm đầy tia lửa."
+          "noiDung": "Những mảnh gạch tung ra bay ở bên phải tháp."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Nhân vật mặc xanh lục rơi ngược đầu xuống ở bên trái; nhân vật mặc đỏ nằm dưới chân tháp ở góc phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một cú sốc phá vỡ cấu trúc dựng trên nền sai.",
+      "tomTat": "Một cú sụp đổ đột ngột phá bỏ thứ đã không còn vững.",
       "y": [
         {
-          "noiDung": "Tia sét đánh vào đỉnh tháp: một biến cố bất ngờ làm lộ ra điều đã không vững.",
+          "noiDung": "Chùm sáng đánh vào tháp rồi mái tháp bay ra: một thay đổi bất ngờ đang đến, thường từ ngoài bạn dự đoán. Nó đau nhưng cũng làm lộ ra điều trước đó bị che.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h2",
             "h1"
           ]
         },
         {
-          "noiDung": "Vương miện vàng vỡ: cái tôi, địa vị hoặc niềm tin cũ bị lật đổ.",
+          "noiDung": "Hai nhân vật rơi xuống: những gì bạn đã dựa vào (niềm tin, kế hoạch, vị trí) không còn đứng vững. Đây là lúc đối diện thực tế thay vì chống đỡ.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h4"
           ]
         },
         {
-          "noiDung": "Hai người rơi giữa tia lửa: mất chỗ dựa quen thuộc nhưng cũng được giải phóng khỏi tòa tháp cũ.",
+          "noiDung": "Những viên gạch bay tung: có những thứ không cần giữ lại. Sau cơn chấn động là cơ hội xây lại chắc hơn trên nền thật.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
@@ -1558,31 +1582,31 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Tránh được một cú sốc hoặc né tránh thay đổi cần thiết.",
+      "tomTat": "Sụp đổ chậm, tránh được cú sốc, hoặc sợ phải thay đổi.",
       "y": [
         {
-          "noiDung": "Tòa tháp bị sét đánh nhưng chưa đổ hết: sụp đổ bị trì hoãn, vấn đề vẫn âm ỉ.",
+          "noiDung": "Tháp vẫn đứng nhưng đã nứt: bạn có thể đang tránh được cú sốc lớn nhưng vấn đề vẫn còn đó. Sửa sớm sẽ nhẹ hơn để nó sập vào lúc không ngờ.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Hai người đã rơi: bạn đang đứng giữa hậu quả và cần thời gian dựng lại.",
+          "noiDung": "Hai nhân vật rơi nhưng chưa chạm đất: bạn đang trong quá trình rơi, và còn thời gian để quyết định cách tiếp đất.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là sợ thay đổi nên giữ một cấu trúc đã lung lay.",
+          "noiDung": "Cũng có thể là bạn tự tay phá bỏ một điều cũ, dù đau, vì biết nó không còn đúng.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-17",
@@ -1604,41 +1628,46 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một người phụ nữ quỳ bên bờ hồ dưới bầu trời đầy sao, đổ nước từ hai bình.",
+      "tongQuan": "Một nhân vật xám xanh quỳ bên bờ nước, nghiêng chiếc bình xám có gai và rót dòng nước xuống mặt hồ. Bầu trời phía trên có một ngôi sao lớn vàng và nhiều ngôi sao nhỏ.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người phụ nữ khỏa thân quỳ bên bờ hồ."
+          "noiDung": "Đầu nhọn màu xám nhạt với mặt tím, môi đỏ, một mắt vàng, và những sợi tóc xoắn như tua."
         },
         {
           "id": "h2",
-          "noiDung": "Bầu trời có một ngôi sao lớn tám cánh và bảy ngôi sao nhỏ xung quanh."
+          "noiDung": "Hai tay giữ chiếc bình xám có gai nhọn, nghiêng cho nước chảy xuống."
         },
         {
           "id": "h3",
-          "noiDung": "Hai bình nước: một bình đổ xuống hồ, một bình đổ lên mặt đất khô."
+          "noiDung": "Dòng nước trong đổ xuống mặt hồ màu xanh nhạt phía dưới."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía trên là một ngôi sao lớn và nhiều ngôi sao nhỏ trên nền trời nâu vàng; cây trơ trụi và đồi phía sau."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Sau cú sốc là sự phục hồi nhẹ nhàng và đầy hy vọng.",
+      "tomTat": "Hy vọng, hồi phục và niềm tin nhẹ nhàng sau giai đoạn khó khăn.",
       "y": [
         {
-          "noiDung": "Ngôi sao lớn giữa bầu trời đêm: một tia hy vọng dẫn đường sau giai đoạn tối tăm.",
+          "noiDung": "Dòng nước tiếp tục chảy từ bình xuống hồ: bạn đang nuôi lại điều đã cạn, từng chút một. Việc nhỏ lặp lại đều đặn lúc này có sức chữa lành.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Đổ nước xuống hồ và xuống đất: bạn cho đi và nuôi dưỡng, đồng thời được hồi phục.",
-          "loai": "tu_hinh",
-          "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Quỳ khỏa thân bên hồ: cởi bỏ phòng vệ, chấp nhận mình như vốn có và chữa lành.",
+          "noiDung": "Ngôi sao lớn giữa các ngôi sao nhỏ trên cao: bạn có một hướng đi sáng và có người, ý tưởng hoặc niềm tin đang dẫn đường. Hãy tin vào điều đó.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Nhân vật quỳ yên lặng, không vội: sau những thay đổi lớn, bạn được phép nghỉ và nạp lại. Không cần chứng minh điều gì ngay.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
@@ -1647,31 +1676,32 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Hy vọng cạn kiệt, hoặc mất niềm tin vào điều tốt đẹp.",
+      "tomTat": "Mất hy vọng, hoặc ngừng tin vào điều tốt đẹp sẽ đến.",
       "y": [
         {
-          "noiDung": "Ngôi sao lớn bị che mờ: bạn khó thấy tia sáng, cảm thấy kiệt sức và hoài nghi.",
+          "noiDung": "Nước vẫn chảy nhưng ngôi sao có vẻ xa: bạn thấy khó tin rằng mọi thứ sẽ ổn hơn. Hãy tìm một điều nhỏ làm bạn thấy sáng lên, dù nhỏ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3",
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Bình xám nghiêng cạn dần: bạn có thể đang đưa ra nhiều hơn nhận lại, nên cảm thấy kiệt. Đây là lúc nghỉ, không phải lúc cố thêm.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Bình nước gần cạn: nguồn năng lượng đang vơi, cần nghỉ và nạp lại.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là hy vọng quá viển vông, thiếu hành động cụ thể.",
+          "noiDung": "Cũng có thể là mất kết nối với điều từng cho bạn niềm tin, và cần tìm lại nó.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-18",
@@ -1693,92 +1723,84 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một đêm lạnh dưới vầng trăng lớn, nơi con đường dẫn về hai tòa tháp xa còn mờ.",
+      "tongQuan": "Một vầng trăng tròn có khuôn mặt nghiêm nghị ở trên cao, hai con rối nhảy múa phía dưới. Những sợi dây mảnh nối từ trăng xuống hai nhân vật, một mặc váy đỏ và một mặc váy xanh.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Vầng trăng lớn với gương mặt trầm tư, tỏa ánh sáng lạnh."
+          "noiDung": "Trăng tròn có khuôn mặt với mắt nửa nhắm và vẻ nghiêm nghị, nằm trong một khung vòm."
         },
         {
           "id": "h2",
-          "noiDung": "Con đường ngoằn ngoèo kéo dài về phía hai tòa tháp ở xa."
+          "noiDung": "Nhân vật bên trái mặc áo trắng, váy đỏ ngắn, đội vương miện vàng; chân co lên như đang nhảy."
         },
         {
           "id": "h3",
-          "noiDung": "Một sinh vật giáp xác từ dưới nước bò lên bờ."
+          "noiDung": "Nhân vật bên phải mặc váy xanh dài với nơ vàng, đội mũ lớn; tay giơ cao."
         },
         {
           "id": "h4",
-          "noiDung": "Chó và sói đứng hai bên đường, cùng tru về phía trăng."
+          "noiDung": "Những sợi dây mỏng nối từ trăng xuống hai nhân vật như dây rối."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Nền là các tòa nhà xanh nhạt trong bóng tối, và mặt đất trắng như bề mặt mặt trăng."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Mọi thứ nhìn qua ánh sáng mờ: tin cảm giác của mình nhưng đừng vội kết luận.",
+      "tomTat": "Ảo giác, nỗi sợ mơ hồ, và những điều không như vẻ ngoài.",
       "y": [
         {
-          "noiDung": "Ánh trăng lạnh với gương mặt trầm tư: bạn thấy sự việc qua ánh sáng mờ nên dễ hiểu sai, hãy kiểm chứng.",
+          "noiDung": "Hai nhân vật nhảy múa theo dây từ trăng: bạn có thể đang bị cảm xúc hoặc nỗi sợ điều khiển mà không nhận ra. Hãy hỏi tại sao mình phản ứng như vậy.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4",
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Khuôn mặt trăng nghiêm nghị nhìn xuống: ánh sáng này không rõ ràng, nên mọi thứ có thể bị nhìn sai. Đừng vội kết luận khi chưa đủ thông tin.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Con đường ngoằn ngoèo tới hai tòa tháp xa: có lối đi nhưng chưa thấy đích, nên đi chậm từng đoạn.",
+          "noiDung": "Thành phố mờ trong bóng tối: bạn chưa thấy toàn bộ sự việc. Chờ đến khi rõ hơn hoặc hỏi thêm người đáng tin.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Sinh vật bò lên từ nước: cảm xúc hoặc ký ức chôn sâu đang trồi lên mặt.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Chó và sói cùng tru: phần đã thuần và phần hoang dã trong bạn cùng bị khuấy động, sinh ra lo sợ.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h4"
+            "h5"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Sương mù dần tan, hoặc nỗi sợ bị nén lại chưa gọi tên.",
+      "tomTat": "Sương mù tan dần, bạn nhìn ra sự thật hoặc đối diện nỗi sợ.",
       "y": [
         {
-          "noiDung": "Ánh trăng bớt che mờ: điều bị giấu hoặc ảo tưởng dần lộ ra, bạn nhìn rõ hơn.",
+          "noiDung": "Dây nối vẫn còn nhưng đã lỏng: bạn bắt đầu nhận ra điều gì đang điều khiển mình. Nhận ra là bước đầu để tự chọn lại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Mặt trăng nghiêm nghị đã bớt đè nặng: nỗi sợ thường mạnh hơn thực tế, và khi nhìn thẳng vào nó, bạn thấy nó nhỏ hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Sinh vật bò lên bờ: thứ từng bị chôn sâu hiện ra, bạn có thể đối diện hoặc tiếp tục né tránh.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Con đường vẫn dẫn về hai tòa tháp: bớt lo âu, dám đi tiếp dù chưa thật rõ.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là lo âu bị đè nén, chưa được nói ra nên vẫn âm ỉ.",
+          "noiDung": "Cũng có thể là sự thật bị giấu đang lộ ra, và điều đó có thể khó chịu nhưng cần thiết.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), có nhiều nét giống bản Rider-Waite-Smith, chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung về The Moon, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-19",
@@ -1800,41 +1822,45 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một mặt trời lớn rực sáng trên bức tường gạch đầy hoa hướng dương, trẻ nhỏ vui đùa phía trước.",
+      "tongQuan": "Mặt trời lớn có khuôn mặt hiền, tia vàng uốn lượn, chiếu xuống hai nhân vật xám nhỏ nhảy múa quay mặt vào nhau. Những giọt vàng rơi quanh họ trên nền ấm áp.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Mặt trời lớn tỏa tia sáng rực rỡ."
+          "noiDung": "Mặt trời tròn với khuôn mặt trầm tĩnh, mắt nhìn xuống, vòng tia vàng uốn lượn."
         },
         {
           "id": "h2",
-          "noiDung": "Bức tường gạch có hoa hướng dương nở rộ."
+          "noiDung": "Hai nhân vật xám nhỏ, thân trần, đang nhảy múa đối diện nhau; một người giơ tay lên, người kia chống hông."
         },
         {
           "id": "h3",
-          "noiDung": "Hình ảnh trẻ thơ tươi vui, hồn nhiên ở tiền cảnh."
+          "noiDung": "Những giọt ánh sáng vàng rơi xung quanh hai nhân vật."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Nền sau là bức tường vàng nâu, họ đứng trên một mặt sàn tròn sáng."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Ánh sáng, niềm vui và năng lượng sống tràn đầy.",
+      "tomTat": "Niềm vui, sự rõ ràng và năng lượng dồi dào.",
       "y": [
         {
-          "noiDung": "Mặt trời lớn tỏa sáng: mọi điều trở nên rõ ràng, thành công và niềm vui đến.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Hoa hướng dương trên tường gạch: những gì bạn vun đắp đang nở rộ.",
+          "noiDung": "Hai nhân vật cùng nhảy, quay mặt vào nhau: niềm vui lúc này được chia sẻ. Hãy ở bên người khiến bạn thấy tự nhiên, và để bản thân vui không cần lý do.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Trẻ thơ vui vẻ phía trước: sống hồn nhiên, thoải mái, tràn sức sống.",
+          "noiDung": "Mặt trời nhìn xuống bình thản, tia nắng trải khắp: mọi thứ đang trở nên rõ ràng, và bạn không cần che giấu. Đây là thời điểm thuận lợi để tiến hành điều bạn đã chuẩn bị.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Những giọt vàng rơi xuống: có phần thưởng hoặc kết quả tốt đến với bạn. Hãy đón nhận nó mà không nghi ngờ hay tự làm giảm giá trị.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
@@ -1843,31 +1869,31 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Niềm vui bị che bởi mây, hoặc quá lạc quan, hoặc thành quả đến chậm.",
+      "tomTat": "Niềm vui mờ đi, hoặc quá lạc quan.",
       "y": [
         {
-          "noiDung": "Mặt trời vẫn chiếu nhưng không trọn vẹn: niềm vui tạm thời bị che, cần chút thời gian.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Hoa hướng dương mọc trên bức tường: thành quả vẫn có nhưng bạn đánh giá quá lạc quan.",
+          "noiDung": "Mặt trời vẫn chiếu nhưng hai nhân vật quá bận nhảy, không nhìn nhau: niềm vui có thể có mà bạn chưa cảm nhận được. Hãy chậm lại để thật sự tận hưởng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Cũng có thể là sự hào hứng tạm lắng, thành quả đến chậm hơn mong đợi.",
+          "noiDung": "Giọt vàng rơi đều nhưng bạn có thể thấy mình chưa xứng nhận: sự tự tin hơi thấp làm bạn bỏ lỡ điều tốt đang đến.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sự lạc quan hơi quá, cần kiểm tra thực tế trước khi tiến.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-20",
@@ -1889,74 +1915,85 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một thiên thần khổng lồ thổi kèn giữa trời đêm, những linh hồn bước ra khỏi quan tài mở nắp.",
+      "tongQuan": "Một thiên thần có cánh xanh lục, đầu có tia sáng, thổi chiếc kèn đỏ dài từ trên đám mây. Bên dưới, ba nhân vật nhợt nhạt đứng dậy từ trong một chiếc hòm, mỗi người một phản ứng khác nhau.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Thiên thần khổng lồ giữa bầu trời đêm."
+          "noiDung": "Thiên thần có mặt chia hai màu xanh và trắng, đầu có chùm tia vàng, hai cánh xanh lục lớn."
         },
         {
           "id": "h2",
-          "noiDung": "Thiên thần đang thổi chiếc kèn lớn."
+          "noiDung": "Thiên thần thổi một chiếc kèn đỏ dài, ngồi trên đám mây xám và những tia sáng tỏa ra phía sau."
         },
         {
           "id": "h3",
-          "noiDung": "Những linh hồn dang rộng hai tay bước ra khỏi các chiếc quan tài mở nắp."
+          "noiDung": "Nhân vật bên trái ôm một em bé quấn khăn; nhân vật giữa đưa tay ôm đầu, nhìn hoảng hốt."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Nhân vật bên phải chắp tay như cầu nguyện, có một vầng hào quang nhỏ sau đầu."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Cả ba nằm trong một chiếc hòm dài ở phía dưới."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một tiếng gọi đánh thức, mời bạn nhìn lại và bắt đầu lại.",
+      "tomTat": "Một tiếng gọi thức tỉnh, buộc bạn nhìn lại và chọn một cách sống mới.",
       "y": [
         {
-          "noiDung": "Tiếng kèn vang giữa trời đêm: một tiếng gọi bên trong hoặc sự kiện khiến bạn tỉnh ra và nhìn rõ.",
+          "noiDung": "Tiếng kèn vang từ trên cao: có một tiếng gọi bên trong hoặc một tình huống bên ngoài đang bảo bạn nhìn lại. Hãy lắng nghe nó thay vì lờ đi.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Linh hồn bước ra khỏi quan tài: bạn được phép bỏ quá khứ lại và tái sinh.",
+          "noiDung": "Ba nhân vật phản ứng khác nhau (ôm con, hoảng sợ, cầu nguyện): mỗi người đối diện sự thay đổi theo cách riêng. Không có cách đúng duy nhất, nhưng cần đối diện.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h3",
+            "h4"
           ]
         },
         {
-          "noiDung": "Thiên thần khổng lồ trên cao: có điều lớn hơn bạn chứng giám, giúp tha thứ rồi đi tiếp.",
+          "noiDung": "Chiếc hòm mở ra: bạn đang rời khỏi vai trò hoặc quan niệm cũ. Đây là lúc tha thứ cho điều đã qua và bước vào giai đoạn mới.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h5"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Nghe tiếng gọi mà không đáp, hoặc tự phán xét quá nặng.",
+      "tomTat": "Bỏ qua tiếng gọi, tự chỉ trích quá mức, hoặc sợ thay đổi.",
       "y": [
         {
-          "noiDung": "Quan tài còn mở nắp mà chưa ai bước ra: bạn bỏ qua tiếng gọi, chưa chịu rời quá khứ.",
+          "noiDung": "Tiếng kèn vẫn vang nhưng nhân vật giữa ôm đầu: bạn đang chọn không nghe, vì sợ phải thay đổi. Nó sẽ lặp lại cho đến khi bạn đáp lại.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Tiếng kèn vẫn vang: dù chưa muốn nghe, điều cần đối diện vẫn đang chờ.",
+          "noiDung": "Chiếc hòm vẫn giữ ba nhân vật trong đó: bạn tự phán xét mình quá khắt khe vì chuyện cũ và không cho phép mình đi tiếp.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h5"
           ]
         },
         {
-          "noiDung": "Cũng có thể là tự trách quá mức, không chịu tha thứ cho chính mình.",
+          "noiDung": "Cũng có thể là bạn nghi ngờ lời gọi của mình có thật hay không, và cần thêm thời gian để chắc chắn.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "maj-21",
@@ -1978,74 +2015,82 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Một nhân vật lơ lửng trong vòng nguyệt quế, bốn góc lá có bốn biểu tượng canh giữ.",
+      "tongQuan": "Một nàng tiên cá tóc xanh đứng giữa vòng hoa tròn bằng vàng và xanh lục, tay phải giơ cao cầm vật nhỏ. Hai sinh vật nằm phía dưới, một vàng và một đỏ, hai lưỡi liềm ở hai góc trên.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật trung tâm lơ lửng uyển chuyển trong vòng nguyệt quế khép kín."
+          "noiDung": "Nàng tiên cá có tóc xanh dài, mặt tái, mắt vàng, đội vòng trang sức và quấn dải xanh quanh người."
         },
         {
           "id": "h2",
-          "noiDung": "Hai tay cầm hai cây gậy nhỏ."
+          "noiDung": "Đuôi vảy xanh lục cuộn lại phía dưới, một tay cầm vật nhỏ như dụng cụ hoặc cây gậy giơ lên cao."
         },
         {
           "id": "h3",
-          "noiDung": "Bốn góc có bốn biểu tượng: Thiên thần, Đại bàng, Sư tử, Bò đực."
+          "noiDung": "Vòng hoa hình bầu dục viền vàng và xanh ôm quanh toàn bộ nhân vật; có đầu một con rắn ở đỉnh."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Hai sinh vật nhỏ nằm ở đáy: một con vàng giống sư tử, một con đỏ giống mèo hoặc chó, đều nhìn ra ngoài."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Hai hình lưỡi liềm lớn ở hai góc trên và những đốm sáng nhỏ quanh nhân vật."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một chu kỳ hoàn tất trọn vẹn, sẵn sàng sang giai đoạn mới.",
+      "tomTat": "Hoàn thành một chu kỳ, mọi mảnh ghép vào đúng chỗ.",
       "y": [
         {
-          "noiDung": "Vòng nguyệt quế khép kín: một chặng hành trình đã hoàn tất, thành quả xứng đáng.",
+          "noiDung": "Nàng tiên cá nằm gọn giữa vòng hoa: bạn đã đi qua một hành trình đầy đủ và mọi phần của nó (đất, nước, bản năng, tinh thần) đang hài hòa với nhau.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h2",
+            "h3"
           ]
         },
         {
-          "noiDung": "Nhân vật lơ lửng uyển chuyển: bạn đang ở trạng thái hài hòa, tự do và làm chủ.",
+          "noiDung": "Tay giơ cao và dáng tự tin: bạn có quyền tự hào về điều đã làm. Hãy ghi nhận thành quả trước khi tìm điều tiếp theo.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Bốn biểu tượng ở bốn góc: mọi mặt (cảm xúc, ý chí, trí tuệ, vật chất) đã cân bằng.",
+          "noiDung": "Hai sinh vật ở đáy đang canh gác: bạn đã có nền tảng vững và cả sự bảo vệ cho điều mình đã làm. Đây là lúc kết thúc đẹp một chương, và chuẩn bị chương mới.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Chưa khép được vòng tròn, hoặc kéo dài giai đoạn kết thúc.",
+      "tomTat": "Còn dang dở, thiếu bước cuối, hoặc không muốn khép lại.",
       "y": [
         {
-          "noiDung": "Vòng nguyệt quế chưa khép hẳn: việc còn thiếu một mảnh cuối để hoàn tất.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Bốn biểu tượng ở bốn góc: có một mặt bị bỏ sót, nên chưa trọn vẹn.",
+          "noiDung": "Vòng hoa còn đó nhưng nhân vật có thể chưa thật sự đặt trọn trong đó: bạn đã gần xong nhưng còn một phần chưa khép, và cần làm cho trọn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là ngại kết thúc vì chưa sẵn sàng cho bước kế tiếp.",
+          "noiDung": "Hai sinh vật ở đáy đang chờ: bạn có thể đang lưỡng lự khép lại vì sợ không biết điều gì tiếp theo.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là đi đường tắt nên kết quả chưa trọn vẹn, và cần quay lại sửa phần bị bỏ qua.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   }
 ]

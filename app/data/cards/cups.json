@@ -18,68 +18,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Chiếc cốc bạc phát sáng trên mặt nước đêm, năm dòng nước tuôn xuống.",
+      "tongQuan": "Một thiên thần da đen đội vương miện có tóc bện xanh, nghiêng người ôm chiếc chén vàng chạm nổi hình rắn. Áo tím, cổ áo vàng và dải vải xanh ngọc, một vầng trăng nhỏ phát sáng ở góc trên bên trái.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Chiếc cốc bạc lớn tỏa sáng lơ lửng trên mặt nước tối."
+          "noiDung": "Gương mặt nhìn nghiêng với đôi môi đỏ, mắt vàng có tia sáng; tóc bện xanh dài và vương miện vàng."
         },
         {
           "id": "h2",
-          "noiDung": "Năm dòng nước phun trào từ miệng cốc xuống biển đêm."
+          "noiDung": "Cánh xám lớn nằm phía sau lưng, vòng cổ vàng dày bao quanh cổ."
         },
         {
           "id": "h3",
-          "noiDung": "Những giọt sáng lấp lánh và vầng trăng khuyết quanh cốc."
+          "noiDung": "Hai tay ôm sát chiếc chén vàng lớn, thân chén chạm hình rắn quấn quanh."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Áo tím nhạt, dải vải xanh ngọc ở góc dưới; trăng nhỏ phát sáng ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một nguồn cảm xúc mới đang tràn đầy.",
+      "tomTat": "Một dòng cảm xúc mới đầy ấm áp: tình yêu, lòng biết ơn, hoặc sự cởi mở.",
       "y": [
         {
-          "noiDung": "Cốc bạc phát sáng: một tình cảm hoặc cảm hứng mới vừa xuất hiện.",
+          "noiDung": "Nhân vật ôm chiếc chén sát vào người một cách cẩn trọng: cảm xúc mới này đáng được giữ và trân trọng. Bạn đang có khả năng yêu thương, tha thứ hoặc tin tưởng nhiều hơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Gương mặt cúi nhìn chén với vẻ dịu dàng: hãy nhìn vào bên trong mình để biết bạn thật sự cảm thấy gì. Câu trả lời nằm ở cảm xúc thật chứ không phải điều bạn nghĩ nên cảm thấy.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Năm dòng nước đổ xuống: cảm xúc tuôn chảy dồi dào, hào phóng.",
+          "noiDung": "Cánh lớn và ánh trăng nhỏ phía sau: có sự che chở và hỗ trợ vô hình. Đây là thời điểm tốt để mở lòng với một mối quan hệ, một nghề, hoặc một niềm vui mới.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Vầng trăng khuyết và giọt sáng: điều này đến nhẹ nhàng, trực giác nhiều hơn lý trí.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
+            "h2",
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Dòng cảm xúc bị nghẽn hoặc chưa dám để chảy.",
+      "tomTat": "Cảm xúc bị nén lại, khó mở lòng, hoặc cảm giác trống rỗng.",
       "y": [
         {
-          "noiDung": "Cốc vẫn sáng nhưng nước chưa đổ: bạn có cảm xúc mà chưa cho phép mình thể hiện.",
+          "noiDung": "Chiếc chén ôm chặt vào người: ở chiều ngược, bạn có thể đang giữ cảm xúc quá kín, không để ai chạm vào. Hãy cho một phần được ra ngoài.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là cảm hứng cạn hoặc cảm giác trống rỗng tạm thời.",
+          "noiDung": "Gương mặt cúi xuống và mắt không nhìn ai: bạn đang cảm thấy tách biệt, hoặc nghi ngờ mình có xứng đáng được yêu thương.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là một cơ hội cảm xúc bị trì hoãn hoặc bị bỏ lỡ vì chưa sẵn sàng đón nhận.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-02",
@@ -100,27 +111,38 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Hai nhân vật đối diện bên bờ nước nâng cốc về nhau dưới vầng trăng sáng.",
+      "tongQuan": "Một bộ xương mặc áo đỏ viền vàng và một người phụ nữ da xanh đứng sát nhau trên con phố tối. Giữa hai người là hai chiếc chén vàng được hai bàn tay cùng giữ.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Hai nhân vật nam nữ đứng đối diện nhau bên bờ nước."
+          "noiDung": "Bộ xương đội mũ đỏ vàng, mặc áo khoác đỏ cài nút và đuôi dài cuộn quanh chân."
         },
         {
           "id": "h2",
-          "noiDung": "Họ cùng nâng hai chiếc cốc hướng về nhau."
+          "noiDung": "Người phụ nữ da xanh với tóc đen dài, mắt vàng, thân thể uốn cong về phía người kia."
         },
         {
           "id": "h3",
-          "noiDung": "Biểu tượng có cánh và vầng trăng tỏa sáng phía trên đầu họ."
+          "noiDung": "Hai chiếc chén vàng được hai bàn tay nâng lên ở giữa hai người, gần ngang ngực."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là phố cổ với cửa sổ và tường đá tối."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Sự kết nối đôi bên, chân thành và cân bằng.",
+      "tomTat": "Hai người gặp nhau, bắt đầu một kết nối chân thành và cân bằng.",
       "y": [
         {
-          "noiDung": "Hai người đối diện nâng cốc: sự trao đổi qua lại, tôn trọng lẫn nhau.",
+          "noiDung": "Hai chiếc chén được nâng cùng nhau ở giữa: một mối quan hệ (tình cảm, bạn bè hay công việc) đang được xây dựng dựa trên sự trao đổi bình đẳng. Hãy cho và nhận ngang nhau.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Hai nhân vật khác nhau hoàn toàn, một bộ xương và một người da xanh, nhưng vẫn kết nối: sự hấp dẫn đến từ khác biệt, không cần giống nhau.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1",
@@ -128,33 +150,41 @@
           ]
         },
         {
-          "noiDung": "Biểu tượng có cánh và vầng trăng phía trên: mối nối kết có phần thiêng liêng, vượt bề ngoài.",
+          "noiDung": "Họ đứng sát vào nhau trong con phố tối: sự gần gũi này là riêng tư. Hãy dành thời gian cho nhau và nói thật lòng mình.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Mối kết nối lệch nhịp, một bên cho nhiều hơn nhận.",
+      "tomTat": "Lệch nhịp, mất cân bằng giữa hai người, hoặc mối quan hệ tan.",
       "y": [
         {
-          "noiDung": "Hai chiếc cốc không còn hướng về nhau: giao tiếp đứt hoặc ý không khớp.",
+          "noiDung": "Hai chiếc chén được giữ giữa hai người nhưng nếu một bên nghiêng nhiều hơn, mối quan hệ sẽ mất cân bằng. Hãy xem ai đang cho nhiều hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Hai nhân vật khác biệt quá nhiều có thể làm hiểu lầm kéo dài: hãy nói rõ kỳ vọng thay vì hy vọng người kia tự hiểu.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Cũng có thể là xích mích, hoặc quan hệ chưa cân bằng.",
+          "noiDung": "Cũng có thể là sự chia tay hoặc xa cách sau một giai đoạn gắn bó.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-03",
@@ -175,67 +205,80 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Ba nhân vật nữ cùng nâng cốc giữa lễ hội đêm, dưới chân có hoa quả.",
+      "tongQuan": "Ba nhân vật ôm nhau và nâng ly trên lưng một con cá khổng lồ há miệng đỏ có gai. Một người mặc đồ xanh và đeo kính, một người trắng nửa mặt xanh rót nước, một người mặt đen đội mũ đỏ.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Ba nhân vật nữ mặc váy sặc sỡ đứng quây tròn."
+          "noiDung": "Nhân vật bên trái mặc đồ xanh lục, đội khăn sọc và đeo kính đen, tay giơ cao một chiếc ly."
         },
         {
           "id": "h2",
-          "noiDung": "Họ cùng giơ cao ba chiếc cốc cụng vào nhau."
+          "noiDung": "Nhân vật giữa da trắng nửa mặt xanh, tay rót nước từ một chiếc ly xuống."
         },
         {
           "id": "h3",
-          "noiDung": "Dưới chân là hoa quả trong bối cảnh lễ hội về đêm."
+          "noiDung": "Nhân vật bên phải mặt đen đội mũ đỏ nhọn, mặc áo đỏ và giơ ly lên cao."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Cả ba đứng trên lưng một con cá lớn vảy xám, miệng đỏ có răng nhọn, trên mặt biển dưới trăng lưỡi liềm."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Niềm vui cùng nhau, ăn mừng và tình bạn.",
+      "tomTat": "Ăn mừng cùng bạn bè, niềm vui được chia sẻ.",
       "y": [
         {
-          "noiDung": "Ba chiếc cốc cụng nhau: niềm vui chung, thành quả được ăn mừng cùng bạn bè.",
+          "noiDung": "Cả ba nâng ly và ôm nhau: đây là niềm vui chia sẻ, không ai đứng ngoài. Hãy gặp gỡ bạn bè hoặc đồng đội để ăn mừng điều đã làm được.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Họ cùng đứng trên lưng một con cá lớn: tình bạn nâng đỡ bạn qua những điều lớn hơn mình. Đây là lúc nhận ra giá trị của cộng đồng quanh bạn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Người ở giữa rót nước ra ngoài như đang chia sẻ: hào phóng, vui vẻ, và để niềm vui lan tỏa sẽ làm nó lớn hơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Say sưa quá mức, tin đồn, hoặc bị cô lập khỏi nhóm.",
+      "y": [
+        {
+          "noiDung": "Con cá há miệng gai nhọn bên dưới: vui chơi quá độ có thể đưa bạn vào chỗ nguy hiểm mà không nhận ra. Hãy biết dừng đúng lúc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Người ở giữa rót nước ra: hào phóng quá mức hoặc tiêu hao nhiều năng lượng cho nhóm. Hãy kiểm tra bạn có còn đủ cho mình không.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Vòng tròn quây quần: sự gắn kết và hỗ trợ trong nhóm.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Hoa quả dưới chân: có thành quả đáng ăn mừng.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        }
-      ]
-    },
-    "nguoc": {
-      "tomTat": "Vui quá đà, hoặc nhóm có rạn nứt.",
-      "y": [
-        {
-          "noiDung": "Vòng tròn có thể vỡ: bạn bè xa dần hoặc có lời đồn.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là sa đà tiệc tùng hoặc cảm thấy bị loại khỏi nhóm.",
+          "noiDung": "Cũng có thể là tin đồn trong nhóm bạn, hoặc cảm giác bị bỏ rơi khi người khác vui.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-04",
@@ -256,61 +299,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật ngồi khoanh tay dưới gốc cây khô, bỏ qua chiếc cốc thứ tư được đưa tới.",
+      "tongQuan": "Một nhân vật đội mũ đen có dải vàng, tựa cằm lên tay, nhìn xuống từ ban công đá. Ba chiếc chén vàng đặt trên ban công, trong khi một chiếc chén khác đang rơi xuống và đổ chất lỏng đỏ.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật mặc đồ tối ngồi khoanh tay tựa gốc cây khô."
+          "noiDung": "Nhân vật mặt trắng nhợt, mắt vàng mệt mỏi, đội mũ đen tròn có dải vàng; tay chống cằm."
         },
         {
           "id": "h2",
-          "noiDung": "Ba chiếc cốc đặt dưới đất trước mặt, vẻ chán nản."
+          "noiDung": "Một tay khác thả xuống phía ngoài ban công như vừa buông thứ gì."
         },
         {
           "id": "h3",
-          "noiDung": "Một cánh tay đưa ra chiếc cốc thứ tư nhưng bị phớt lờ."
+          "noiDung": "Ba chiếc chén vàng nằm yên trên mép ban công bên phải."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Một chiếc chén thứ tư đang rơi xuống và đổ chất đỏ như rượu, xa phía dưới có một con thuyền nhỏ; trăng lưỡi liềm trên trời."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Chán chường nên bỏ lỡ điều đang được đưa tới.",
+      "tomTat": "Chán nản, mất hứng thú với điều đang có, hoặc suy ngẫm sâu về lựa chọn.",
       "y": [
         {
-          "noiDung": "Ngồi khoanh tay, nhìn ba chiếc cốc: bạn mải xem điều đã có mà thấy chán.",
+          "noiDung": "Tay chống cằm và ánh nhìn trống rỗng: bạn đang rơi vào trạng thái chán hoặc lơ đãng với những thứ vốn đã có. Hãy xem lại điều bạn thật sự mong muốn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h1"
           ]
         },
         {
-          "noiDung": "Cánh tay đưa chiếc cốc thứ tư: có cơ hội mới đang mời mà bạn không để ý.",
+          "noiDung": "Ba chiếc chén vẫn đứng yên bên cạnh nhưng nhân vật không để ý: cơ hội hoặc tình cảm đã có mà bạn chưa nhìn thấy. Hãy nhìn quanh kỹ hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Một chiếc chén rơi khỏi tay: một cơ hội hoặc cảm xúc đã bị bỏ lại phía sau. Hãy nghĩ lại việc bạn đã thả gì và lý do.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Bạn bắt đầu nhận ra cơ hội và rời khỏi sự thờ ơ.",
+      "tomTat": "Thức tỉnh khỏi sự chán nản và sẵn sàng nhận lời đề nghị.",
       "y": [
         {
-          "noiDung": "Nếu quay lại, bạn sẽ thấy cánh tay đưa cốc: cơ hội vẫn còn đó.",
+          "noiDung": "Mắt nhìn ra ngoài thay vì xuống: bạn đang chuyển từ trạng thái thờ ơ sang quan tâm. Một cơ hội mới có thể được xem xét lại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Ba chiếc chén vẫn ở đó: những gì tốt bạn đang có không biến mất, và đây là lúc nhận chúng thật sự.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là thoát khỏi giai đoạn buồn chán và có động lực trở lại.",
+          "noiDung": "Cũng có thể là một thời gian suy ngẫm đã đủ, bạn bắt đầu hành động trở lại.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-05",
@@ -331,35 +392,45 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật áo đen cúi đầu nhìn ba cốc đổ, sau lưng còn hai cốc đứng.",
+      "tongQuan": "Hai nhân vật mặt chim, một người áo xanh đứng chỉ tay vào người còn lại đang ôm đầu ngồi trên bức tường đá. Hai chiếc chén vàng đứng trên tường, phía trước là một chiếc chuông vàng và những cuộn giấy.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật khoác áo choàng đen cúi đầu ủ rũ."
+          "noiDung": "Nhân vật đứng bên trái mặc áo choàng xanh đậm, đội khăn đỏ trắng, một tay giơ lên và tay kia chỉ vào người ngồi."
         },
         {
           "id": "h2",
-          "noiDung": "Ba chiếc cốc đổ tràn ra đất trước mặt."
+          "noiDung": "Nhân vật ngồi bên phải đội mũ tím, áo vest đỏ, quần tím, hai tay ôm đầu với vẻ khổ sở."
         },
         {
           "id": "h3",
-          "noiDung": "Hai chiếc cốc vẫn đứng nguyên phía sau lưng; xa xa có cầu và thành phố u tối."
+          "noiDung": "Hai chiếc chén vàng đứng thẳng cạnh nhau trên bức tường đá."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Ở phía dưới có một vật như chuông vàng và vài cuộn giấy; trăng tròn lớn phía sau."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Mải buồn vì điều đã mất mà quên điều còn lại.",
+      "tomTat": "Mất mát, hối tiếc, và nhìn quá nhiều vào điều đã mất.",
       "y": [
         {
-          "noiDung": "Cúi đầu nhìn cốc đổ: bạn đang tiếc nuối một mất mát.",
+          "noiDung": "Nhân vật ngồi ôm đầu như vừa nhận tin xấu: bạn đang đau vì một điều đã mất. Cảm xúc này hợp lý, hãy cho phép mình buồn trước khi đi tiếp.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Hai cốc còn đứng sau lưng: vẫn còn thứ để giữ và dựa vào.",
+          "noiDung": "Người đứng bên cạnh chỉ vào hay quở trách: có lời trách móc, từ người khác hoặc từ chính bạn, làm nỗi đau nặng hơn. Hãy bớt trách bản thân.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Hai chiếc chén vẫn đứng thẳng trên tường: không phải mọi thứ đều mất. Hãy nhìn vào điều còn lại thay vì chỉ nhìn điều đã đổ.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
@@ -368,24 +439,31 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Bạn bắt đầu quay lại, thấy điều còn lại, và đi tiếp.",
+      "tomTat": "Chấp nhận mất mát, tha thứ, và bắt đầu đi tiếp.",
       "y": [
         {
-          "noiDung": "Quay lại nhìn hai cốc và chiếc cầu: hướng ra khỏi nỗi buồn đã hiện ra.",
+          "noiDung": "Nhân vật ôm đầu nhưng đã thôi nhìn xuống: bạn đang dần chấp nhận điều đã xảy ra. Đây là lúc nỗi đau nhẹ bớt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Hai chiếc chén còn đứng vững: bạn nhận ra điều vẫn còn giá trị, và dùng nó làm điểm tựa để tiếp tục.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là mất mát còn đó nhưng bạn đã học cách chấp nhận.",
+          "noiDung": "Cũng có thể là bạn đang mắc kẹt trong tiếc nuối lâu hơn cần thiết, và cần tha thứ cho mình.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-06",
@@ -406,67 +484,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Hai đứa trẻ trong sân nhà cổ trao nhau chiếc cốc cắm đầy hoa.",
+      "tongQuan": "Một sân khấu rối với rèm đỏ, trên khung trang trí sáu chiếc chén vàng. Bên trong là hai con rối, một người trắng đội mũ đầu bếp và một nhân vật đỏ đen; phía dưới là khán giả đang giơ tay.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Hai đứa trẻ đứng trong sân nhà cổ kính."
+          "noiDung": "Khung sân khấu màu xanh xám trang trí bằng hai lưỡi liềm ở hai góc và sáu chiếc chén vàng ở hàng trên."
         },
         {
           "id": "h2",
-          "noiDung": "Một đứa trao cho đứa kia chiếc cốc cắm hoa tươi."
+          "noiDung": "Rèm đỏ buông hai bên, bên trong có con rối trắng đội mũ cao như đầu bếp đang ôm một con rối nâu đỏ."
         },
         {
           "id": "h3",
-          "noiDung": "Xung quanh có thêm năm chiếc cốc cắm hoa."
+          "noiDung": "Khán giả ở phía dưới quay lưng lại: một người đội mũ hề tím, giơ hai tay; một người mặt đen áo đỏ giơ ngón tay lên."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Gương mặt của các khán giả đều nhìn về phía sân khấu với đôi mắt vàng."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Ký ức ấm áp, sự cho đi chân thành.",
+      "tomTat": "Hoài niệm, ký ức vui vẻ và sự hồn nhiên của tuổi thơ.",
       "y": [
         {
-          "noiDung": "Hai đứa trẻ trao hoa: lòng tốt đơn giản, trong sáng.",
+          "noiDung": "Sân khấu rối là điều gợi lại tuổi thơ: bạn đang nhớ về một thời đơn giản, và những ký ức đó mang cho bạn niềm vui. Hãy dùng nó để nạp năng lượng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Sân nhà cổ: người hoặc kỷ niệm quen thuộc trở lại.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Nhiều cốc đầy hoa: có nhiều điều đẹp để nhớ và trân trọng.",
+          "noiDung": "Khán giả giơ tay thích thú: sự hồn nhiên vẫn còn trong bạn. Hãy dành thời gian chơi, cười và làm điều không cần lý do.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Sáu chiếc chén trang trí khung sân khấu: cảm xúc tốt đẹp được xếp ngay ngắn ở đó. Người từ quá khứ có thể quay lại hoặc có một món quà tình cảm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Sống nhiều trong quá khứ hoặc nhìn nó quá đẹp.",
+      "tomTat": "Mắc kẹt trong quá khứ, hoặc nhìn quá khứ quá đẹp.",
       "y": [
         {
-          "noiDung": "Sân cổ làm bạn muốn ở mãi: dễ kẹt trong hoài niệm.",
+          "noiDung": "Khán giả chỉ nhìn sân khấu mà không quay lại: bạn có thể đang sống nhiều trong ký ức hơn hiện tại. Hãy chú ý tới điều đang diễn ra bây giờ.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể đến lúc buông kỷ niệm để bước tới.",
+          "noiDung": "Con rối chỉ là rối: quá khứ có thể được nhớ đẹp hơn thực tế. Hãy nhìn lại nó một cách thực tế.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn đang trưởng thành và đến lúc rời khỏi những điều đã thuộc về tuổi thơ.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-07",
@@ -487,67 +576,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật nhìn lên bảy chiếc cốc lơ lửng trên mây, mỗi cốc chứa một hình ảo mộng.",
+      "tongQuan": "Một họa sĩ mặt nửa đen nửa trắng, đội mũ nồi đỏ, mặc áo xanh dài, ngồi trên bệ đá vẽ lên một tấm toan lớn đầy nét xoáy. Phía dưới là một chồng chén vàng đổ nghiêng, và một người mẫu đang giữ tấm toan.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật đứng nhìn lên bầu trời đêm."
+          "noiDung": "Họa sĩ đội mũ nồi đỏ, mặt nửa trắng nửa đen có mắt vàng và môi đỏ; áo khoác xanh có đuôi dài."
         },
         {
           "id": "h2",
-          "noiDung": "Bảy chiếc cốc lơ lửng trên những đám mây."
+          "noiDung": "Tay cầm cọ vẽ lên tấm toan lớn có những nét uốn xoáy, tay kia cầm bảng pha màu nhiều màu."
         },
         {
           "id": "h3",
-          "noiDung": "Mỗi cốc chứa một hình khác nhau: lâu đài, châu báu, rắn, vòng nguyệt quế, quái vật, bóng người."
+          "noiDung": "Một người mẫu hoặc trợ lý ở bên trái giữ tấm toan và bị che gần hết."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía dưới là nhiều chén vàng chất chồng lên nhau, có chiếc đổ nghiêng và chiếc nằm ngang."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Nhiều lựa chọn hấp dẫn nhưng khó phân biệt thật và ảo.",
+      "tomTat": "Nhiều lựa chọn hấp dẫn và nhiều ảo tưởng, khó biết đâu là thật.",
       "y": [
         {
-          "noiDung": "Bảy cốc trên mây: nhiều khả năng hiện ra, chưa chắc có thật.",
+          "noiDung": "Tấm toan đầy nét xoáy chưa thành hình: bạn đang tưởng tượng nhiều khả năng nhưng chưa có cái nào rõ. Hãy chọn một để thử thay vì mơ tất cả.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Lâu đài, châu báu, vòng nguyệt quế: ước mơ lớn hấp dẫn.",
+          "noiDung": "Bảng pha màu nhiều sắc: có quá nhiều lựa chọn, mỗi cái nhìn đều hấp dẫn. Hãy nhờ người đáng tin cho bạn góc nhìn thực tế.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h2"
           ]
         },
         {
-          "noiDung": "Rắn và quái vật lẫn trong đó: có mặt tối cần soi kỹ.",
+          "noiDung": "Chồng chén vàng chất cao và đổ: mỗi lựa chọn đều có giá nếu bạn muốn giữ tất cả. Lúc này bạn phải chọn ưu tiên.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Bạn bắt đầu tỉnh táo và chọn một hướng.",
+      "tomTat": "Nhìn rõ thực tế, đưa ra quyết định, hoặc bị ảo tưởng làm mờ.",
       "y": [
         {
-          "noiDung": "Nhân vật không còn nhìn mây: đến lúc bỏ ảo tưởng, chọn điều thực tế.",
+          "noiDung": "Chén đổ nghiêng xuống đất: những ảo tưởng bắt đầu sụp, và bạn nhìn ra điều nào thật sự có giá trị. Đây là lúc quyết định.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là quá nhiều lựa chọn khiến bạn bế tắc.",
+          "noiDung": "Họa sĩ vẫn vẽ nhưng người mẫu che khuất bức tranh: bạn đang bị người khác hoặc cảm xúc che mất sự thật. Hãy làm rõ trước khi tiếp tục.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là chọn quá nhiều hướng khiến bạn phân tán và không đạt được gì.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-08",
@@ -568,67 +668,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật áo đỏ chống gậy quay lưng bước lên đồi đá dưới trăng, bỏ lại tám cốc.",
+      "tongQuan": "Một nhân vật cao gầy, mặc váy đỏ dài thắt nơ xám, đứng giữa nghĩa địa đá với những chiếc chén vàng đặt trên bia mộ và một vòm đá xếp tầng. Hai tay nhân vật đưa lên gần đầu như đang vẫy hoặc che mắt.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật khoác áo choàng đỏ, tay chống gậy, quay lưng đi."
+          "noiDung": "Mặt trắng với một nửa xanh và mắt vàng, cổ dài; hai tay đưa lên cạnh đầu với những ngón gầy."
         },
         {
           "id": "h2",
-          "noiDung": "Đi lên vùng đồi đá gập ghềnh dưới trăng khuyết."
+          "noiDung": "Váy đỏ dài ôm eo, tay áo phồng, thắt nơ xám nhạt."
         },
         {
           "id": "h3",
-          "noiDung": "Tám chiếc cốc xếp chồng bị bỏ lại bên bờ nước tối."
+          "noiDung": "Bên trái là một vòm đá xếp những chiếc chén vàng theo tầng."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Thêm vài chiếc chén vàng đặt riêng trên các phiến đá phía sau, và phần nền như nghĩa địa với bia xám."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Rời điều đã có để đi tìm ý nghĩa sâu hơn.",
+      "tomTat": "Rời bỏ điều không còn thỏa mãn để tìm điều ý nghĩa hơn.",
       "y": [
         {
-          "noiDung": "Quay lưng và chống gậy đi: một quyết định rời đi có chủ ý.",
+          "noiDung": "Nhân vật quay lưng với dãy chén xếp ngay ngắn ở vòm đá: bạn đã có đủ nhưng vẫn cảm thấy thiếu. Đây là lúc buông một điều quen thuộc để tìm thứ đáng giá hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h3"
           ]
         },
         {
-          "noiDung": "Đồi đá gập ghềnh: con đường mới không dễ.",
+          "noiDung": "Hai tay đưa lên như chào tạm biệt: việc rời đi diễn ra có ý thức, không phải bỏ chạy. Hãy nói lời tạm biệt rõ ràng với điều bạn để lại.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Tám cốc bị bỏ lại: điều ở lại chưa đủ làm bạn thỏa lòng.",
+          "noiDung": "Khung cảnh nghĩa địa với bia đá: điều bạn rời bỏ đã khép lại. Bạn không cần ngoái lại nữa để cố sống lại nó.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Đứng giữa, không nỡ đi hoặc quay lại.",
+      "tomTat": "Ở lại dù không hợp, sợ rời đi, hoặc đi mà không có hướng.",
       "y": [
         {
-          "noiDung": "Tám cốc vẫn ở đó: bạn dễ bị kéo lại điều quen thuộc.",
+          "noiDung": "Nhân vật đứng giữa các chén nhưng chưa rời: bạn biết điều gì đó đã hết ý nghĩa nhưng vẫn ở lại vì quen. Hãy tự hỏi bạn đang chờ gì.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là rời đi vì trốn tránh hơn là vì mục tiêu rõ.",
+          "noiDung": "Hai tay đưa lên giữa chừng: bạn đang lưỡng lự, và sự lưỡng lự kéo dài làm bạn mệt hơn việc quyết định.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn đi mà chưa biết đích đến, và cần xác định điều mình tìm.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-09",
@@ -649,53 +760,31 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Người đàn ông áo đỏ bên bờ nước cầm đèn gọi ra vị thần đèn, chín cốc bạc bay quanh.",
+      "tongQuan": "Một nhân vật mặt đen mặc áo cam ngồi trên mép nước, thổi khói từ một ống tẩu. Khói xanh bay lên thành một vị thần xanh khoanh tay, xung quanh có chín chiếc chén lơ lửng thành vòng tròn.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người đàn ông mặc đồ đỏ khom người bên bờ nước."
+          "noiDung": "Nhân vật mặt đen với mắt vàng, đội mũ trùm, mặc áo cam và quần đỏ, ngồi nghiêng ở góc dưới."
         },
         {
           "id": "h2",
-          "noiDung": "Tay cầm đèn dầu, triệu hồi vị thần đèn thân xanh tím."
+          "noiDung": "Từ ống tẩu bay lên làn khói xanh tím, kéo dài thành thân của một vị thần."
         },
         {
           "id": "h3",
-          "noiDung": "Thần đèn khoanh tay tự mãn giữa luồng sáng, chín cốc bạc bay quanh."
+          "noiDung": "Vị thần có nửa mặt xanh và có mắt thứ ba trên trán, hai tay khoanh trước ngực."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Chín chiếc chén vàng lơ lửng quanh vị thần, và trăng lưỡi liềm nhỏ ở bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Điều ước được đáp lại và cảm giác thỏa mãn.",
+      "tomTat": "Điều ước thành hiện thực, một giai đoạn hài lòng và mãn nguyện.",
       "y": [
         {
-          "noiDung": "Chiếc đèn và vị thần: điều bạn ước có thể thành sự thật.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Chín cốc bạc bay quanh: sự đầy đủ, hài lòng.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Vẻ tự mãn của thần đèn: tự hào với điều mình đạt.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        }
-      ]
-    },
-    "nguoc": {
-      "tomTat": "Đạt điều ước nhưng chưa thật vui, hoặc tự mãn.",
-      "y": [
-        {
-          "noiDung": "Thần đèn tự mãn, người khom lưng: có thể hưởng thụ mà thiếu ý nghĩa sâu.",
+          "noiDung": "Từ làn khói nhỏ hiện ra vị thần: điều bạn ước đang được thực hiện. Hãy trân trọng khoảnh khắc này và cho phép mình thấy hài lòng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2",
@@ -703,14 +792,47 @@
           ]
         },
         {
-          "noiDung": "Cũng có thể là đạt mà vẫn thấy trống.",
+          "noiDung": "Chín chiếc chén lơ lửng quanh vị thần: bạn có đủ đầy về cảm xúc và vật chất. Đây là lúc biết ơn vì những gì đã có.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Nhân vật ngồi thư thái, nhìn lên: bạn đủ thoải mái để tận hưởng thành quả mà không phải giải thích với ai.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Tự mãn, tham lam, hoặc điều ước thành sự trống rỗng.",
+      "y": [
+        {
+          "noiDung": "Vị thần khoanh tay lạnh lùng: điều bạn có được có thể không cho bạn cảm giác như mong đợi. Hãy xem bạn thật sự cần gì.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Chín chiếc chén vẫn đầy nhưng chỉ lơ lửng: có nhiều mà thiếu sự gắn kết, nên bạn thấy chưa đủ. Cảm giác thỏa mãn không đến từ số lượng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn quá hài lòng đến mức chủ quan, không chuẩn bị cho giai đoạn sau.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-10",
@@ -731,69 +853,80 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Cặp đôi ôm nhau nhìn cầu vồng mang mười cốc, hai đứa trẻ nhảy múa trước ngôi nhà nhỏ.",
+      "tongQuan": "Mười chiếc chén vàng xếp thành vòng cung trên vầng trăng tròn lớn, bên dưới là một nhóm nhân vật ôm nhau. Một người mặc áo choàng đỏ ôm đứa trẻ, người mặc áo tím có mạng, và một đứa nhỏ mặc áo vàng đang vươn lên.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Cặp đôi ôm nhau nhìn lên cầu vồng rực rỡ."
+          "noiDung": "Mười chiếc chén vàng xếp trên cao thành vòng cung, như một chiếc cầu vồng nhỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Mười chiếc cốc bạc vắt ngang bầu trời cầu vồng."
+          "noiDung": "Vầng trăng tròn lớn phía sau làm nền sáng cho cả nhóm."
         },
         {
           "id": "h3",
-          "noiDung": "Hai đứa trẻ nắm tay nhảy múa; xa xa là ngôi nhà nhỏ yên bình."
+          "noiDung": "Nhân vật bên trái mặc áo choàng đỏ, tay ôm một nhân vật nhỏ và nhìn nhân vật tím bên cạnh."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Nhân vật tím có mạng lụa vươn tay cầm gậy, và một đứa nhỏ áo vàng đứng phía trước với cánh tay dang lên."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Niềm vui và sự gắn kết gia đình trọn vẹn.",
+      "tomTat": "Gia đình hoặc nhóm thân thiết hạnh phúc, hòa thuận.",
       "y": [
         {
-          "noiDung": "Cầu vồng và mười cốc: hạnh phúc sung túc, mong ước đạt được.",
+          "noiDung": "Cả nhóm ôm nhau trước ánh trăng: sự gắn bó đủ đầy và an toàn. Hãy trân trọng những người ở bên bạn, vì đây là điều giá trị nhất lúc này.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Hai đứa trẻ nhảy múa: không khí vui vẻ, hồn nhiên.",
-          "loai": "tu_hinh",
-          "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Ngôi nhà nhỏ yên bình: sự ổn định, an toàn.",
+          "noiDung": "Mười chiếc chén xếp vòng cung phía trên: cảm xúc của bạn đang trọn vẹn và hài hòa. Có thể là một cột mốc gia đình như đoàn tụ, cưới hỏi, hay tìm được mái ấm.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Đứa nhỏ áo vàng đang vươn tay: sự hạnh phúc này hướng tới thế hệ sau, và bạn có thể truyền nó đi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Hạnh phúc chưa trọn hoặc gia đình có rạn nứt.",
+      "tomTat": "Gia đình bất hòa, kỳ vọng không khớp, hoặc hạnh phúc mong manh.",
       "y": [
         {
-          "noiDung": "Cầu vồng vẫn còn xa: hình ảnh đẹp nhưng thực tế chưa khớp.",
+          "noiDung": "Cả nhóm ôm nhau nhưng nếu mỗi người nhìn một hướng, sự gắn bó chỉ là hình thức. Hãy nói thật với nhau về điều còn thiếu.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h2",
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là bất hòa trong nhà cần được nói ra.",
+          "noiDung": "Mười chiếc chén nằm ở trên, xa tầm với: hình mẫu gia đình hoàn hảo trong đầu bạn khó có thật. Hãy chấp nhận thực tế để gần nhau hơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là một mâu thuẫn trong gia đình hoặc nhóm thân đang cần giải quyết.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-11",
@@ -814,67 +947,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật trẻ bên bờ biển ngạc nhiên nhìn con cá nhỏ thò đầu từ chiếc cốc bạc.",
+      "tongQuan": "Một nhân vật mặt đen mặc bộ đồ vảy xanh ngọc và đội mũ hình con cá, đứng nghiêng giơ lên một sinh vật nhỏ như chim hay cá. Phía sau là mặt nước, vây cá trồi lên và trăng lưỡi liềm.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật trẻ mặc đồ sặc sỡ đứng bên bờ biển sóng vỗ."
+          "noiDung": "Mũ hình cá xanh lam trùm lên đầu, mặt đen với mắt vàng và môi đỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Nét mặt ngạc nhiên, thích thú."
+          "noiDung": "Áo giáp vảy xanh ngọc viền vàng, áo choàng xanh lam sẫm phía sau và quần xám nhạt."
         },
         {
           "id": "h3",
-          "noiDung": "Con cá nhỏ thò đầu ra từ chiếc cốc bạc."
+          "noiDung": "Một tay giơ lên cầm một sinh vật nhỏ trắng xám trông như một con cá hoặc chim, mặt đối mặt với nhân vật."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là mặt nước xanh, một chiếc vây nhỏ nhô lên và trăng lưỡi liềm ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một thông điệp hoặc cảm hứng nhỏ bất ngờ.",
+      "tomTat": "Một tin nhắn cảm xúc, ý tưởng sáng tạo hoặc trực giác nhẹ nhàng.",
       "y": [
         {
-          "noiDung": "Con cá thò đầu trong cốc: một điều bất ngờ, dễ thương xuất hiện từ trực giác.",
+          "noiDung": "Nhân vật giơ sinh vật nhỏ lên và nhìn nó như đang trò chuyện: một thông điệp bất ngờ hoặc linh cảm đến với bạn từ nơi không ngờ. Hãy lắng nghe nó.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Vẻ thích thú nhìn cốc: tò mò và mở lòng.",
+          "noiDung": "Mũ cá và áo vảy: bạn đang đi theo dòng chảy của cảm xúc thay vì lý trí. Đây là thời điểm tốt cho sáng tạo và cởi mở.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Bờ biển sóng vỗ: cảm xúc chưa quá sâu, mới bắt đầu.",
+          "noiDung": "Mặt nước phía sau còn yên: những cảm xúc sâu hơn chưa trồi lên hết. Hãy tò mò mà không phán xét.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Cảm xúc non nớt hoặc bỏ qua tiếng gọi nhỏ bên trong.",
+      "tomTat": "Cảm xúc non nớt, mơ mộng quá mức, hoặc thông điệp bị bỏ qua.",
       "y": [
         {
-          "noiDung": "Con cá vẫn đang nhìn bạn: đừng bỏ qua điều nhỏ nhưng thật.",
+          "noiDung": "Nhân vật giữ sinh vật nhỏ trên tay nhưng có thể làm nó hoảng: sự nhạy cảm bị làm tổn thương. Hãy nhẹ tay với cảm xúc của mình và của người khác.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là quá nhạy cảm hoặc mơ mộng.",
+          "noiDung": "Vây cá nhô lên phía sau: có điều dưới mặt nước mà bạn chưa nhìn tới. Đừng bỏ qua tín hiệu cảm xúc nhỏ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là mơ mộng quá nhiều, khiến việc thực hiện bị trì hoãn.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-12",
@@ -895,41 +1040,45 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Hiệp sĩ giáp xanh bạc cưỡi ngựa trắng thong thả bên dòng nước, nâng cao chiếc cốc.",
+      "tongQuan": "Một hiệp sĩ nửa người nửa cá, mặt đen trong mũ giáp xanh xám, đuôi vảy cuộn tròn dưới chân, nâng một chiếc chén nhỏ. Phía dưới là bờ cát có vỏ ốc, phía sau là biển và vầng trăng.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Hiệp sĩ mặc giáp xanh bạc, mũ có đôi cánh."
+          "noiDung": "Mũ giáp xanh xám có gờ nhọn, che gần hết khuôn mặt đen với mắt vàng."
         },
         {
           "id": "h2",
-          "noiDung": "Cưỡi con ngựa trắng bước đi thong thả bên dòng nước."
+          "noiDung": "Thân người bọc giáp vảy xanh xám, một tay nâng cao chiếc chén nhỏ có họa tiết."
         },
         {
           "id": "h3",
-          "noiDung": "Nâng cao chiếc cốc bạc về phía trước, điềm tĩnh, lãng mạn."
+          "noiDung": "Phần dưới là đuôi cá có vảy nâu tím cuộn tròn như một chiếc lò xo."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Bờ cát có vài vỏ ốc, biển và trăng tròn ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Một lời mời hoặc đề nghị từ trái tim, nhẹ nhàng.",
+      "tomTat": "Người đi theo trái tim, lãng mạn và dâng hiến cảm xúc.",
       "y": [
         {
-          "noiDung": "Nâng cốc đưa ra: một đề nghị hoặc lời tỏ tình dịu dàng.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Ngựa bước thong thả: mọi việc diễn ra từ từ, không vội.",
+          "noiDung": "Hiệp sĩ nâng chiếc chén như dâng tặng: bạn đang trao một lời đề nghị chân thành, tình cảm hay ý tưởng sáng tạo. Hãy nói điều bạn thật lòng nghĩ.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Mũ có cánh: tâm trí bay bổng, lãng mạn.",
+          "noiDung": "Đuôi cá cuộn thay cho chân ngựa: bạn di chuyển theo dòng cảm xúc, không theo con đường cứng. Hãy chấp nhận chậm lại, đi nhẹ nhàng.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Mũ giáp che kín mặt nhưng tay mở: ngoài thì thận trọng, trong thì chân thành. Bạn có thể là người lãng mạn nhưng kín đáo.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
@@ -938,24 +1087,31 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Quá mơ mộng hoặc lời hứa chưa thực hiện.",
+      "tomTat": "Cảm xúc thất thường, ảo tưởng, hoặc lời hứa không giữ được.",
       "y": [
         {
-          "noiDung": "Bước chậm bên dòng nước: dễ trôi theo cảm xúc, thiếu hành động.",
+          "noiDung": "Chiếc chén nâng cao nhưng có thể nghiêng: cảm xúc đến rồi đi, và lời nói có thể không đi cùng hành động. Hãy kiểm tra xem bạn có giữ được điều mình hứa.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Cũng có thể là thất thường hoặc hứa mà không làm.",
+          "noiDung": "Đuôi cá cuộn chặt thay vì tiến lên: bạn đang tự quay vòng trong cảm xúc của chính mình. Hãy dừng lại và xác định điều cần làm.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là một sự quyến rũ che giấu ý đồ, cần nhìn kỹ hơn.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-13",
@@ -976,67 +1132,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nữ hoàng áo xanh thẫm ngồi ngai đá sát mép nước, hai tay nâng chiếc cốc bạc có nắp.",
+      "tongQuan": "Một nữ hoàng mặt đen mặc áo vảy xanh ngọc, choàng áo xanh lam sẫm viền vàng và khăn tím. Bà nâng một chiếc chén trang trí lên ngang tầm mắt, phía sau là thành phố xa và trăng lưỡi liềm.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nữ hoàng mặc áo choàng xanh thẫm ngồi ngai đá sát mép nước."
+          "noiDung": "Mũ cao xanh ngọc có hạt đỏ, khăn tím phủ quanh đầu, mặt đen với mắt vàng và môi đỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Hai tay nâng niu chiếc cốc bạc có nắp tinh xảo."
+          "noiDung": "Áo dài xanh ngọc có hoa văn vảy, áo choàng xanh lam sẫm viền vàng rộng."
         },
         {
           "id": "h3",
-          "noiDung": "Ánh mắt trầm tư nhìn vào chiếc cốc."
+          "noiDung": "Một tay nâng chiếc chén trang trí họa tiết, tay kia để mở ở phía dưới."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là chân trời có thành phố nhỏ, cây cọ và trăng lưỡi liềm."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Sự thấu cảm sâu và trực giác dịu dàng.",
+      "tomTat": "Sự thấu cảm, nuôi dưỡng và trực giác cảm xúc sâu.",
       "y": [
         {
-          "noiDung": "Ngồi sát nước: gần với cảm xúc của chính mình và người khác.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Cốc có nắp: giữ cảm xúc cẩn trọng, không phô bày hết.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Ánh mắt trầm tư: biết lắng nghe và hiểu sâu.",
+          "noiDung": "Nhân vật nâng chiếc chén và nhìn kỹ nó: bạn đang đọc cảm xúc, của mình và của người khác, rất tinh. Hãy tin vào cảm nhận ấy khi cần quyết định.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Tay còn lại mở ra phía dưới: bạn sẵn sàng nâng đỡ người khác. Sự quan tâm đi cùng với ranh giới sẽ giúp bạn bền hơn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Áo choàng dày và dáng đứng vững: cảm xúc mạnh nhưng được giữ có trật tự. Bạn có thể là chỗ dựa cho người xung quanh.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Cảm xúc tràn ngập hoặc giấu quá kỹ.",
+      "tomTat": "Quá nhạy cảm, hy sinh bản thân, hoặc phụ thuộc cảm xúc.",
       "y": [
         {
-          "noiDung": "Cốc đậy nắp quá chặt: có thể kìm nén cảm xúc.",
+          "noiDung": "Chiếc chén nâng cao nhưng mắt nhìn xa: bạn có thể đang mải lo cho cảm xúc của người khác mà quên của mình. Hãy trở về nhu cầu bản thân.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Áo choàng phủ kín người: bạn đang giấu cảm xúc đi vì sợ làm người khác phiền. Việc nói ra sẽ nhẹ hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Cũng có thể là chìm trong cảm xúc của người khác.",
+          "noiDung": "Cũng có thể là cảm xúc bất ổn ảnh hưởng đến cách bạn chăm sóc hoặc quyết định.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "cups-14",
@@ -1057,60 +1224,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Đức vua áo xanh vàng ngồi vững trên ngai đá giữa biển động, tay cầm cốc và quyền trượng.",
+      "tongQuan": "Một vị vua mặt đen đội vương miện, mặc áo choàng xanh lam viền vàng và khăn tím có đá quý, tay trái cầm quyền trượng chạc, tay phải nâng chén cao. Sau lưng là biển, một chiếc thuyền xa và vầng trăng tròn.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Đức vua mặc áo choàng xanh vàng ngồi vững chãi trên ngai đá."
+          "noiDung": "Vương miện tím viền vàng, mặt đen với mắt vàng; vây xanh mọc từ cổ như vây cá."
         },
         {
           "id": "h2",
-          "noiDung": "Ngai nổi giữa mặt biển đang nổi sóng."
+          "noiDung": "Áo choàng xanh lam sẫm viền vàng dày, khăn tím cổ có đá quý."
         },
         {
           "id": "h3",
-          "noiDung": "Một tay cầm cốc bạc, tay kia cầm quyền trượng; xa có tàu nhỏ và cá nhảy."
+          "noiDung": "Một tay giữ quyền trượng chạc hai đầu, tay kia nâng chiếc chén trang trí."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là mặt biển xanh, một chiếc thuyền xa; sao biển nhỏ nằm trên mặt đất, trăng tròn ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Giữ vững cảm xúc giữa sóng gió.",
+      "tomTat": "Sự điềm tĩnh cảm xúc và khả năng dẫn dắt bằng sự thấu hiểu.",
       "y": [
         {
-          "noiDung": "Ngồi vững giữa sóng: điềm tĩnh và làm chủ cảm xúc.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1",
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Cốc và quyền trượng hai tay: kết hợp tình cảm và lý trí.",
+          "noiDung": "Nhân vật nâng chén cao một cách vững vàng: bạn kiểm soát cảm xúc mà không dập tắt nó. Đây là phong thái cần có khi người khác dựa vào bạn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Quyền trượng và vương miện cho thấy trách nhiệm: bạn có quyền quyết định, và quyết định tốt nhất là cân nhắc cả lý trí lẫn cảm xúc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Biển rộng phía sau nhưng nhà vua đứng trên đất vững: cảm xúc sâu nhưng bạn không bị cuốn đi. Hãy làm cầu nối giữa lý trí và cảm xúc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Cảm xúc bị dồn nén hoặc kiểm soát người khác.",
+      "tomTat": "Cảm xúc dồn nén, thao túng, hoặc bốc đồng.",
       "y": [
         {
-          "noiDung": "Sóng quanh ngai có thể nuốt bạn: dễ bùng nổ nếu kìm quá lâu.",
+          "noiDung": "Chiếc chén nâng cao với nụ cười kín: bạn có thể đang che cảm xúc thật bên dưới vẻ bình tĩnh. Nén lâu sẽ bùng lên không đúng lúc.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là dùng cảm xúc để thao túng.",
+          "noiDung": "Quyền trượng chạc hai đầu: sự lãnh đạo có thể bị dùng để thao túng người khác bằng cảm xúc. Hãy giữ sự trung thực.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là tâm trạng thất thường làm các quyết định thiếu nhất quán.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   }
 ]

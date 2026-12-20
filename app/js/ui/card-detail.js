@@ -20,9 +20,11 @@ function reading(card, key, open) {
 // chieu: "xuoi" | "nguoc" | null (xem cả hai, như ở Thư viện); theme: chủ đề đã chọn hoặc null
 export function cardDetailHTML(card, { chieu = null, theme = null, lens = null } = {}) {
   const order = chieu === "nguoc" ? ["nguoc", "xuoi"] : ["xuoi", "nguoc"];
-  const thap = card.doTinCay === "thap" && !card.mau
+  const thap = card.mau ? "" : card.doTinCay === "thap"
     ? `<p class="banner">Mô tả hình của lá này lấy từ nguồn ngoài, chưa đối chiếu với ảnh gốc. Độ tin cậy: thấp.</p>`
-    : "";
+    : card.doTinCay === "trung"
+      ? `<p class="banner">Mô tả hình viết từ ảnh lá Deviant Moon, chưa được kiểm lại kỹ. Độ tin cậy: trung bình.</p>`
+      : "";
   const mau = card.mau
     ? `<p class="banner">Đây là nội dung mẫu để thử khung. Mô tả và diễn giải thật của lá này được viết ở Phase 2.</p>`
     : "";

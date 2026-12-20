@@ -8,14 +8,14 @@ import { imageCount } from "../ui/card-images.js";
 // Tab Check: user đối chiếu mô tả hình với ảnh lá bài, đánh dấu Đồng ý hoặc Mô tả lại.
 // Kết quả chỉ lưu trong máy; nút "Sao chép kết quả" để dán gửi cho Claude sửa hàng loạt.
 const LABEL = { ok: "Đồng ý", redo: "Mô tả lại" };
-const getAll = () => store.get("check", {});
+const getAll = () => store.get("check2", {});
 function setMark(id, patch) {
   const all = getAll();
   const cur = all[id] || {};
   const next = { ...cur, ...patch };
   if (!next.s && !next.n) delete all[id];
   else all[id] = next;
-  store.set("check", all);
+  store.set("check2", all);
 }
 
 export function renderCheck(root, ctx) {

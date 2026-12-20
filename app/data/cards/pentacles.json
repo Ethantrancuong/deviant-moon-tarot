@@ -18,67 +18,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Đồng xu sao năm cánh sáng giữa trời đêm, vườn xanh và con đường qua cổng vòm.",
+      "tongQuan": "Một con rồng đen có sừng và cánh đỏ, mõm đầy răng, lè lưỡi tím, đang ôm chặt một đĩa tròn lớn có ngôi sao năm cánh trên nền xanh đầy sao. Trăng lưỡi liềm nằm ở góc trên bên phải.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Đồng xu lớn in sao năm cánh phát sáng được nâng lên giữa bầu trời đêm."
+          "noiDung": "Con rồng đen có sừng cong, mắt vàng, miệng há ra đầy răng và lè một chiếc lưỡi tím dài."
         },
         {
           "id": "h2",
-          "noiDung": "Bên dưới là khu vườn xanh tốt."
+          "noiDung": "Hai cánh đỏ sẫm với gai nhọn xòe ở hai bên."
         },
         {
           "id": "h3",
-          "noiDung": "Con đường dẫn qua cổng vòm hướng về thành phố công nghiệp xa xa."
+          "noiDung": "Các vuốt rồng ôm chặt một đĩa tròn lớn, bên trong là ngôi sao năm cánh vàng trên nền xanh lam xoáy như vũ trụ."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Thân rồng đen cuộn quanh đĩa, nền nâu vàng với trăng lưỡi liềm trắng ở góc trên."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Cơ hội thực tế và thịnh vượng bắt đầu.",
+      "tomTat": "Một cơ hội thực tế đang trao tay: tiền bạc, công việc hoặc nền tảng mới.",
       "y": [
         {
-          "noiDung": "Đồng xu sáng giữa trời: một cơ hội đáng giá xuất hiện.",
+          "noiDung": "Con rồng ôm chặt đĩa sao: một cơ hội (nghề, thu nhập, đầu tư) đang nằm trong tầm tay và bạn cần nắm giữ nó. Hãy bắt đầu bằng bước cụ thể thay vì chỉ ao ước.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Đĩa chứa cả một vũ trụ nhỏ: tiềm năng của cơ hội này lớn hơn vẻ ngoài. Hãy nghĩ dài hạn và xây dựng từng bước.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Rồng với hàm răng nhọn và cánh dang rộng: nguồn lực này mạnh, nên cần được giữ bằng sự tỉnh táo. Hãy bảo vệ điều bạn đang có.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        }
+      ]
+    },
+    "nguoc": {
+      "tomTat": "Bỏ lỡ cơ hội, đầu tư thiếu kế hoạch, hoặc nắm giữ quá chặt.",
+      "y": [
+        {
+          "noiDung": "Rồng ôm đĩa như sợ mất: lo lắng về tiền bạc có thể làm bạn không dám dùng cơ hội. Sự giữ chặt quá mức sẽ khiến nó không sinh ra gì.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Hàm răng nhọn và lưỡi lè: một lời đề nghị có vẻ hấp dẫn nhưng có thể ẩn rủi ro. Hãy đọc kỹ điều kiện trước khi chấp nhận.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Vườn xanh tốt: nền tảng sẵn sàng nảy nở.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Con đường qua cổng: có hướng đi cụ thể tới thành phố.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        }
-      ]
-    },
-    "nguoc": {
-      "tomTat": "Cơ hội bị bỏ lỡ hoặc kế hoạch thiếu chắc.",
-      "y": [
-        {
-          "noiDung": "Con đường chưa ai bước: cơ hội vẫn đó nhưng chưa đi.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Cũng có thể là ý tưởng chưa thành kế hoạch.",
+          "noiDung": "Cũng có thể là cơ hội đến chưa đúng thời điểm, và bạn cần chuẩn bị thêm.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-02",
@@ -99,67 +111,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật đồ hề nhào lộn tung hứng hai đồng xu nối dải vô cực, biển động sau lưng.",
+      "tongQuan": "Một vũ công tóc bện, đội khăn đỏ, mặc váy đen dài, đang xoay người tung hứng hai đĩa năm cánh, mỗi tay một chiếc. Phía sau là cung điện mái vòm xanh dưới bầu trời đêm có trăng lưỡi liềm.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật mặc đồ hề giữ thăng bằng và nhào lộn."
+          "noiDung": "Vũ công có tóc bện dài nâu đỏ, khăn đỏ trên đầu, khuyên tai và mắt vàng."
         },
         {
           "id": "h2",
-          "noiDung": "Hai tay tung hứng hai đồng xu nối với nhau bằng dải ruy-băng hình vô cực."
+          "noiDung": "Một tay giơ cao cầm một đĩa năm cánh, tay kia đưa thấp cầm đĩa thứ hai."
         },
         {
           "id": "h3",
-          "noiDung": "Phía sau là mặt biển nổi sóng dữ dội với những con tàu chòng chành."
+          "noiDung": "Váy đen dài với đai lưng thêu và chuỗi hạt, thân người xoay nhẹ theo điệu múa."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Hai mái vòm xanh và các cổng vòm phía sau; thảm tím dưới chân và trăng lưỡi liềm ở trên."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Xoay xở nhiều việc và giữ cân bằng.",
+      "tomTat": "Cân bằng nhiều việc cùng lúc bằng sự uyển chuyển.",
       "y": [
         {
-          "noiDung": "Tung hứng hai đồng xu: bạn đang cân bằng hai ưu tiên.",
+          "noiDung": "Hai đĩa được tung hứng nhịp nhàng: bạn đang xoay xở hai ưu tiên (tiền và thời gian, việc và gia đình) và làm khá tốt. Giữ nhịp đều thay vì cố làm nhanh.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Dải vô cực: nhịp đều lặp lại, cần linh hoạt.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Sóng và tàu chòng chành: biến động xung quanh.",
+          "noiDung": "Thân người xoay mềm mại: sự linh hoạt giúp bạn thích nghi khi hoàn cảnh thay đổi. Bạn không cần cứng nhắc theo một kế hoạch.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Khung cảnh cung điện yên tĩnh phía sau: bạn đang trong một giai đoạn ổn, nhưng vẫn cần tập trung để các đĩa không rơi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Quá tải, đồng xu có thể rơi.",
+      "tomTat": "Quá tải, mất cân bằng, hoặc xoay xở không kịp.",
       "y": [
         {
-          "noiDung": "Sóng dữ sau lưng: một cú xô là mất thăng bằng.",
+          "noiDung": "Hai đĩa có thể rơi khỏi tay: bạn nhận quá nhiều và không còn kịp xử lý. Hãy bỏ bớt một việc để giữ được những việc còn lại.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Điệu múa trở thành vội: sự linh hoạt giờ thành rối, ví dụ tiền bạc không rõ ràng. Hãy ghi ra những khoản chính để nhìn lại tổng thể.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là thiếu thứ tự ưu tiên.",
+          "noiDung": "Cũng có thể là bạn đang đảo giữa hai lựa chọn mà không cam kết với bên nào.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-03",
@@ -180,68 +203,81 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Người thợ làm bên vòm đá chạm ba đồng xu, tu sĩ và kiến trúc sư cầm bản vẽ trao đổi.",
+      "tongQuan": "Một cảnh trên sân khấu có rèm đỏ tía và ba nhân vật đang làm việc cùng nhau. Một người áo đen tai nhọn dùng dụng cụ nhỏ chạm sửa lên một nhân vật trắng ngồi trên bệ, trong khi một nhân vật lớn màu xanh xám giúp bên cạnh.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người thợ thủ công làm việc chăm chú bên vòm đá chạm khắc ba đồng xu."
+          "noiDung": "Nhân vật áo đen có tai nhọn, mặt trắng nửa xanh, tay cầm dụng cụ nhỏ như dao khắc đang tỉ mỉ chỉnh sửa."
         },
         {
           "id": "h2",
-          "noiDung": "Hai nhân vật khác: một tu sĩ và một kiến trúc sư hoặc quý tộc."
+          "noiDung": "Nhân vật trắng gầy, có cánh nhỏ, ngồi trên bệ xanh lục chạm hoa văn và có một hình người nhỏ trong tay."
         },
         {
           "id": "h3",
-          "noiDung": "Họ cầm bản vẽ trao đổi, kiểm tra tiến độ."
+          "noiDung": "Nhân vật lớn màu xanh xám, thân tròn, đang giúp giữ hoặc chạm vào phần đầu nhân vật trắng."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Rèm đỏ tía hai bên, và các đĩa năm cánh ở các góc trên và dưới tranh."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Làm việc cùng nhau, mỗi người một vai.",
+      "tomTat": "Làm việc nhóm: mỗi người một tay nghề, cùng tạo ra một kết quả tốt.",
       "y": [
         {
-          "noiDung": "Thợ làm bên vòm đá: tay nghề thật, cẩn thận.",
+          "noiDung": "Ba nhân vật cùng làm việc quanh một tác phẩm: kết quả tốt đến từ sự phối hợp. Hãy xác định rõ vai trò của mỗi người và tôn trọng chuyên môn của nhau.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Hai người cầm bản vẽ: có người hướng dẫn và kiểm tra.",
-          "loai": "tu_hinh",
-          "dua_tren": [
+            "h1",
             "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Ba đồng xu trên vòm: ba phần việc hòa vào nhau.",
+          "noiDung": "Nhân vật áo đen chỉnh sửa tỉ mỉ: chất lượng đến từ sự chú ý đến chi tiết. Hãy dành thời gian hoàn thiện thay vì làm qua loa.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
+          ]
+        },
+        {
+          "noiDung": "Các đĩa năm cánh quanh khung: công sức này sẽ được ghi nhận bằng kết quả cụ thể, như một dự án hoàn thành hay một lời khen.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Bất đồng hoặc làm không đạt chuẩn.",
+      "tomTat": "Thiếu phối hợp, làm ẩu, hoặc mỗi người một hướng.",
       "y": [
         {
-          "noiDung": "Bản vẽ và công trình có thể lệch: thiếu phối hợp.",
+          "noiDung": "Mỗi nhân vật chăm chút một phần riêng: nếu họ không nói chuyện với nhau, tác phẩm sẽ lệch. Hãy họp ngắn để thống nhất.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h1",
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là làm qua loa.",
+          "noiDung": "Nhân vật trắng ngồi chịu sự chỉnh sửa mà không có tiếng nói: ý kiến của một người trong nhóm đang bị bỏ qua. Hãy hỏi lại họ.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là chất lượng bị bỏ qua vì vội, và bạn cần làm lại một số phần.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-04",
@@ -262,67 +298,82 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật ôm đồng xu trước ngực, đội một đồng và đạp hai đồng, ngồi co cụm trước thành phố.",
+      "tongQuan": "Một nhân vật đội mũ đính ngọc, mặc áo tím viền lông vàng, ôm chặt một đồng xu lớn có ngôi sao vào ngực. Một bộ xương mặc áo choàng với đồng hồ bỏ túi trên ngực đứng phía sau, vươn tay vòng quanh nhân vật, bên cạnh là ngọn lửa.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật ngồi co cụm trên bệ đá trước thành phố."
+          "noiDung": "Nhân vật đội mũ tròn nhiều màu có ngọc, mặt trắng nhợt, mắt vàng và miệng mở như đang căng thẳng."
         },
         {
           "id": "h2",
-          "noiDung": "Vẻ mặt cảnh giác và ích kỷ."
+          "noiDung": "Hai tay ôm chặt một vật tròn vàng có hình ngôi sao năm cánh trước ngực."
         },
         {
           "id": "h3",
-          "noiDung": "Ôm một đồng xu, đội một đồng trên đầu, đạp hai đồng dưới chân."
+          "noiDung": "Áo choàng tím lót lông vàng dày, bao quanh thân."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là một bộ xương có nửa mặt xanh, đồng hồ bỏ túi trên ngực và cánh tay xương choàng qua người nhân vật."
+        },
+        {
+          "id": "h5",
+          "noiDung": "Ngọn lửa cam ở bên phải và các tòa nhà tối ở bên trái, trăng lưỡi liềm trên cao."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Giữ chặt những gì có vì sợ mất.",
+      "tomTat": "Giữ chặt tài sản và sự an toàn, đôi khi quá mức.",
       "y": [
         {
-          "noiDung": "Ôm đồng xu trước ngực: bảo vệ tài sản, cần an toàn.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Đội trên đầu và đạp dưới chân: bám giữ đến mức khó cử động.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Mặt cảnh giác: đề phòng người khác.",
+          "noiDung": "Nhân vật ôm đồng xu sát ngực: bạn đang bảo vệ tài chính hoặc thứ mình có. Cẩn trọng về tiền bạc là tốt, nhưng cần xem mình có dám dùng nó khi cần không.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
+          ]
+        },
+        {
+          "noiDung": "Bộ xương với đồng hồ phía sau: thời gian đang trôi và giữ lại mãi không mang lại gì. Hãy nghĩ xem tài sản này có phục vụ cuộc sống của bạn không.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Ngọn lửa bên cạnh: có điều có thể bị mất bất ngờ. Hãy có kế hoạch dự phòng thay vì chỉ ôm chặt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h5"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Học cách buông hoặc quá hà tiện.",
+      "tomTat": "Buông bớt, chi tiêu hợp lý, hoặc mất kiểm soát tài chính.",
       "y": [
         {
-          "noiDung": "Nếu thả tay, đồng xu vẫn còn: bạn có thể nới ra.",
+          "noiDung": "Đồng xu có thể tuột khỏi tay: bạn đang học cách buông bớt, và việc chia sẻ hay chi tiêu hợp lý sẽ cho bạn sự nhẹ nhõm.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h2"
           ]
         },
         {
-          "noiDung": "Cũng có thể là keo kiệt hoặc phải chia sẻ.",
+          "noiDung": "Bộ xương vươn tay quá gần: nỗi sợ thiếu thốn đang chi phối bạn, và lúc này bạn cần nhìn tài chính thực tế bằng con số.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn tiêu quá tay vì sợ phải giữ mãi, và cần một ngân sách rõ ràng.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-05",
@@ -343,35 +394,46 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Hai nhân vật rách rưới (một người chống nạng) đi trong đêm lạnh qua cửa kính sáng hình năm đồng xu.",
+      "tongQuan": "Một nhân vật trắng đầu tròn bước vội qua con phố lát đá, đi ngang một nhà thờ gạch đỏ có cửa kính màu năm đĩa vàng. Sau cánh cửa gỗ của nhà thờ có một con mắt to nhìn ra ngoài.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Hai nhân vật ăn mặc rách rưới, khổ sở."
+          "noiDung": "Đầu trắng tròn với mắt vàng và môi đỏ nhỏ, vẻ mặt lo lắng."
         },
         {
           "id": "h2",
-          "noiDung": "Một người chống nạng, lê bước giữa đêm lạnh."
+          "noiDung": "Các chi mảnh dài, một tay đưa ra phía trước và thân nghiêng như đang đi vội."
         },
         {
           "id": "h3",
-          "noiDung": "Phía sau là ô cửa kính màu sáng đèn hình năm đồng xu mà họ không ngước nhìn."
+          "noiDung": "Nhà thờ gạch đỏ có cửa sổ kính màu với năm đĩa năm cánh vàng trên nền đỏ xanh."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Cửa gỗ có một con mắt thật lớn nhìn từ bên trong; phố lát đá xám và những tòa nhà xa phía sau."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Thiếu thốn nhưng nơi nương tựa ở rất gần.",
+      "tomTat": "Khó khăn về tiền bạc hoặc cảm giác bị bỏ ngoài lề.",
       "y": [
         {
-          "noiDung": "Đi trong đêm lạnh: thời gian thiếu thốn, khó khăn.",
+          "noiDung": "Nhân vật bước ngang nhà thờ mà không vào: có nguồn giúp đỡ gần bên nhưng bạn chưa nhờ vì ngại hoặc tự ái. Hãy hỏi thử, vì cánh cửa không đóng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1",
-            "h2"
+            "h3"
           ]
         },
         {
-          "noiDung": "Cửa kính sáng đèn phía sau: có nơi giúp mà bạn chưa thấy.",
+          "noiDung": "Con mắt nhìn ra từ sau cửa: có ai đó để ý đến bạn và có thể giúp. Đừng nghĩ mình hoàn toàn một mình.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Năm đĩa trên cửa sổ kính màu: điều bạn thiếu (tiền, an toàn, sự chăm sóc) thật ra vẫn tồn tại ở đó. Bạn chỉ cần bước tới.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
@@ -380,24 +442,31 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Bắt đầu hồi phục hoặc chịu nhận giúp đỡ.",
+      "tomTat": "Hồi phục sau thiếu thốn và bắt đầu nhận giúp đỡ.",
       "y": [
         {
-          "noiDung": "Quay lại nhìn ô cửa sáng: bạn thấy nơi nương tựa.",
+          "noiDung": "Nhân vật đang quay lại phía nhà thờ: bạn bắt đầu nhận ra mình có thể xin trợ giúp. Đây là bước đầu để phục hồi.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h1"
           ]
         },
         {
-          "noiDung": "Cũng có thể là qua giai đoạn khó.",
+          "noiDung": "Con mắt trong cửa không còn khép kín: một người hoặc nơi nào đó đang mở lòng với bạn. Hãy chấp nhận.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sự khó khăn đã dịu, nhưng bạn cần thận trọng để không rơi lại.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-06",
@@ -418,68 +487,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Thương nhân giàu có tay cầm cân, tay thả đồng xu cho những người quỳ xin.",
+      "tongQuan": "Một nhân vật mặc áo đen đỏ, đội mũ hề đỏ nhọn, có nhiều tay dài cầm năm đĩa năm cánh ở bên trái và đưa tay phải cầm đĩa thứ sáu về phía một nhân vật áo xanh ngọc. Nhân vật xanh ngọc đang chìa tay lên từ chỗ thấp, dưới một vòm đá.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Thương nhân ăn mặc giàu có đứng ở giữa."
+          "noiDung": "Nhân vật áo đen đỏ có cổ cao, mũ nhọn đỏ như mũ hề, mặt trắng với mắt vàng và môi đỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Một tay cầm chiếc cân thăng bằng."
+          "noiDung": "Năm cánh tay nhỏ ở bên trái, mỗi tay giữ một đĩa năm cánh theo một cột dọc."
         },
         {
           "id": "h3",
-          "noiDung": "Tay kia thả đồng xu cho những người nghèo quỳ gối giơ tay xin."
+          "noiDung": "Tay còn lại đưa một đĩa năm cánh khác về phía người đang đứng dưới."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Nhân vật xanh ngọc có vải rách rủ, mặt xanh nhợt, một tay chìa lên xin; phía sau là cột đá và vòm tối."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Cho và nhận một cách công bằng.",
+      "tomTat": "Cho và nhận, sự hào phóng có tính toán.",
       "y": [
         {
-          "noiDung": "Chiếc cân trên tay: cho dựa trên sự công bằng.",
+          "noiDung": "Nhân vật đưa một đĩa trong sáu đĩa: bạn đang ở thế có thể chia sẻ. Hãy giúp theo khả năng và theo điều thật sự cần, chứ không phải theo cảm giác tội lỗi.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Năm đĩa còn lại được giữ chắc: bạn vẫn giữ phần mình, nên cho đi không làm bạn thiếu. Đây là cách cho vững bền.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Thả đồng xu xuống: rộng lượng và hỗ trợ.",
+          "noiDung": "Người nhận đứng thấp, chìa tay: sự giúp đỡ cần đi cùng tôn trọng. Hãy xem người kia cần gì thay vì tự quyết thay họ.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Người quỳ bên dưới: có người đang cần giúp.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Cho nhận mất cân bằng hoặc có điều kiện.",
+      "tomTat": "Cho đi có điều kiện, bất bình đẳng, hoặc nợ nần.",
       "y": [
         {
-          "noiDung": "Người ở trên, người quỳ dưới: quan hệ không ngang bằng.",
+          "noiDung": "Một tay cho và năm tay giữ: mối quan hệ cho nhận có thể lệch về một phía. Hãy xem ai đang kiểm soát.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là cho để có quyền kiểm soát.",
+          "noiDung": "Người nhận chìa tay từ thấp: sự giúp đỡ có thể gắn với một ràng buộc. Hãy hiểu điều kiện trước khi nhận hoặc cho.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là khoản nợ hoặc sự chia sẻ chưa rõ ràng, cần được thống nhất.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-07",
@@ -500,61 +580,80 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Người làm vườn mệt mỏi chống cuốc nhìn bụi cây có bảy đồng xu đang lớn.",
+      "tongQuan": "Một nhân vật nhỏ mặc áo choàng đen đội mũ nhọn đứng bên cạnh cái cây trơ trụi, với bảy đĩa năm cánh bạc treo trên cành như quả. Nhân vật giơ một cây gậy đỏ chạm vào cây, phía sau là các mái nhà có ống khói.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người làm vườn dáng mệt mỏi đứng chống tay lên chiếc cuốc."
+          "noiDung": "Nhân vật mặt trắng nửa xanh, mắt vàng, đội mũ đen nhọn, áo choàng đen có đuôi."
         },
         {
           "id": "h2",
-          "noiDung": "Trầm ngâm nhìn vào bụi cây sum suê."
+          "noiDung": "Một tay cầm cây gậy đỏ chạm vào thân cây, tay kia đưa lên như đang kiểm tra."
         },
         {
           "id": "h3",
-          "noiDung": "Bảy đồng xu đang lớn dần chờ thu hoạch."
+          "noiDung": "Cây đen trơ trụi với bảy đĩa năm cánh bạc treo trên cành."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là các mái nhà xanh lục và ống khói có khói nhẹ."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Dừng nhìn lại thành quả của kiên nhẫn.",
+      "tomTat": "Chờ kết quả từ công sức đã bỏ ra, đánh giá lại thành quả.",
       "y": [
         {
-          "noiDung": "Chống cuốc nhìn bụi cây: tạm dừng để đánh giá công sức.",
+          "noiDung": "Nhân vật đứng nhìn cây và kiểm tra: bạn đã gieo và chăm sóc, giờ là lúc xem điều gì đang chín. Hãy kiên nhẫn và đánh giá khách quan.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h2",
+            "h3"
           ]
         },
         {
-          "noiDung": "Bảy đồng xu đang lớn: thành quả đang đến, chưa chín hẳn.",
+          "noiDung": "Bảy đĩa treo trên cây chưa rụng: kết quả chưa hoàn toàn, nhưng đã có thành quả. Đừng vì sốt ruột mà hái sớm.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Cây gậy đỏ chạm vào cây: bạn có thể điều chỉnh nhẹ (cắt tỉa, thêm công sức) thay vì thay đổi hoàn toàn. Hãy hỏi mình việc nào còn đáng đầu tư.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Nản vì thấy chậm hoặc công sức chưa đúng chỗ.",
+      "tomTat": "Sốt ruột, kết quả không tương xứng, hoặc đầu tư sai chỗ.",
       "y": [
         {
-          "noiDung": "Người làm vườn mệt mỏi: dễ bỏ khi chưa thấy quả.",
+          "noiDung": "Cây trơ trụi và nhân vật chỉ chọc gậy: sự sốt ruột có thể làm bạn hỏng điều đang lớn. Hãy để thời gian làm việc của nó.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h2",
+            "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là cần đổi cách chăm.",
+          "noiDung": "Bảy đĩa vẫn treo xa tầm: kết quả không như công sức bỏ ra. Đã đến lúc xem lại phương pháp hoặc đổi chỗ đầu tư.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn bị phân tâm khỏi mục tiêu dài hạn vì những lợi ích ngắn hạn.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-08",
@@ -575,67 +674,80 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Người thợ tập trung đục từng đồng xu, tám đồng xu hoàn thiện treo thành hàng.",
+      "tongQuan": "Một thợ thủ công xám có tóc tím và một mắt vàng đang làm việc trong xưởng đầy bánh răng, trên băng chuyền là những đồng xu năm cánh nối đuôi nhau trước lò lửa. Phía trên là các bánh răng đồng mang mặt người to nhỏ khác nhau.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Người thợ ngồi tập trung cao độ bên bàn làm việc."
+          "noiDung": "Thợ thủ công xám với tóc mọc dựng màu tím, một mắt vàng, tay phải giơ cao một dụng cụ nhỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Tay cầm búa và đục chế tác từng đồng xu tỉ mỉ."
+          "noiDung": "Hàng đồng xu năm cánh nằm trên băng chuyền, tiến về phía một lò lửa cam đang cháy."
         },
         {
           "id": "h3",
-          "noiDung": "Những đồng xu hoàn thiện treo ngay ngắn thành hàng bên cạnh."
+          "noiDung": "Những bánh răng đồng lớn nhỏ với khuôn mặt bình thản, nối với nhau thành bộ máy."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Ống hơi đỏ, đồng hồ đo áp suất và trăng lưỡi liềm ở góc trên bên trái."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Rèn tay nghề bằng sự kiên trì.",
+      "tomTat": "Học nghề, rèn kỹ năng, làm việc chăm chỉ từng bước.",
       "y": [
         {
-          "noiDung": "Cầm búa và đục tỉ mỉ: làm kỹ từng bước.",
+          "noiDung": "Người thợ tập trung vào từng đồng xu: bạn đang rèn kỹ năng bằng sự lặp lại có ý thức. Mỗi lần làm là một lần giỏi hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h1",
             "h2"
           ]
         },
         {
-          "noiDung": "Ngồi tập trung: chuyên tâm vào việc.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h1"
-          ]
-        },
-        {
-          "noiDung": "Hàng xu treo ngay ngắn: thành quả tích lũy.",
+          "noiDung": "Bộ máy bánh răng chạy đều: kết quả đến từ quy trình và kỷ luật. Hãy tin vào nhịp làm việc ổn định của mình.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Lò lửa cháy sẵn bên cạnh: bạn có năng lượng và nguồn lực để duy trì. Chỉ cần tiếp tục và chú ý đến chi tiết.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Làm cẩu thả hoặc cầu toàn quá mức.",
+      "tomTat": "Cầu toàn, chán công việc lặp lại, hoặc làm cho có.",
       "y": [
         {
-          "noiDung": "Hàng xu giống hệt nhau: dễ nhàm chán, làm theo thói quen.",
+          "noiDung": "Người thợ làm đi làm lại những đồng xu giống nhau: công việc lặp lại làm bạn mất hứng, hoặc bạn đang cầu toàn quá mức. Hãy xem việc nào thật sự cần hoàn hảo.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h1",
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Bánh răng đồng đều lặng lẽ: bạn có thể đang làm mà không thấy ý nghĩa. Thử gắn công việc với một mục đích lớn hơn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là sa đà vào chi tiết.",
+          "noiDung": "Cũng có thể là bạn làm ẩu để cho xong, và chất lượng bị ảnh hưởng.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-09",
@@ -656,61 +768,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Quý cô ăn mặc sang trọng giữa vườn trù phú, chim ưng đậu trên tay đeo găng.",
+      "tongQuan": "Một nhân vật cao gầy, đầu đen với mỏ dài như mặt nạ chim, mặc áo tím cài nút trăng khuyết, đứng trước một nhà máy. Hai bên là chín đĩa năm cánh lơ lửng, và dưới tay có một sinh vật nhỏ màu xanh nhạt có cánh.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Quý cô mặc trang phục sang trọng đứng thảnh thơi trong vườn trù phú."
+          "noiDung": "Đầu đen với mỏ dài cong xuống, mắt vàng, đôi môi đỏ và hai tai nhỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Xung quanh có chín đồng xu."
+          "noiDung": "Áo tím dài với các nút hình trăng lưỡi liềm và dây xích bạc vắt chéo."
         },
         {
           "id": "h3",
-          "noiDung": "Trên tay đeo găng có con chim ưng đậu yên bình."
+          "noiDung": "Một sinh vật xanh nhạt nhỏ có cánh bay bên cạnh áo choàng như thú cưng hay bạn đồng hành."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Chín đĩa năm cánh lơ lửng quanh nhân vật, phía sau là nhà máy ống khói."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Sự độc lập sung túc có được nhờ công sức.",
+      "tomTat": "Sự tự lập, thành quả từ công sức và cuộc sống thoải mái.",
       "y": [
         {
-          "noiDung": "Đứng thảnh thơi giữa vườn: tận hưởng thành quả.",
+          "noiDung": "Nhân vật đứng một mình, bao quanh bởi chín đĩa: bạn đã tự làm ra thứ mình có, và có quyền thưởng thức nó. Hãy dành thời gian cho bản thân.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h4"
           ]
         },
         {
-          "noiDung": "Chim ưng đậu yên: kỷ luật và làm chủ bản thân.",
+          "noiDung": "Sinh vật nhỏ bay cạnh như bạn đồng hành: sự độc lập không có nghĩa là cô đơn, mà là bạn tự chọn ai ở bên.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
+          ]
+        },
+        {
+          "noiDung": "Áo tím và dây xích bạc thanh nhã: bạn có phong thái và gu riêng. Hãy tin vào sự khác biệt của mình.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Phụ thuộc hoặc sung túc mà cô đơn.",
+      "tomTat": "Phụ thuộc tài chính, tiêu xài quá tay, hoặc cô lập trong sự giàu có.",
       "y": [
         {
-          "noiDung": "Vườn đẹp nhưng chỉ có một mình: dễ cô đơn.",
+          "noiDung": "Nhân vật đứng một mình với chín đĩa nhưng mỏ che gần hết mặt: bạn có thể đang bảo vệ thứ mình có đến mức xa cách với người khác.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h1",
+            "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là sự giàu có chưa tự chủ.",
+          "noiDung": "Chín đĩa lơ lửng chứ không nằm trong tay: sự sung túc có thể chỉ là bề ngoài. Hãy kiểm tra thực tế tài chính.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn đang dựa vào người khác nhiều hơn mình tưởng, và cần lấy lại sự tự chủ.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-10",
@@ -731,68 +861,80 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Gia đình nhiều thế hệ trước cổng thành, mười đồng xu xếp theo hình Cây Sự Sống.",
+      "tongQuan": "Hai nhân vật đội mũ tím đang chơi cờ vua trong khung cửa sổ vòm có mười đĩa năm cánh bao quanh. Một người già có râu và lưỡi dài trong áo thêu trăng, một người trẻ hơn, phía sau là thành phố nhà máy dưới trăng; dưới đáy có những khuôn mặt đang ngủ.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Gia đình nhiều thế hệ quây quần trước cổng thành rộng lớn."
+          "noiDung": "Mười đĩa năm cánh xếp thành vòng cung quanh khung cửa sổ vòm vàng."
         },
         {
           "id": "h2",
-          "noiDung": "Vị trưởng lão ngồi thư thái bên những chú chó; phía trước là cặp vợ chồng và đứa trẻ."
+          "noiDung": "Người già bên phải có râu bạc mảnh, lưỡi dài thè ra, mặc áo tím thêu trăng lưỡi liềm, tay cầm gậy."
         },
         {
           "id": "h3",
-          "noiDung": "Mười đồng xu xếp theo cấu trúc Cây Sự Sống."
+          "noiDung": "Người trẻ hơn bên trái cũng đội mũ tím, đang đưa tay di chuyển một quân cờ."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Bàn cờ đen trắng ở giữa với nhiều quân cờ nhỏ; phía sau là phố nhà máy và trăng lưỡi liềm; phía dưới có những khuôn mặt xanh xám đang ngủ."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Sự ổn định và truyền thống nhiều thế hệ.",
+      "tomTat": "Sự thịnh vượng ổn định và di sản truyền qua nhiều thế hệ.",
       "y": [
         {
-          "noiDung": "Nhiều thế hệ cùng ở: gia đình gắn kết, truyền thống vững.",
+          "noiDung": "Hai thế hệ cùng chơi cờ: kinh nghiệm được truyền từ người già sang người trẻ. Hãy chú trọng những thứ bền lâu như gia đình, danh tiếng và kỹ năng, hơn là lợi ích tức thời.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1",
-            "h2"
+            "h2",
+            "h3"
           ]
         },
         {
-          "noiDung": "Cổng thành rộng: sự an toàn và bảo vệ.",
+          "noiDung": "Mười đĩa bao quanh khung cửa sổ: sự an toàn về vật chất đã được xây dựng và bảo vệ, như một gia sản.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h1"
           ]
         },
         {
-          "noiDung": "Cây Sự Sống bằng xu: sự thịnh vượng được truyền lại.",
+          "noiDung": "Cuộc cờ được chơi tĩnh lặng: sự giàu có và phúc lợi có chiến lược chứ không phải may rủi. Hãy lên kế hoạch cho dài hạn.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h3"
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Bất đồng tài sản hoặc áp lực từ gia đình.",
+      "tomTat": "Tranh chấp tài sản, nền tảng gia đình lung lay, hoặc mất mát tài chính.",
       "y": [
         {
-          "noiDung": "Cấu trúc chặt có thể ngột ngạt: bị ràng buộc bởi truyền thống.",
+          "noiDung": "Cuộc cờ có thể thành cuộc đấu: giữa các thế hệ có thể có xung đột về tiền bạc hoặc cách sống. Hãy nói chuyện thẳng với nhau.",
           "loai": "tu_hinh",
           "dua_tren": [
+            "h2",
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là tranh chấp thừa kế.",
+          "noiDung": "Những khuôn mặt ngủ ở phía dưới: có người bị bỏ lại hoặc bị bỏ quên trong cuộc chơi này. Hãy xem ai đang thiệt.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là gia sản hoặc nền tảng tài chính chưa vững như bạn tưởng, cần kiểm tra.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-11",
@@ -813,68 +955,78 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nhân vật trẻ giữa đất rộng nâng niu một đồng xu, chăm chú quan sát.",
+      "tongQuan": "Một nhân vật máy móc bằng kim loại, mặt trắng đội mũ xanh có sừng đỏ, vác trên vai một chiếc cờ lê khổng lồ và giơ tay kia nâng một đĩa năm cánh. Áo choàng đỏ phía sau, nhà máy ống khói phía xa, dụng cụ rải rác dưới đất.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nhân vật trẻ đứng giữa khoảng đất rộng."
+          "noiDung": "Mặt trắng nửa kim loại, mắt vàng, đội mũ xanh lục có hai sừng đỏ nhỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Hai tay nâng niu một đồng xu trước mặt."
+          "noiDung": "Thân và tay chân bằng kim loại xám có khớp nối, áo choàng đỏ viền vàng phía sau."
         },
         {
           "id": "h3",
-          "noiDung": "Ánh mắt say mê, cẩn trọng và ham học."
+          "noiDung": "Một chiếc cờ lê rất lớn vác ngang người; tay phải giơ cao một đĩa năm cánh."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là các nhà máy có ống khói; dưới đất rải rác những dụng cụ như đinh, ốc vít và ống."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Chăm chú học hỏi và bắt đầu từ cái nhỏ.",
+      "tomTat": "Học hỏi nghiêm túc và tập làm một việc thực tế.",
       "y": [
         {
-          "noiDung": "Nâng niu đồng xu: trân trọng cơ hội nhỏ.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h2"
-          ]
-        },
-        {
-          "noiDung": "Ánh mắt say mê: ham học, kiên nhẫn.",
+          "noiDung": "Nhân vật nâng đĩa năm cánh lên quan sát: bạn đang học một kỹ năng hay lĩnh vực mới, và nhìn nó với sự thích thú nghiêm túc. Hãy đi từng bước.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Đất rộng: nhiều chỗ để thử và phát triển.",
+          "noiDung": "Chiếc cờ lê lớn vác trên vai: bạn có công cụ để làm việc, dù chưa thành thạo. Hãy thực hành bằng việc nhỏ, rồi nâng dần.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h1"
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Dụng cụ rải rác dưới đất: học là phải thử, và có thể làm hỏng một vài thứ. Hãy cho mình phép sai và sửa.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Mơ mà chưa làm hoặc trì hoãn.",
+      "tomTat": "Trì hoãn, thiếu kiên nhẫn học, hoặc kế hoạch thiếu thực tế.",
       "y": [
         {
-          "noiDung": "Chỉ ngắm đồng xu: dễ chỉ nghĩ mà không bắt tay làm.",
+          "noiDung": "Công cụ rải rác nhưng chưa được dùng: bạn có tài nguyên nhưng chưa làm. Hãy chọn một việc và bắt đầu hôm nay.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2",
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Cờ lê quá lớn so với người cầm: mục tiêu có thể quá to so với kỹ năng hiện tại. Hãy chia nhỏ ra.",
+          "loai": "tu_hinh",
+          "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là mục tiêu chưa thực tế.",
+          "noiDung": "Cũng có thể là bạn bị phân tán vì quá nhiều thứ muốn học cùng lúc.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-12",
@@ -895,67 +1047,79 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Hiệp sĩ giáp nặng trên ngựa đen đứng yên trên cánh đồng đã cày, giữ chắc đồng xu.",
+      "tongQuan": "Một hiệp sĩ mập mạp mặc giáp đen, đội mũ sắt có cổ ruffle, ngồi trên một cỗ xe có bánh to chạy bằng hơi nước, tay ôm một đĩa năm cánh. Phía sau là ống khói và tường thành, trăng lưỡi liềm trên cao.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Hiệp sĩ mặc giáp nặng ngồi vững trên con ngựa đen khỏe."
+          "noiDung": "Mũ sắt xám bạc, mặt trắng nửa xanh có mắt vàng, cổ giáp xếp nếp xám."
         },
         {
           "id": "h2",
-          "noiDung": "Ngựa đứng yên hoặc bước rất chậm trên cánh đồng đã cày xới."
+          "noiDung": "Thân giáp đen tròn có các nút bạc, ngồi trên một cỗ máy kết hợp thân người và xe có bánh."
         },
         {
           "id": "h3",
-          "noiDung": "Tay giữ chắc đồng xu, kiên nhẫn và bền bỉ."
+          "noiDung": "Hai tay giữ một đĩa năm cánh lớn trước ngực."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Một bánh lớn bạc ở bên phải, bánh nhỏ ở bên trái; phía sau có ống khói đen có tua lửa đỏ và tường thành xa."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Tiến từng bước chắc chắn và đáng tin.",
+      "tomTat": "Làm việc đều đặn và đáng tin, chậm mà chắc.",
       "y": [
         {
-          "noiDung": "Ngựa bước chậm: tiến chậm mà chắc.",
+          "noiDung": "Cỗ xe đi chậm nhưng bánh vững: bạn đang tiến từng bước vững chắc. Đừng so sánh tốc độ với người khác, vì sự bền bỉ mới thắng.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h2",
+            "h4"
           ]
         },
         {
-          "noiDung": "Giữ chắc đồng xu: có trách nhiệm.",
+          "noiDung": "Hiệp sĩ ôm chặt đĩa trước ngực: bạn có trách nhiệm với thứ mình đã cam kết, và người khác có thể tin cậy bạn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cánh đồng cày xới: làm việc kỹ, chờ mùa.",
+          "noiDung": "Khuôn mặt điềm tĩnh dưới mũ sắt: bạn không dễ bị cuốn theo cảm xúc, nên quyết định của bạn thường đáng tin.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h1"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Quá chậm hoặc cứng nhắc.",
+      "tomTat": "Quá chậm, nhàm chán, hoặc bám thói quen cũ.",
       "y": [
         {
-          "noiDung": "Ngựa đứng yên: dễ bị kẹt vì quá thận trọng.",
+          "noiDung": "Cỗ xe nặng nề và chỉ có một bánh lớn: bạn đang đi chậm vì thói quen hoặc nỗi sợ thay đổi. Hãy thử một cách làm mới.",
           "loai": "tu_hinh",
           "dua_tren": [
-            "h2"
+            "h4"
           ]
         },
         {
-          "noiDung": "Cũng có thể là thiếu linh hoạt.",
+          "noiDung": "Ôm đĩa chặt và nhìn thẳng: bạn có thể cứng nhắc và bỏ qua cơ hội mới. Hãy cho một lựa chọn khác vào cuộc.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là sự trì trệ do chán, và cần đổi nhịp để tìm lại hứng thú.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-13",
@@ -976,41 +1140,46 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Nữ hoàng áo đen đội mũ cao, ôm đồng xu sao lớn trước tòa nhà ống khói, ba sinh vật nhỏ bám váy.",
+      "tongQuan": "Một nữ hoàng đội mũ cao đen, tóc vàng, đầu hình lưỡi liềm nửa trắng nửa xanh, mặc váy đen xếp nếp, hai tay ôm một đĩa năm cánh lớn. Bốn đứa trẻ nhỏ ngồi quanh chân, phía sau là tháp mái vòm xanh và ống khói.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Nữ hoàng mặt trăng khuyết, đội mũ chóp cao đen, mặc váy đen dài kín đáo."
+          "noiDung": "Mũ cao đen với dải vàng, mái tóc vàng dài; mặt trắng nửa xanh có mắt vàng và môi đỏ."
         },
         {
           "id": "h2",
-          "noiDung": "Đứng vững chãi trước các tòa nhà có ống khói."
+          "noiDung": "Thân mặc váy đen xếp nếp viền vàng, hai tay giữ một đĩa năm cánh lớn trước người."
         },
         {
           "id": "h3",
-          "noiDung": "Hai tay ôm nâng niu đồng xu sao lớn; ba sinh vật nhỏ nép bám váy."
+          "noiDung": "Bốn đứa trẻ nhỏ mặc áo màu sắc khác nhau ngồi quanh chân, mặt hướng về nhiều phía."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Phía sau là tháp mái vòm xanh, ống khói nhà máy và trăng lưỡi liềm."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Chăm lo thực tế cho người mình thương.",
+      "tomTat": "Nuôi dưỡng và quản lý nguồn lực một cách thực tế, chu đáo.",
       "y": [
         {
-          "noiDung": "Ôm đồng xu sao: giữ gìn tài sản cẩn thận.",
+          "noiDung": "Nữ hoàng ôm đĩa và bao quanh bởi trẻ nhỏ: bạn chăm lo cho người khác bằng những việc cụ thể như tiền bạc, bữa ăn, mái ấm. Sự quan tâm thực tế này có giá trị lớn.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2",
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Bốn đứa trẻ có màu sắc và tính cách khác nhau: bạn biết đối xử với từng người theo cách của họ. Sự mềm dẻo đó giúp bạn được tin tưởng.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Ba sinh vật bám váy: người dựa vào bạn để che chở.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Đứng vững chãi: ổn định và đáng tin.",
+          "noiDung": "Dáng ngồi vững vàng và đầy đủ: bạn đang ở vị thế ổn định để cho đi. Hãy tận hưởng nó, đừng chỉ lo cho người khác.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
@@ -1019,24 +1188,31 @@
       ]
     },
     "nguoc": {
-      "tomTat": "Lo quá hoặc bỏ quên bản thân.",
+      "tomTat": "Lo cho người khác quá mức, bỏ quên bản thân, hoặc mất cân bằng việc nhà và việc ngoài.",
       "y": [
         {
-          "noiDung": "Nhiều người dựa vào một mình bà: dễ quá tải.",
+          "noiDung": "Bốn đứa trẻ bám quanh chân: nhu cầu của mọi người đang dồn lên bạn. Hãy dành thời gian chăm sóc bản thân, vì bạn không thể rót từ chiếc cốc cạn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h3"
           ]
         },
         {
-          "noiDung": "Cũng có thể là quá chặt về tiền.",
+          "noiDung": "Hai tay ôm chặt đĩa: lo cho an toàn vật chất có thể thành quá bao bọc hoặc kiểm soát. Hãy cho người khác tự quyết một phần.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h2"
+          ]
+        },
+        {
+          "noiDung": "Cũng có thể là bạn đang ưu tiên công việc hơn gia đình, hoặc ngược lại, và cần cân lại.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   },
   {
     "id": "pentacles-14",
@@ -1057,66 +1233,77 @@
       ]
     },
     "moTaHinh": {
-      "tongQuan": "Đức vua áo lộng lẫy ngồi ngai đá chạm đầu bò và dây leo trĩu quả, cầm đồng xu và quyền trượng.",
+      "tongQuan": "Một vị vua đội vương miện đen có sừng viền vàng, nửa mặt trắng nửa mặt xanh, mặc áo choàng đen và giáp xám. Tay phải nâng một đĩa năm cánh lớn, phía sau là nhà máy ống khói và trăng lưỡi liềm.",
       "chiTiet": [
         {
           "id": "h1",
-          "noiDung": "Đức vua mặc áo choàng lộng lẫy ngồi vững trên ngai đá."
+          "noiDung": "Vương miện đen có hai sừng cong và viền vàng, mặt trắng nửa xanh với mắt vàng và môi đỏ nổi bật."
         },
         {
           "id": "h2",
-          "noiDung": "Ngai chạm đầu bò đực và dây leo trĩu quả."
+          "noiDung": "Áo choàng đen rộng, vòng cổ vàng, giáp xám ở vai và ngực có huy hiệu trăng khuyết."
         },
         {
           "id": "h3",
-          "noiDung": "Một tay cầm đồng xu lớn, tay kia cầm quyền trượng; phía sau là lâu đài và thành phố phồn thịnh."
+          "noiDung": "Tay phải nâng một đĩa năm cánh lớn, tay kia chống ở thắt lưng có khóa hình trăng."
+        },
+        {
+          "id": "h4",
+          "noiDung": "Ống khói nhà máy ở hai bên, nền xanh lục nhạt và trăng lưỡi liềm ở góc trên bên phải."
         }
       ]
     },
     "xuoi": {
-      "tomTat": "Thịnh vượng ổn định do làm chắc.",
+      "tomTat": "Sự thịnh vượng, vững chắc và biết quản lý tài sản.",
       "y": [
         {
-          "noiDung": "Ngai chạm bò đực và dây leo trĩu quả: sức bền và sự dồi dào.",
+          "noiDung": "Nhà vua giữ đĩa năm cánh một cách chắc chắn: bạn có khả năng quản lý tài chính và nguồn lực bằng sự thực tế. Hãy dùng nó để xây thứ bền vững cho người khác dựa vào.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Nhà máy ống khói phía sau: thành quả của bạn đến từ công việc cụ thể và kiên trì, không từ may mắn. Hãy tự hào về nó.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h4"
+          ]
+        },
+        {
+          "noiDung": "Áo giáp và áo choàng dày: bạn có sự an toàn và vị thế vững. Bạn có thể bảo vệ người mình quan tâm.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
-          ]
-        },
-        {
-          "noiDung": "Đồng xu và quyền trượng: nắm tài sản và quyền.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
-          ]
-        },
-        {
-          "noiDung": "Lâu đài sau lưng: nền tảng lâu dài.",
-          "loai": "tu_hinh",
-          "dua_tren": [
-            "h3"
           ]
         }
       ]
     },
     "nguoc": {
-      "tomTat": "Quá ham tiền hoặc cứng đầu.",
+      "tomTat": "Tham lam, bảo thủ, hoặc quyết định tài chính kém.",
       "y": [
         {
-          "noiDung": "Dây leo trĩu quả có thể thành gánh: chạy theo vật chất.",
+          "noiDung": "Ôm chặt đĩa lớn trên tay: sự bảo vệ thành sở hữu quá mức. Hãy xem tiền bạc có đang quyết định mọi thứ không.",
+          "loai": "tu_hinh",
+          "dua_tren": [
+            "h3"
+          ]
+        },
+        {
+          "noiDung": "Áo giáp dày và vẻ nghiêm: bạn có thể cứng nhắc với những thay đổi cần thiết. Hãy cân nhắc ý kiến khác trước khi quyết định lớn.",
           "loai": "tu_hinh",
           "dua_tren": [
             "h2"
           ]
         },
         {
-          "noiDung": "Cũng có thể là cố chấp giữ quyền.",
+          "noiDung": "Cũng có thể là sự đầu tư thiếu cẩn trọng vì tự tin quá, và cần kiểm tra lại số liệu.",
           "loai": "truyen_thong",
           "dua_tren": []
         }
       ]
     },
-    "doTinCay": "thap",
-    "ghiChuNguon": "Mô tả hình do user cung cấp từ nguồn ngoài (2026-12-20), chưa đối chiếu với ảnh gốc. Ý nghĩa đối chiếu với các trang tham khảo chung, viết lại bằng lời mới."
+    "doTinCay": "trung",
+    "ghiChuNguon": "Mô tả hình do Claude viết lại từ ảnh lá Deviant Moon thật (2026-12-21), chờ user đối chiếu trong tab Check. Ý nghĩa dựa trên nghĩa Tarot truyền thống, viết lại bằng lời mới."
   }
 ]

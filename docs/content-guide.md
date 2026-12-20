@@ -6,9 +6,9 @@
 
 | Khối | Nội dung | Độ dài |
 | --- | --- | --- |
-| Mô tả hình | tổng quan 2–3 câu + 3–6 chi tiết nhìn thấy trên lá, mỗi chi tiết có id `h1`, `h2`... | mỗi chi tiết 1–2 câu đủ chủ vị, nói rõ vị trí, màu, hành động |
-| Diễn giải xuôi | tóm tắt 1–2 câu + 2–4 ý | mỗi ý 25–60 từ, câu hoàn chỉnh (D-019) |
-| Diễn giải ngược | tóm tắt 1–2 câu + 2–4 ý | mỗi ý 25–60 từ, câu hoàn chỉnh (D-019) |
+| Mô tả hình | tổng quan 2–3 câu, chỉ tả điều nhìn thấy trên ảnh Deviant Moon (D-020) + 3–6 chi tiết nhìn thấy trên lá, mỗi chi tiết có id `h1`, `h2`... | mỗi chi tiết 1–2 câu đủ chủ vị, nói rõ vị trí, màu, hành động |
+| Diễn giải xuôi | tóm tắt 1–2 câu + 2–4 ý | mỗi ý 20–60 từ, câu hoàn chỉnh; ý có hình thường 30–50 từ (D-019) |
+| Diễn giải ngược | tóm tắt 1–2 câu + 2–4 ý | mỗi ý 20–60 từ, câu hoàn chỉnh; ý có hình thường 30–50 từ (D-019) |
 | Góc nhìn theo chủ đề | 1 đoạn cho mỗi chủ đề và chiều xuôi/ngược | 2–3 câu, nêu lý do rồi gợi ý việc nên làm |
 
 ## 2. Bám sát hình

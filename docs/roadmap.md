@@ -18,11 +18,11 @@ Trạng thái: Chưa làm / Đang làm / Xong / Bị chặn.
 | Phase 1 | 1.1 Giao diện nền tối | 3 / 3 | 100% |
 | Phase 1 | 1.2 PWA và icon | 3 / 3 | 100% |
 | Phase 1 | 1.3 Đưa lên mạng và thử trên điện thoại | 3 / 3 | 100% |
-| **Phase 2 – Dữ liệu 78 lá** | **Cả phase** | **9 / 13** | **69%** |
+| **Phase 2 – Dữ liệu 78 lá** | **Cả phase** | **10 / 14** | **71%** |
 | Phase 2 | 2.1 Quy tắc nội dung | 1 / 2 | 50% |
 | Phase 2 | 2.2 Ẩn chính 22 lá | 3 / 3 | 100% |
 | Phase 2 | 2.3 Bộ phụ 56 lá | 4 / 4 | 100% |
-| Phase 2 | 2.4 Kiểm tra dữ liệu | 1 / 4 | 25% |
+| Phase 2 | 2.4 Kiểm tra dữ liệu | 2 / 5 | 40% |
 | **Phase 3 – Tab Một lá và Thư viện** | **Cả phase** | **0 / 7** | **0%** |
 | Phase 3 | 3.1 Tab Thư viện | 0 / 2 | 0% |
 | Phase 3 | 3.2 Tab Một lá | 0 / 4 | 0% |
@@ -34,7 +34,7 @@ Trạng thái: Chưa làm / Đang làm / Xong / Bị chặn.
 | Phase 5 | 5.1 Chất lượng | 0 / 3 | 0% |
 | Phase 5 | 5.2 Tùy chọn | 0 / 2 | 0% |
 | Phase 5 | 5.3 Chốt và bàn giao | 0 / 2 | 0% |
-| **Tổng** | | **27 / 53** | **51%** |
+| **Tổng** | | **28 / 54** | **52%** |
 
 ## Phase 0 – Chuẩn bị
 
@@ -95,7 +95,8 @@ Cổng chuyển phase: đủ 78 lá, qua kiểm tra tự động, mọi lá ngu�
 - 2.4.1 Kiểm tự động: đủ 78 lá, đủ trường, không trùng – Xong (2026-12-20)
 - 2.4.2 Rà xem diễn giải đã bám chi tiết hình chưa – Chưa làm
 - 2.4.3 User check mô tả hình với ảnh trong tab Check – Đang làm
-- 2.4.4 Viết lại mô tả và diễn giải theo ảnh, dài và rõ hơn (D-019) – Chưa làm
+- 2.4.4 Viết lại mô tả và diễn giải theo ảnh Deviant Moon, dài và rõ hơn (D-019, D-020) – Xong
+- 2.4.5 Viết dài và rõ hơn phần góc nhìn theo chủ đề (lens) – Chưa làm
 
 ## Phase 3 – Tab Một lá và Thư viện
 
